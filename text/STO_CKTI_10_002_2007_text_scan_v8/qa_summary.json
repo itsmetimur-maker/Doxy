@@ -9,9 +9,9 @@
   "standalone_relation_markers": 2,
   "inline_reference_counts": {
     "TABLE": 74,
-    "FIGURE": 87,
+    "FIGURE": 88,
     "FORMULA": 1,
-    "RELATION": 1
+    "RELATION": 24
   },
   "active_table_captions_left_as_text": [],
   "figure_captions_left_as_text": [],
@@ -27,8 +27,8 @@
   "inline_object_markers": 31,
   "residual_empty_math_artifacts": 0,
   "formula_expression_images_replaced": true,
-  "review_status": "stage5_targeted_corrections; pending full expert proofreading",
-  "pending_registry_relations": 22,
+  "review_status": "stage5_followup_source_fidelity_checked; expert proofreading not certified",
+  "pending_registry_relations": 0,
   "active_table_objects": 59,
   "remaining_dangling_math_fragments": [
     "18.2.1: исходный текст содержит формулировку «в объеме не менее, указанному в таблице 18.1»; дополнительное числовое значение в этом месте визуально не обнаружено. Требуется экспертное решение о качестве исходного текста."
@@ -39,34 +39,11 @@
     "TABLE": 59,
     "FIGURE": 71,
     "FORMULA": 15,
-    "RELATION": 34
+    "RELATION": 11
   },
   "unresolved_math_image_fragments": [],
-  "status": "stage5_targeted_corrections; pending full expert proofreading",
-  "pending_registry_relation_ids": [
-    "relation:sto-ckti-10-002-2007:5-2-7-4-01",
-    "relation:sto-ckti-10-002-2007:5-2-7-4-02",
-    "relation:sto-ckti-10-002-2007:5-2-7-4-03",
-    "relation:sto-ckti-10-002-2007:5-2-7-5-01",
-    "relation:sto-ckti-10-002-2007:5-2-7-5-02",
-    "relation:sto-ckti-10-002-2007:5-2-7-5-03",
-    "relation:sto-ckti-10-002-2007:5-2-7-5-04",
-    "relation:sto-ckti-10-002-2007:5-2-7-7-01",
-    "relation:sto-ckti-10-002-2007:11-2-6-1-01",
-    "relation:sto-ckti-10-002-2007:11-2-6-2-01",
-    "relation:sto-ckti-10-002-2007:11-2-6-2-02",
-    "relation:sto-ckti-10-002-2007:11-2-6-3-01",
-    "relation:sto-ckti-10-002-2007:11-2-6-3-02",
-    "relation:sto-ckti-10-002-2007:11-3-2-2-01",
-    "relation:sto-ckti-10-002-2007:20-6-4-01",
-    "relation:sto-ckti-10-002-2007:20-6-4-02",
-    "relation:sto-ckti-10-002-2007:13-3-4-01",
-    "relation:sto-ckti-10-002-2007:21-3-1-01",
-    "relation:sto-ckti-10-002-2007:21-3-1-02",
-    "relation:sto-ckti-10-002-2007:21-3-1-03",
-    "relation:sto-ckti-10-002-2007:21-3-2-01",
-    "relation:sto-ckti-10-002-2007:21-3-3-01"
-  ],
+  "status": "stage5_followup_source_fidelity_checked; expert proofreading not certified",
+  "pending_registry_relation_ids": [],
   "targeted_visual_reconstruction_pages": [
     13,
     31,
@@ -98,10 +75,27 @@
     "new_chunks": 6,
     "status": "targeted_text_corrections_prepared; full expert proofreading not complete",
     "known_followup": [
-      "10.3.2 PDF R/Dₐ > 1,7; existing relation registry uses ≥ 1,7. Marker preserved pending coordinated decision.",
-      "10.3.1 registry relation prose may duplicate surrounding wording during rendering; source marker retained pending coordinated review.",
-      "18.2.1 source wording remains unchanged.",
-      "Missing/altered source text inside registered relation replacements requires separate coordinated check; no unverified numbers inferred."
+      "11.2.6.2: source ±0,01 preserved; no inferred multiplier.",
+      "18.2.1: source wording preserved.",
+      "Stage 6: validate rendering/link behavior; independent expert proofreading not certified."
     ]
+  },
+  "stage5_followup": {
+    "reviewed_pdf_pages": [
+      13,
+      21,
+      31,
+      88,
+      89
+    ],
+    "changed_blocks": 15,
+    "relationship_references_converted": 23,
+    "markers_preserved": 343,
+    "registry_correction": "relation:sto-ckti-10-002-2007:10-3-2-01",
+    "source_uncertainties": [
+      "11.2.6.2: PDF says ±0,01 without a multiplier; preserved without guessing.",
+      "18.2.1: original wording preserved."
+    ],
+    "remaining": "stage 5 source fidelity targeted audit; full expert proofreading is not certified; stage 6 rendering and relationship validation remain."
   }
 }

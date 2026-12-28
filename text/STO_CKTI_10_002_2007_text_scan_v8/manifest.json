@@ -27,7 +27,7 @@
     "text_block_count": 1113,
     "source_pages": 103,
     "version": "v8",
-    "stage5_audit": "targeted_text_corrections"
+    "stage5_audit": "targeted_text_corrections_and_followup"
   },
   "support_files": {
     "text_map": "text_map.json",
@@ -43,7 +43,7 @@
     "figures_captioned": 71,
     "formula_objects": 13,
     "normative_relation_objects": 35,
-    "pending_registry_relations": 22
+    "pending_registry_relations": 0
   },
   "extraction": {
     "method": "PyMuPDF text/layout extraction, visual line clustering, paragraph reconstruction, geometric table filtering and figure-image association",
@@ -60,7 +60,7 @@
       88,
       89
     ],
-    "review_status": "stage5_targeted_corrections; pending full expert proofreading",
+    "review_status": "stage5_followup_source_fidelity_checked; expert proofreading not certified",
     "stage5_text_audit": {
       "source_pdf_pages": 103,
       "automatic_body_lines_compared": 2866,
@@ -79,11 +79,28 @@
       "new_chunks": 6,
       "status": "targeted_text_corrections_prepared; full expert proofreading not complete",
       "known_followup": [
-        "10.3.2 PDF R/Dₐ > 1,7; existing relation registry uses ≥ 1,7. Marker preserved pending coordinated decision.",
-        "10.3.1 registry relation prose may duplicate surrounding wording during rendering; source marker retained pending coordinated review.",
-        "18.2.1 source wording remains unchanged.",
-        "Missing/altered source text inside registered relation replacements requires separate coordinated check; no unverified numbers inferred."
+        "11.2.6.2: source ±0,01 preserved; no inferred multiplier.",
+        "18.2.1: source wording preserved.",
+        "Stage 6: validate rendering/link behavior; independent expert proofreading not certified."
       ]
+    },
+    "stage5_followup": {
+      "reviewed_pdf_pages": [
+        13,
+        21,
+        31,
+        88,
+        89
+      ],
+      "changed_blocks": 15,
+      "relationship_references_converted": 23,
+      "markers_preserved": 343,
+      "registry_correction": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "source_uncertainties": [
+        "11.2.6.2: PDF says ±0,01 without a multiplier; preserved without guessing.",
+        "18.2.1: original wording preserved."
+      ],
+      "remaining": "stage 5 source fidelity targeted audit; full expert proofreading is not certified; stage 6 rendering and relationship validation remain."
     }
   }
 }

@@ -867,7 +867,7 @@
       "source_object_type": "normative_relation",
       "source_clause": "10.3.2",
       "printed_page": 21,
-      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "expression_or_context": "R/Dₐ > 1,7",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
@@ -878,7 +878,7 @@
       "source_object_type": "normative_relation",
       "source_clause": "10.3.2",
       "printed_page": 21,
-      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "expression_or_context": "R/Dₐ > 1,7",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
