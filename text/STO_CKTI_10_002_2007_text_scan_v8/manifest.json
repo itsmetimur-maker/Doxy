@@ -35,7 +35,11 @@
     "objects_index": "objects_index.json",
     "scan_report": "scan_report.md",
     "qa_summary": "qa_summary.json",
-    "chunks_dir": "chunks/"
+    "chunks_dir": "chunks/",
+    "external_document_registry": "../../references/document_registry.json",
+    "external_reference_occurrences": "../../references/reference_occurrences.json",
+    "external_reference_relationships": "../../references/reference_relationships.json",
+    "external_reference_audit": "../../references/reference_audit.json"
   },
   "object_counts": {
     "tables_captioned": 62,
@@ -104,5 +108,42 @@
       ],
       "remaining": "stage 5 source fidelity targeted audit; full expert proofreading is not certified; stage 6 rendering and relationship validation remain."
     }
+  },
+  "external_references": {
+    "entity_type": "external_document",
+    "registry_file": "../../references/document_registry.json",
+    "occurrences_file": "../../references/reference_occurrences.json",
+    "relationships_file": "../../references/reference_relationships.json",
+    "audit_file": "../../references/reference_audit.json",
+    "source_document_id": "doc:sto-ckti-10-002-2007",
+    "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "metrics": {
+      "source_pages_scanned": 103,
+      "figure_previews_reviewed": 71,
+      "pages_with_explicit_reference": 48,
+      "registry_entities": 137,
+      "entity_kinds": {
+        "provenance_document": 9,
+        "normative_document": 120,
+        "standard_series": 5,
+        "unresolved_designation": 1,
+        "unspecified_standard_family": 2
+      },
+      "distinct_cited_designation_keys": 221,
+      "occurrences": 358,
+      "text_occurrences": 286,
+      "table_cell_occurrences": 72,
+      "tables_with_cell_occurrences": 8,
+      "relationship_count": 369,
+      "inter_external_relationships": 11,
+      "entities_listed_in_section_2": 106,
+      "identified_entity_not_listed_section_2": 20,
+      "generic_candidate_mentions": 24,
+      "matched_pdf_text_map_and_document": 286,
+      "matched_pdf_table_cells": 72,
+      "orphans": 0,
+      "explicit_target_locators": 22
+    },
+    "separate_from_internal_object_markers": true
   }
 }

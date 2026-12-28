@@ -1,0 +1,3737 @@
+{
+  "schema": "ntd.external_reference_relationships.v1",
+  "source_document_id": "doc:sto-ckti-10-002-2007",
+  "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+  "base_commit": "b9ea0d0a66f4a5a269d9bacb06d91a696fb265bc",
+  "relationships": [
+    {
+      "id": "xrefrel:0001",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b4fe5010bb82739694f0",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0001",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0002",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ae30bd030a1c05b63c74",
+      "type": "source_replaces_previous",
+      "occurrence_id": "xref:0002",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0003",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:87c10460a2bb69909ec7",
+      "type": "source_replaces_previous",
+      "occurrence_id": "xref:0003",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0004",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b581a38654cb3bceb4bb",
+      "type": "source_replaces_previous",
+      "occurrence_id": "xref:0004",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0005",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:48d0d0b942dc55dec021",
+      "type": "source_replaces_previous",
+      "occurrence_id": "xref:0005",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0006",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:7205c5c1474052e249be",
+      "type": "source_replaces_previous",
+      "occurrence_id": "xref:0006",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0007",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d65a3f7f78073548298",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0007",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0008",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:51123778d2d855887bdb",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0008",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0009",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ba80a503f4fdd7178614",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0009",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0010",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:96a04053835e9333ac45",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0010",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0011",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:d9c39c2a6970477acba0",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0011",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0012",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6c0e167a2ea40063bf7e",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0012",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0013",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8d471f9d44872c6fa518",
+      "type": "source_provenance",
+      "occurrence_id": "xref:0013",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0014",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64aa8fb8fc90682835a0",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0014",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0015",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0015",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0016",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:44c6e3a32900f75d83ce",
+      "type": "bibliography",
+      "occurrence_id": "xref:0016",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0017",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ef35fc82d798f29a31ef",
+      "type": "bibliography",
+      "occurrence_id": "xref:0017",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0018",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:0b6258b1dbf79d61c104",
+      "type": "bibliography",
+      "occurrence_id": "xref:0018",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0019",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5ab064001d67cd00f7dc",
+      "type": "bibliography",
+      "occurrence_id": "xref:0019",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0020",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5b70f6eebef79f528ccb",
+      "type": "bibliography",
+      "occurrence_id": "xref:0020",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0021",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:03caa1d5237c0edbb887",
+      "type": "bibliography",
+      "occurrence_id": "xref:0021",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0022",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f8d21369652d91ef0dea",
+      "type": "bibliography",
+      "occurrence_id": "xref:0022",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0023",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3b7b66ac07958febeece",
+      "type": "bibliography",
+      "occurrence_id": "xref:0023",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0024",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c6c3c287cd48cdb007e7",
+      "type": "bibliography",
+      "occurrence_id": "xref:0024",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0025",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6fe58358e2b235cc9410",
+      "type": "bibliography",
+      "occurrence_id": "xref:0025",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0026",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8c37592afb2d525047fd",
+      "type": "bibliography",
+      "occurrence_id": "xref:0026",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0027",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ed6cf730436e32f808fe",
+      "type": "bibliography",
+      "occurrence_id": "xref:0027",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0028",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:99e038783cdc238e1ca4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0028",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0029",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2fdfbfe8099057fca782",
+      "type": "bibliography",
+      "occurrence_id": "xref:0029",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0030",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:09227e056cfd2ef42ff3",
+      "type": "bibliography",
+      "occurrence_id": "xref:0030",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0031",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:7ebbfe984efb0d76e820",
+      "type": "bibliography",
+      "occurrence_id": "xref:0031",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0032",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:32e4cf7c331d5b4d8921",
+      "type": "bibliography",
+      "occurrence_id": "xref:0032",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0033",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:52567566df0595278d69",
+      "type": "bibliography",
+      "occurrence_id": "xref:0033",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0034",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8257052c5d6eeec30989",
+      "type": "bibliography",
+      "occurrence_id": "xref:0034",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0035",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:d70292e567fc5c939140",
+      "type": "bibliography",
+      "occurrence_id": "xref:0035",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0036",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a48bd72448586d057d15",
+      "type": "bibliography",
+      "occurrence_id": "xref:0036",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0037",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3d281db660bf1811acf5",
+      "type": "bibliography",
+      "occurrence_id": "xref:0037",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0038",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:713a75d874e248f3f478",
+      "type": "bibliography",
+      "occurrence_id": "xref:0038",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0039",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1eb28e26a639618e2949",
+      "type": "bibliography",
+      "occurrence_id": "xref:0039",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0040",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fb987a64513d96be3cd4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0040",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0041",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:117162421770ff742d40",
+      "type": "bibliography",
+      "occurrence_id": "xref:0041",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0042",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2f6eb8445e479bf0b531",
+      "type": "bibliography",
+      "occurrence_id": "xref:0042",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0043",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:03d082ff1cca048bd87d",
+      "type": "bibliography",
+      "occurrence_id": "xref:0043",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0044",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b72b572d6fdd2627172e",
+      "type": "bibliography",
+      "occurrence_id": "xref:0044",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0045",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c2b28ef1e5be7fcae6da",
+      "type": "bibliography",
+      "occurrence_id": "xref:0045",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0046",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "bibliography",
+      "occurrence_id": "xref:0046",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0047",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cca43eeeaa6c6df45a48",
+      "type": "bibliography",
+      "occurrence_id": "xref:0047",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0048",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:60eca62f8ad03db17433",
+      "type": "bibliography",
+      "occurrence_id": "xref:0048",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0049",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64f8ccf6f9d7ffad6627",
+      "type": "bibliography",
+      "occurrence_id": "xref:0049",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0050",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b6926883974a7c987831",
+      "type": "bibliography",
+      "occurrence_id": "xref:0050",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0051",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:dd64e59a6e05269410ba",
+      "type": "bibliography",
+      "occurrence_id": "xref:0051",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0052",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1c984780ceba8ef2903c",
+      "type": "bibliography",
+      "occurrence_id": "xref:0052",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0053",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ecfa2eb281265db49a2c",
+      "type": "bibliography",
+      "occurrence_id": "xref:0053",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0054",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:462f2d998ae4550ff099",
+      "type": "bibliography",
+      "occurrence_id": "xref:0054",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0055",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9893efc8e68fa687b017",
+      "type": "bibliography",
+      "occurrence_id": "xref:0055",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0056",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c1d841cb2bd866b66fb1",
+      "type": "bibliography",
+      "occurrence_id": "xref:0056",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0057",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2401d8fd459d0c997675",
+      "type": "bibliography",
+      "occurrence_id": "xref:0057",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0058",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3e05e261f53b303bcb7d",
+      "type": "bibliography",
+      "occurrence_id": "xref:0058",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0059",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:79e8417064865cabf262",
+      "type": "bibliography",
+      "occurrence_id": "xref:0059",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0060",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:51513e361fc5ae09f6c1",
+      "type": "bibliography",
+      "occurrence_id": "xref:0060",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0061",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:305c5dfa0a6495e73fac",
+      "type": "bibliography",
+      "occurrence_id": "xref:0061",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0062",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:bc788bcb76e77b785e61",
+      "type": "bibliography",
+      "occurrence_id": "xref:0062",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0063",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4824bc079606cf6809a0",
+      "type": "bibliography",
+      "occurrence_id": "xref:0063",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0064",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f67bc94cd333e90d151f",
+      "type": "bibliography",
+      "occurrence_id": "xref:0064",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0065",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a57dc1f55e32269cfd9f",
+      "type": "bibliography",
+      "occurrence_id": "xref:0065",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0066",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6e3f8cdbb3a3ad8a2191",
+      "type": "bibliography",
+      "occurrence_id": "xref:0066",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0067",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:25eadbcffacba5f76977",
+      "type": "bibliography",
+      "occurrence_id": "xref:0067",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0068",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4a8601e9db5d783720a5",
+      "type": "bibliography",
+      "occurrence_id": "xref:0068",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0069",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:df45218c754f3ea673ee",
+      "type": "bibliography",
+      "occurrence_id": "xref:0069",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0070",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ef4e6d9fde1a74d4e432",
+      "type": "bibliography",
+      "occurrence_id": "xref:0070",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0071",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4906569b27bf16552c58",
+      "type": "bibliography",
+      "occurrence_id": "xref:0071",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0072",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1e95091233cb82576606",
+      "type": "bibliography",
+      "occurrence_id": "xref:0072",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0073",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:0be1fb408d19ad1e97c2",
+      "type": "bibliography",
+      "occurrence_id": "xref:0073",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0074",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4bbaf014a51ef523b092",
+      "type": "bibliography",
+      "occurrence_id": "xref:0074",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0075",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:569f983ec3353ff8b836",
+      "type": "bibliography",
+      "occurrence_id": "xref:0075",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0076",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1a903ab5a0a69141e79b",
+      "type": "bibliography",
+      "occurrence_id": "xref:0076",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0077",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:7887b49866884fc4c870",
+      "type": "bibliography",
+      "occurrence_id": "xref:0077",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0078",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:de53aaba7e9915c0e72f",
+      "type": "bibliography",
+      "occurrence_id": "xref:0078",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0079",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:90a0f130f6d20649c1b7",
+      "type": "bibliography",
+      "occurrence_id": "xref:0079",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0080",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f9fd3a495b3ee53fa0e1",
+      "type": "bibliography",
+      "occurrence_id": "xref:0080",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0081",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:e3397c7f060e2f587478",
+      "type": "bibliography",
+      "occurrence_id": "xref:0081",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0082",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2f51a7d0025e818fe51f",
+      "type": "bibliography",
+      "occurrence_id": "xref:0082",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0083",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b4b33b80b1927bd94e7a",
+      "type": "bibliography",
+      "occurrence_id": "xref:0083",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0084",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cf6305ea3a7359511207",
+      "type": "bibliography",
+      "occurrence_id": "xref:0084",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0085",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4d3ac899fe390b2cb5c8",
+      "type": "bibliography",
+      "occurrence_id": "xref:0085",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0086",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "bibliography",
+      "occurrence_id": "xref:0086",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0087",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "bibliography",
+      "occurrence_id": "xref:0087",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0088",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:38974e41985607a0a693",
+      "type": "bibliography",
+      "occurrence_id": "xref:0088",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0089",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2202b93d3ecd444731f2",
+      "type": "bibliography",
+      "occurrence_id": "xref:0089",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0090",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a207697148d2c13f905b",
+      "type": "bibliography",
+      "occurrence_id": "xref:0090",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0091",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:762a84e95dc013464024",
+      "type": "bibliography",
+      "occurrence_id": "xref:0091",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0092",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6d6dd89776ea4807bf86",
+      "type": "bibliography",
+      "occurrence_id": "xref:0092",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0093",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "bibliography",
+      "occurrence_id": "xref:0093",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0094",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "bibliography",
+      "occurrence_id": "xref:0094",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0095",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "alias_mention",
+      "occurrence_id": "xref:0095",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0096",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:24f7580d8beebd193fcd",
+      "type": "bibliography",
+      "occurrence_id": "xref:0096",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0097",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:38dd06be8202bdb39e52",
+      "type": "bibliography",
+      "occurrence_id": "xref:0097",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0098",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:38dd06be8202bdb39e52",
+      "type": "alias_mention",
+      "occurrence_id": "xref:0098",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0099",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0099",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0100",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "bibliography",
+      "occurrence_id": "xref:0100",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0101",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f48caadb26797c3fca9f",
+      "type": "bibliography",
+      "occurrence_id": "xref:0101",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0102",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6f28c4abd994a387664c",
+      "type": "bibliography",
+      "occurrence_id": "xref:0102",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0103",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:510588383756b341c0ea",
+      "type": "bibliography",
+      "occurrence_id": "xref:0103",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0104",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:19ed96e5e953600a716a",
+      "type": "bibliography",
+      "occurrence_id": "xref:0104",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0105",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:812d5b7cf3b6485fad43",
+      "type": "source_editorial_replacement_notice",
+      "occurrence_id": "xref:0105",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0106",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3c7792cb8b78e960941e",
+      "type": "bibliography",
+      "occurrence_id": "xref:0106",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0107",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:e11e9429bc8344888c22",
+      "type": "bibliography",
+      "occurrence_id": "xref:0107",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0108",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:57c1c95307c7c08d1770",
+      "type": "bibliography",
+      "occurrence_id": "xref:0108",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0109",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8f9c8c15785302005104",
+      "type": "bibliography",
+      "occurrence_id": "xref:0109",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0110",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:eb359572ab6a2367be29",
+      "type": "bibliography",
+      "occurrence_id": "xref:0110",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0111",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:11a2ed79167961de26d4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0111",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0112",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:335e92ef7422cc5169ed",
+      "type": "bibliography",
+      "occurrence_id": "xref:0112",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0113",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5c92cc3b7f0a920c7b56",
+      "type": "bibliography",
+      "occurrence_id": "xref:0113",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0114",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "type": "bibliography",
+      "occurrence_id": "xref:0114",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0115",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "bibliography",
+      "occurrence_id": "xref:0115",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0116",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:782b9b64b4b52a7a7444",
+      "type": "bibliography",
+      "occurrence_id": "xref:0116",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0117",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b27f90ce641d10d56063",
+      "type": "bibliography",
+      "occurrence_id": "xref:0117",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0118",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:20aecf01ddf117e7091a",
+      "type": "bibliography",
+      "occurrence_id": "xref:0118",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0119",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c7a85af422042efb3105",
+      "type": "bibliography",
+      "occurrence_id": "xref:0119",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0120",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4695c19bab2f58c353c2",
+      "type": "bibliography",
+      "occurrence_id": "xref:0120",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0121",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9deb28be86446362c0f4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0121",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0122",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:798cc0bf399d7b3e59a4",
+      "type": "bibliography",
+      "occurrence_id": "xref:0122",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0123",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:359bae9af725189df038",
+      "type": "bibliography",
+      "occurrence_id": "xref:0123",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0124",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "bibliography",
+      "occurrence_id": "xref:0124",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0125",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:44c6e3a32900f75d83ce",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0125",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0126",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0126",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0127",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:eb359572ab6a2367be29",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0127",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0128",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0128",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0129",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64aa8fb8fc90682835a0",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0129",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0130",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0130",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0131",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:eb359572ab6a2367be29",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0131",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "подраздела 10.3"
+    },
+    {
+      "id": "xrefrel:0132",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c2b28ef1e5be7fcae6da",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0132",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0133",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:11a2ed79167961de26d4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0133",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0134",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:335e92ef7422cc5169ed",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0134",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0135",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:38dd06be8202bdb39e52",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0135",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0136",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:992b652ba14aa0516360",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0136",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложение А"
+    },
+    {
+      "id": "xrefrel:0137",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:992b652ba14aa0516360",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0137",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0138",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b6926883974a7c987831",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0138",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0139",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:e11e9429bc8344888c22",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0139",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0140",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f80b54e9ad2916b4c06c",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0140",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0141",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1a903ab5a0a69141e79b",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0141",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0142",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8f9c8c15785302005104",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0142",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0143",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:0be1fb408d19ad1e97c2",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0143",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0144",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0144",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0145",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0145",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0146",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cae6208c64e5ccefd2d8",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0146",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0147",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a4a831259c006eba17ea",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0147",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0148",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:99e038783cdc238e1ca4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0148",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0149",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2f6eb8445e479bf0b531",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0149",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0150",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fb987a64513d96be3cd4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0150",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0151",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4906569b27bf16552c58",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0151",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0152",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:d344f9f6094a0060e613",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0152",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0153",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ef4e6d9fde1a74d4e432",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0153",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0154",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0154",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0155",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0155",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0156",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0156",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0157",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0157",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0158",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:f67bc94cd333e90d151f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0158",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0159",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:305c5dfa0a6495e73fac",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0159",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0160",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:1c984780ceba8ef2903c",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0160",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0161",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:dd64e59a6e05269410ba",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0161",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0162",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:713a75d874e248f3f478",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0162",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0163",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:a57dc1f55e32269cfd9f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0163",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0164",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0164",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0165",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:51513e361fc5ae09f6c1",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0165",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0166",
+      "source_id": "STO-CKTI-10.002-2007-T6_1",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0166",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0167",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:992b652ba14aa0516360",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0167",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложении А"
+    },
+    {
+      "id": "xrefrel:0168",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cca43eeeaa6c6df45a48",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0168",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0169",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2fdfbfe8099057fca782",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0169",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0170",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8257052c5d6eeec30989",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0170",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0171",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0171",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0172",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0172",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0173",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0173",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0174",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:f67bc94cd333e90d151f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0174",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0175",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:305c5dfa0a6495e73fac",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0175",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0176",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:2401d8fd459d0c997675",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0176",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0177",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1c984780ceba8ef2903c",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0177",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0178",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:713a75d874e248f3f478",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0178",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0179",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:a57dc1f55e32269cfd9f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0179",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0180",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0180",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0181",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:4824bc079606cf6809a0",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0181",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0182",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:51513e361fc5ae09f6c1",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0182",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0183",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0183",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0184",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1eb28e26a639618e2949",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0184",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0185",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:9893efc8e68fa687b017",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0185",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0186",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0186",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0187",
+      "source_id": "STO-CKTI-10.002-2007-T6_2",
+      "target_id": "ext:7ebbfe984efb0d76e820",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0187",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0188",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0188",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0189",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0189",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0190",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ecfa2eb281265db49a2c",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0190",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0191",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:462f2d998ae4550ff099",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0191",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0192",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0192",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0193",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0193",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0194",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0194",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0195",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0195",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0196",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:f67bc94cd333e90d151f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0196",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0197",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:305c5dfa0a6495e73fac",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0197",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0198",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:2401d8fd459d0c997675",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0198",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0199",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1c984780ceba8ef2903c",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0199",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0200",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:dd64e59a6e05269410ba",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0200",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0201",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:713a75d874e248f3f478",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0201",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0202",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:a57dc1f55e32269cfd9f",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0202",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0203",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0203",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0204",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:4824bc079606cf6809a0",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0204",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0205",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:51513e361fc5ae09f6c1",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0205",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0206",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:7ebbfe984efb0d76e820",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0206",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0207",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0207",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0208",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0208",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0209",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0209",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0210",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0210",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0211",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:25eadbcffacba5f76977",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0211",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0212",
+      "source_id": "STO-CKTI-10.002-2007-T6_3",
+      "target_id": "ext:1eb28e26a639618e2949",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0212",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0213",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:32e4cf7c331d5b4d8921",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0213",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0214",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:79e8417064865cabf262",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0214",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0215",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c1d841cb2bd866b66fb1",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0215",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0216",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:569f983ec3353ff8b836",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0216",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0217",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8ad1b8af2983f84da4f8",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0217",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункт 10.1"
+    },
+    {
+      "id": "xrefrel:0218",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:32e4cf7c331d5b4d8921",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0218",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0219",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:79e8417064865cabf262",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0219",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0220",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4bbaf014a51ef523b092",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0220",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0221",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:32e4cf7c331d5b4d8921",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0221",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0222",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3e05e261f53b303bcb7d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0222",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0223",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c1d841cb2bd866b66fb1",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0223",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0224",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:bc788bcb76e77b785e61",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0224",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0225",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:569f983ec3353ff8b836",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0225",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0226",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ecfa2eb281265db49a2c",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0226",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0227",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:462f2d998ae4550ff099",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0227",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0228",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0228",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0229",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0229",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0230",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0230",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0231",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0231",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункте 8.11.5"
+    },
+    {
+      "id": "xrefrel:0232",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:eb359572ab6a2367be29",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0232",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложения В"
+    },
+    {
+      "id": "xrefrel:0233",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3d281db660bf1811acf5",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0233",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0234",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0234",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0235",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0235",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0236",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0236",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункте 7.4"
+    },
+    {
+      "id": "xrefrel:0237",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c2b28ef1e5be7fcae6da",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0237",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0238",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0238",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0239",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ed6cf730436e32f808fe",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0239",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0240",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0240",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложения С"
+    },
+    {
+      "id": "xrefrel:0241",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cca43eeeaa6c6df45a48",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0241",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0242",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2fdfbfe8099057fca782",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0242",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0243",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0243",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0244",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0244",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0245",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:79e8417064865cabf262",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0245",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0246",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0246",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0247",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0247",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "таблицы 10.3-1"
+    },
+    {
+      "id": "xrefrel:0248",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0248",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "раздела 8.5"
+    },
+    {
+      "id": "xrefrel:0249",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0249",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0250",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0250",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0251",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1cfdaa68d4d8f20bb475",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0251",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложению В"
+    },
+    {
+      "id": "xrefrel:0252",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c4de41399e71affec4a8",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0252",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "рисунку 3"
+    },
+    {
+      "id": "xrefrel:0253",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c02ded16fe6d934acb11",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0253",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0254",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0254",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0255",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:bc788bcb76e77b785e61",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0255",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0256",
+      "source_id": "STO-CKTI-10.002-2007-T17_1",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0256",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0257",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0257",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0258",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0258",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0259",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0259",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "разделом 10.5"
+    },
+    {
+      "id": "xrefrel:0260",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:60eca62f8ad03db17433",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0260",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0261",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3c7792cb8b78e960941e",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0261",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0262",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5c92cc3b7f0a920c7b56",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0262",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0263",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0263",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункт 10.9"
+    },
+    {
+      "id": "xrefrel:0264",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:900981ee15786327bd56",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0264",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0265",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0265",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0266",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "alias_mention",
+      "occurrence_id": "xref:0266",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0267",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0267",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0268",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0268",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0269",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "alias_mention",
+      "occurrence_id": "xref:0269",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0270",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1e95091233cb82576606",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0270",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0271",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:19ed96e5e953600a716a",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0271",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0272",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a207697148d2c13f905b",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0272",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0273",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0273",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0274",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4a8601e9db5d783720a5",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0274",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0275",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:510588383756b341c0ea",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0275",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0276",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:24f7580d8beebd193fcd",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0276",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0277",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:762a84e95dc013464024",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0277",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0278",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0278",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0279",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:69374b09b1681162ba2d",
+      "type": "unspecified_standard_family",
+      "occurrence_id": "xref:0279",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0280",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3f7f07d421dfc0255918",
+      "type": "unspecified_standard_family",
+      "occurrence_id": "xref:0280",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0281",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0281",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0282",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:359bae9af725189df038",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0282",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0283",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0283",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0284",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0284",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0285",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fa0b52c4fdb697f4ebe4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0285",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0286",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0286",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0287",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0287",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0288",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64f8ccf6f9d7ffad6627",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0288",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0289",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0289",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0290",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:569f983ec3353ff8b836",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0290",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0291",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0291",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0292",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1d7bde676f115b9d503d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0292",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0293",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:e3397c7f060e2f587478",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0293",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "Приложение Н"
+    },
+    {
+      "id": "xrefrel:0294",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4d3ac899fe390b2cb5c8",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0294",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0295",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0295",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0296",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:b72b572d6fdd2627172e",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0296",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0297",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0297",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0298",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:09227e056cfd2ef42ff3",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0298",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0299",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0299",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0300",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:713a75d874e248f3f478",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0300",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0301",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0301",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0302",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:2401d8fd459d0c997675",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0302",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0303",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:6b266d17b473e147fffb",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0303",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0304",
+      "source_id": "STO-CKTI-10.002-2007-T20_1",
+      "target_id": "ext:4824bc079606cf6809a0",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0304",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0305",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4b5d401821a00892b6d4",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0305",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "п.5.11.2"
+    },
+    {
+      "id": "xrefrel:0306",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:7887b49866884fc4c870",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0306",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0307",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0307",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "раздела \"Контроль качества сварных соединений\""
+    },
+    {
+      "id": "xrefrel:0308",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0308",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0309",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f48caadb26797c3fca9f",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0309",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0310",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6b872a34feb8e921611d",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0310",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0311",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:a207697148d2c13f905b",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0311",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0312",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:762a84e95dc013464024",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0312",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0313",
+      "source_id": "STO-CKTI-10.002-2007-T23_1",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0313",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0314",
+      "source_id": "STO-CKTI-10.002-2007-T23_1",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0314",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0315",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3c7792cb8b78e960941e",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0315",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0316",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:fbf961168236b4627da9",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0316",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0317",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0317",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0318",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0318",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0319",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0319",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0320",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:1e95091233cb82576606",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0320",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0321",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:4695c19bab2f58c353c2",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0321",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0322",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:4a8601e9db5d783720a5",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0322",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0323",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:510588383756b341c0ea",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0323",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0324",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:25eadbcffacba5f76977",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0324",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0325",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:57c1c95307c7c08d1770",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0325",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0326",
+      "source_id": "STO-CKTI-10.002-2007-T23_3",
+      "target_id": "ext:762a84e95dc013464024",
+      "type": "table_note_reference",
+      "occurrence_id": "xref:0326",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пп.6.3.1. и 6.3.2"
+    },
+    {
+      "id": "xrefrel:0327",
+      "source_id": "STO-CKTI-10.002-2007-T23_4",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0327",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0328",
+      "source_id": "STO-CKTI-10.002-2007-T23_4",
+      "target_id": "ext:f5f7c0c8489619c6b369",
+      "type": "table_contextual_reference",
+      "occurrence_id": "xref:0328",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0329",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:cae6208c64e5ccefd2d8",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0329",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0330",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1e95091233cb82576606",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0330",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0331",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4695c19bab2f58c353c2",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0331",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0332",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4a8601e9db5d783720a5",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0332",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0333",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:510588383756b341c0ea",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0333",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0334",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0334",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0335",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:4695c19bab2f58c353c2",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0335",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0336",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0336",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "разделом \"Гидравлическое испытание\""
+    },
+    {
+      "id": "xrefrel:0337",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:9a0fb0f556eb1276a805",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0337",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "разделом \"Гидравлическое испытание\""
+    },
+    {
+      "id": "xrefrel:0338",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f606b701015bcd2e93a7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0338",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0339",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64aa8fb8fc90682835a0",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0339",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункту 20"
+    },
+    {
+      "id": "xrefrel:0340",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5b70f6eebef79f528ccb",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0340",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0341",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:03caa1d5237c0edbb887",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0341",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0342",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:f8d21369652d91ef0dea",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0342",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0343",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:3b7b66ac07958febeece",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0343",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0344",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:c6c3c287cd48cdb007e7",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0344",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0345",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:64aa8fb8fc90682835a0",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0345",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0346",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2bca4377d2c9e04f1e56",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0346",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0347",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:934fe2cdcb4c27973522",
+      "type": "approval_provenance",
+      "occurrence_id": "xref:0347",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0348",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6fe58358e2b235cc9410",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0348",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0349",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:2be699705dea4be4a9b1",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0349",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0350",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6fe58358e2b235cc9410",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0350",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0351",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:8c37592afb2d525047fd",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0351",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0352",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6fe58358e2b235cc9410",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0352",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0353",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:7887b49866884fc4c870",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0353",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0354",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:0b6258b1dbf79d61c104",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0354",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0355",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:5ab064001d67cd00f7dc",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0355",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0356",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:ef35fc82d798f29a31ef",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0356",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0357",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:6d6dd89776ea4807bf86",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0357",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": null
+    },
+    {
+      "id": "xrefrel:0358",
+      "source_id": "doc:sto-ckti-10-002-2007",
+      "target_id": "ext:de53aaba7e9915c0e72f",
+      "type": "contextual_reference",
+      "occurrence_id": "xref:0358",
+      "source_document_id": "doc:sto-ckti-10-002-2007",
+      "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "target_locator_as_cited": "пункту 5.2.1"
+    },
+    {
+      "id": "xrefrel:0359",
+      "source_id": "ext:992b652ba14aa0516360",
+      "target_id": "ext:b4b33b80b1927bd94e7a",
+      "type": "part_of_cited_series",
+      "evidence_occurrence_ids": [
+        "xref:0083",
+        "xref:0136",
+        "xref:0137",
+        "xref:0167"
+      ],
+      "note": "Часть серии; год части не установлен по источнику."
+    },
+    {
+      "id": "xrefrel:0360",
+      "source_id": "ext:1cfdaa68d4d8f20bb475",
+      "target_id": "ext:b4b33b80b1927bd94e7a",
+      "type": "part_of_cited_series",
+      "evidence_occurrence_ids": [
+        "xref:0083",
+        "xref:0231",
+        "xref:0236",
+        "xref:0240",
+        "xref:0247",
+        "xref:0248",
+        "xref:0251"
+      ],
+      "note": "Часть серии; год части не установлен по источнику."
+    },
+    {
+      "id": "xrefrel:0361",
+      "source_id": "ext:8ad1b8af2983f84da4f8",
+      "target_id": "ext:b4b33b80b1927bd94e7a",
+      "type": "part_of_cited_series",
+      "evidence_occurrence_ids": [
+        "xref:0083",
+        "xref:0217"
+      ],
+      "note": "Часть серии; год части не установлен по источнику."
+    },
+    {
+      "id": "xrefrel:0362",
+      "source_id": "ext:d344f9f6094a0060e613",
+      "target_id": "ext:20aecf01ddf117e7091a",
+      "type": "related_series_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0118",
+        "xref:0152"
+      ],
+      "note": "Широкая ссылка в тексте и обозначение диапазона в разделе 2; конкретная часть и редакция не установлены."
+    },
+    {
+      "id": "xrefrel:0363",
+      "source_id": "ext:a4a831259c006eba17ea",
+      "target_id": "ext:c7a85af422042efb3105",
+      "type": "related_series_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0119",
+        "xref:0147"
+      ],
+      "note": "Широкая ссылка в тексте и обозначение диапазона в разделе 2; конкретная часть и редакция не установлены."
+    },
+    {
+      "id": "xrefrel:0364",
+      "source_id": "ext:cae6208c64e5ccefd2d8",
+      "target_id": "ext:1ca475d67c2c90f5f725",
+      "type": "possible_same_document",
+      "evidence_occurrence_ids": [
+        "xref:0115",
+        "xref:0144",
+        "xref:0146",
+        "xref:0155",
+        "xref:0157",
+        "xref:0164",
+        "xref:0166",
+        "xref:0173",
+        "xref:0180",
+        "xref:0183",
+        "xref:0186",
+        "xref:0188",
+        "xref:0193",
+        "xref:0195",
+        "xref:0203",
+        "xref:0207",
+        "xref:0208",
+        "xref:0209",
+        "xref:0210",
+        "xref:0229",
+        "xref:0329",
+        "xref:0334"
+      ],
+      "note": "В источнике встречаются 3 и З; не отождествлять до подтверждения."
+    },
+    {
+      "id": "xrefrel:0365",
+      "source_id": "ext:19ed96e5e953600a716a",
+      "target_id": "ext:812d5b7cf3b6485fad43",
+      "type": "source_editorial_replacement_claim",
+      "evidence_occurrence_ids": [
+        "xref:0104",
+        "xref:0105"
+      ],
+      "note": "Редакционное примечание на стр. 4, не результат проверки официального статуса."
+    },
+    {
+      "id": "xrefrel:0366",
+      "source_id": "ext:934fe2cdcb4c27973522",
+      "target_id": "ext:2bca4377d2c9e04f1e56",
+      "type": "approval_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0346",
+        "xref:0347"
+      ],
+      "note": "Связь прямо указана в тексте стр. 100."
+    },
+    {
+      "id": "xrefrel:0367",
+      "source_id": "ext:ba80a503f4fdd7178614",
+      "target_id": "ext:51123778d2d855887bdb",
+      "type": "amendment_approval_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0008",
+        "xref:0009"
+      ],
+      "note": "Связь документа об изменении и приказа в предисловии."
+    },
+    {
+      "id": "xrefrel:0368",
+      "source_id": "ext:d9c39c2a6970477acba0",
+      "target_id": "ext:96a04053835e9333ac45",
+      "type": "amendment_approval_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0010",
+        "xref:0011"
+      ],
+      "note": "Связь документа об изменении и приказа в предисловии."
+    },
+    {
+      "id": "xrefrel:0369",
+      "source_id": "ext:8d471f9d44872c6fa518",
+      "target_id": "ext:6c0e167a2ea40063bf7e",
+      "type": "amendment_approval_as_cited",
+      "evidence_occurrence_ids": [
+        "xref:0012",
+        "xref:0013"
+      ],
+      "note": "Связь документа об изменении и приказа в предисловии."
+    }
+  ]
+}

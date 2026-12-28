@@ -1,0 +1,3699 @@
+{
+  "schema": "ntd.external_document_registry.v1",
+  "source_document_id": "doc:sto-ckti-10-002-2007",
+  "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+  "base_commit": "b9ea0d0a66f4a5a269d9bacb06d91a696fb265bc",
+  "documents": [
+    {
+      "id": "ext:3f7f07d421dfc0255918",
+      "entity_type": "external_document",
+      "identity_key": "ASME",
+      "designation": "ASME",
+      "kind": "unspecified_standard_family",
+      "cited_designations": [
+        "ASME"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0280"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:69374b09b1681162ba2d",
+      "entity_type": "external_document",
+      "identity_key": "EN",
+      "designation": "EN",
+      "kind": "unspecified_standard_family",
+      "cited_designations": [
+        "EN"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0279"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:d344f9f6094a0060e613",
+      "entity_type": "external_document",
+      "identity_key": "EN 10028",
+      "designation": "EN 10028",
+      "kind": "standard_series",
+      "cited_designations": [
+        "EN 10028"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0152"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:20aecf01ddf117e7091a",
+      "entity_type": "external_document",
+      "identity_key": "EN 10028-1-2",
+      "designation": "EN 10028-1-2",
+      "kind": "standard_series",
+      "cited_designations": [
+        "EN 10028-1-2"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Листовой стальной прокат, работающий под давлением",
+      "title_evidence_occurrence_id": "xref:0118",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0118"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0118"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 5,
+          "source_text_fragment": "Доступ к международным и зарубежным документам",
+          "type": "source_database_access_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:a4a831259c006eba17ea",
+      "entity_type": "external_document",
+      "identity_key": "EN 10216",
+      "designation": "EN 10216",
+      "kind": "standard_series",
+      "cited_designations": [
+        "EN 10216"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0147"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:c7a85af422042efb3105",
+      "entity_type": "external_document",
+      "identity_key": "EN 10216-1-6",
+      "designation": "EN 10216-1-6",
+      "kind": "standard_series",
+      "cited_designations": [
+        "EN 10216-1-6"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Трубы бесшовные работающие под давлением. Технические условия",
+      "title_evidence_occurrence_id": "xref:0119",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0119"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0119"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 5,
+          "source_text_fragment": "Доступ к международным и зарубежным документам",
+          "type": "source_database_access_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:b27f90ce641d10d56063",
+      "entity_type": "external_document",
+      "identity_key": "EN 760",
+      "designation": "EN 760",
+      "kind": "normative_document",
+      "cited_designations": [
+        "EN 760-1996"
+      ],
+      "explicit_editions": [
+        "EN 760-1996"
+      ],
+      "aliases": [],
+      "title_source": "Материалы, расходуемые при сварке. Флюсы для дуговой сварки под флюсом. Классификация",
+      "title_evidence_occurrence_id": "xref:0117",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0117"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0117"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 5,
+          "source_text_fragment": "Доступ к международным и зарубежным документам",
+          "type": "source_database_access_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:305c5dfa0a6495e73fac",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 10006",
+      "designation": "ГОСТ 10006",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 10006-80",
+        "ГОСТ 10006"
+      ],
+      "explicit_editions": [
+        "ГОСТ 10006-80"
+      ],
+      "aliases": [],
+      "title_source": "Трубы металлические. Метод испытания на растяжение",
+      "title_evidence_occurrence_id": "xref:0061",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0061",
+        "xref:0159",
+        "xref:0175",
+        "xref:0197"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0061"
+      ]
+    },
+    {
+      "id": "ext:bc788bcb76e77b785e61",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 10157",
+      "designation": "ГОСТ 10157",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 10157-79",
+        "ГОСТ 10157"
+      ],
+      "explicit_editions": [
+        "ГОСТ 10157-79"
+      ],
+      "aliases": [],
+      "title_source": "Аргон газообразный и жидкий. Технические условия",
+      "title_evidence_occurrence_id": "xref:0062",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0062",
+        "xref:0224",
+        "xref:0255"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0062"
+      ]
+    },
+    {
+      "id": "ext:4824bc079606cf6809a0",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 10243",
+      "designation": "ГОСТ 10243",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 10243-75",
+        "ГОСТ 10243"
+      ],
+      "explicit_editions": [
+        "ГОСТ 10243-75"
+      ],
+      "aliases": [],
+      "title_source": "Сталь. Метод испытаний и оценки макроструктуры",
+      "title_evidence_occurrence_id": "xref:0063",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0063",
+        "xref:0181",
+        "xref:0204",
+        "xref:0304"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0063"
+      ]
+    },
+    {
+      "id": "ext:99e038783cdc238e1ca4",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 1050",
+      "designation": "ГОСТ 1050",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 1050-2013",
+        "ГОСТ 1050"
+      ],
+      "explicit_editions": [
+        "ГОСТ 1050-2013"
+      ],
+      "aliases": [],
+      "title_source": "Металлопродукция из калиброванных конструкционных качественных и специальных сталей. Общие технические условия",
+      "title_evidence_occurrence_id": "xref:0028",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0028",
+        "xref:0148"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0028"
+      ]
+    },
+    {
+      "id": "ext:2fdfbfe8099057fca782",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 1051",
+      "designation": "ГОСТ 1051",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 1051-73",
+        "ГОСТ 1051"
+      ],
+      "explicit_editions": [
+        "ГОСТ 1051-73"
+      ],
+      "aliases": [],
+      "title_source": "Прокат калиброванный. Общие технические условия",
+      "title_evidence_occurrence_id": "xref:0029",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0029",
+        "xref:0169",
+        "xref:0242"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0029"
+      ]
+    },
+    {
+      "id": "ext:5b70f6eebef79f528ccb",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.2.003",
+      "designation": "ГОСТ 12.2.003",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.2.003-91",
+        "ГОСТ 12.2.003"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.2.003-91"
+      ],
+      "aliases": [],
+      "title_source": "Оборудование производственное. Общие требования безопасности",
+      "title_evidence_occurrence_id": "xref:0020",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0020",
+        "xref:0340"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0020"
+      ]
+    },
+    {
+      "id": "ext:03caa1d5237c0edbb887",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.002",
+      "designation": "ГОСТ 12.3.002",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.002-75",
+        "ГОСТ 12.3.002"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.002-75"
+      ],
+      "aliases": [],
+      "title_source": "Процессы производственные. Общие требования безопасности",
+      "title_evidence_occurrence_id": "xref:0021",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0021",
+        "xref:0341"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0021"
+      ]
+    },
+    {
+      "id": "ext:f8d21369652d91ef0dea",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.003",
+      "designation": "ГОСТ 12.3.003",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.003-86",
+        "ГОСТ 12.3.003"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.003-86"
+      ],
+      "aliases": [],
+      "title_source": "Работы электросварочные. Требования безопасности",
+      "title_evidence_occurrence_id": "xref:0022",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0022",
+        "xref:0342"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0022"
+      ]
+    },
+    {
+      "id": "ext:3b7b66ac07958febeece",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.004",
+      "designation": "ГОСТ 12.3.004",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.004-75",
+        "ГОСТ 12.3.004"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.004-75"
+      ],
+      "aliases": [],
+      "title_source": "Термическая обработка металлов. Общие требования безопасности",
+      "title_evidence_occurrence_id": "xref:0023",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0023",
+        "xref:0343"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0023"
+      ]
+    },
+    {
+      "id": "ext:c6c3c287cd48cdb007e7",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.005",
+      "designation": "ГОСТ 12.3.005",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.005-75",
+        "ГОСТ 12.3.005"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.005-75"
+      ],
+      "aliases": [],
+      "title_source": "Работы окрасочные. Общие требования безопасности",
+      "title_evidence_occurrence_id": "xref:0024",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0024",
+        "xref:0344"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0024"
+      ]
+    },
+    {
+      "id": "ext:6fe58358e2b235cc9410",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.009",
+      "designation": "ГОСТ 12.3.009",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.009-76",
+        "ГОСТ 12.3.009"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.009-76"
+      ],
+      "aliases": [],
+      "title_source": "Работы погрузочно-разгрузочные. Общие требования безопасности",
+      "title_evidence_occurrence_id": "xref:0025",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0025",
+        "xref:0348",
+        "xref:0350",
+        "xref:0352"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0025"
+      ]
+    },
+    {
+      "id": "ext:8c37592afb2d525047fd",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12.3.010",
+      "designation": "ГОСТ 12.3.010",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12.3.010-82",
+        "ГОСТ 12.3.010"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12.3.010-82"
+      ],
+      "aliases": [],
+      "title_source": "Тара производственная. Требования безопасности при эксплуатации",
+      "title_evidence_occurrence_id": "xref:0026",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0026",
+        "xref:0351"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0026"
+      ]
+    },
+    {
+      "id": "ext:f67bc94cd333e90d151f",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 12344",
+      "designation": "ГОСТ 12344",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 12344-2003",
+        "ГОСТ 12344"
+      ],
+      "explicit_editions": [
+        "ГОСТ 12344-2003"
+      ],
+      "aliases": [],
+      "title_source": "Стали легированные и высоколегированные. Методы определения углерода",
+      "title_evidence_occurrence_id": "xref:0064",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0064",
+        "xref:0158",
+        "xref:0174",
+        "xref:0196"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0064"
+      ]
+    },
+    {
+      "id": "ext:a57dc1f55e32269cfd9f",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 14019",
+      "designation": "ГОСТ 14019",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 14019-2003",
+        "ГОСТ 14019"
+      ],
+      "explicit_editions": [
+        "ГОСТ 14019-2003"
+      ],
+      "aliases": [],
+      "title_source": "Материалы металлические. Метод испытания на изгиб",
+      "title_evidence_occurrence_id": "xref:0065",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0065",
+        "xref:0163",
+        "xref:0179",
+        "xref:0202"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0065"
+      ]
+    },
+    {
+      "id": "ext:900981ee15786327bd56",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 14782",
+      "designation": "ГОСТ 14782",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 14782"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0264"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:09227e056cfd2ef42ff3",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 1497",
+      "designation": "ГОСТ 1497",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 1497-84",
+        "ГОСТ 1497"
+      ],
+      "explicit_editions": [
+        "ГОСТ 1497-84"
+      ],
+      "aliases": [],
+      "title_source": "Металлы. Методы испытания на растяжение",
+      "title_evidence_occurrence_id": "xref:0030",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0030",
+        "xref:0298"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0030"
+      ]
+    },
+    {
+      "id": "ext:6e3f8cdbb3a3ad8a2191",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 15150",
+      "designation": "ГОСТ 15150",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 15150-69"
+      ],
+      "explicit_editions": [
+        "ГОСТ 15150-69"
+      ],
+      "aliases": [],
+      "title_source": "Машины, приборы и другие технические изделия. Исполнения для различных климатических районов. Категории, условия эксплуатации, хранения и транспортирования в части воздействия климатических факторов внешней среды",
+      "title_evidence_occurrence_id": "xref:0066",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0066"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0066"
+      ]
+    },
+    {
+      "id": "ext:25eadbcffacba5f76977",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 17410",
+      "designation": "ГОСТ 17410",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 17410-78",
+        "ГОСТ 17410"
+      ],
+      "explicit_editions": [
+        "ГОСТ 17410-78"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Трубы металлические бесшовные цилиндрические. Методы ультразвуковой дефектоскопии",
+      "title_evidence_occurrence_id": "xref:0067",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0067",
+        "xref:0211",
+        "xref:0324"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0067"
+      ]
+    },
+    {
+      "id": "ext:7ebbfe984efb0d76e820",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 1778",
+      "designation": "ГОСТ 1778",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 1778-70",
+        "ГОСТ 1778"
+      ],
+      "explicit_editions": [
+        "ГОСТ 1778-70"
+      ],
+      "aliases": [],
+      "title_source": "Сталь. Металлографические методы определения неметаллических включений",
+      "title_evidence_occurrence_id": "xref:0031",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0031",
+        "xref:0187",
+        "xref:0206"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0031"
+      ]
+    },
+    {
+      "id": "ext:4a8601e9db5d783720a5",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 18442",
+      "designation": "ГОСТ 18442",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 18442-80",
+        "ГОСТ 18442"
+      ],
+      "explicit_editions": [
+        "ГОСТ 18442-80"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Капиллярные методы. Общие требования",
+      "title_evidence_occurrence_id": "xref:0068",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0068",
+        "xref:0274",
+        "xref:0322",
+        "xref:0332"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0068"
+      ]
+    },
+    {
+      "id": "ext:df45218c754f3ea673ee",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 19040",
+      "designation": "ГОСТ 19040",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 19040-81"
+      ],
+      "explicit_editions": [
+        "ГОСТ 19040-81"
+      ],
+      "aliases": [],
+      "title_source": "Трубы металлические. Метод испытания на растяжение при повышенных температурах",
+      "title_evidence_occurrence_id": "xref:0069",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0069"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0069"
+      ]
+    },
+    {
+      "id": "ext:ef4e6d9fde1a74d4e432",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 19281",
+      "designation": "ГОСТ 19281",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 19281-2014",
+        "ГОСТ 19281"
+      ],
+      "explicit_editions": [
+        "ГОСТ 19281-2014"
+      ],
+      "aliases": [],
+      "title_source": "Прокат повышенной прочности. Общие технические условия",
+      "title_evidence_occurrence_id": "xref:0070",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0070",
+        "xref:0153"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0070"
+      ]
+    },
+    {
+      "id": "ext:44c6e3a32900f75d83ce",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2.308",
+      "designation": "ГОСТ 2.308",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2.308-2011",
+        "ГОСТ 2.308"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2.308-2011"
+      ],
+      "aliases": [],
+      "title_source": "ЕСКД. Указание на чертежах допусков форм и расположения поверхностей",
+      "title_evidence_occurrence_id": "xref:0016",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0016",
+        "xref:0125"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0016"
+      ]
+    },
+    {
+      "id": "ext:4906569b27bf16552c58",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 20072",
+      "designation": "ГОСТ 20072",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 20072-74",
+        "ГОСТ 20072"
+      ],
+      "explicit_editions": [
+        "ГОСТ 20072-74"
+      ],
+      "aliases": [],
+      "title_source": "Сталь теплоустойчивая. Технические условия",
+      "title_evidence_occurrence_id": "xref:0071",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0071",
+        "xref:0151"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0071"
+      ]
+    },
+    {
+      "id": "ext:1e95091233cb82576606",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 21105",
+      "designation": "ГОСТ 21105",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 21105-87",
+        "ГОСТ 21105"
+      ],
+      "explicit_editions": [
+        "ГОСТ 21105-87"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Магнитопорошковый метод",
+      "title_evidence_occurrence_id": "xref:0072",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0072",
+        "xref:0270",
+        "xref:0320",
+        "xref:0330"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0072"
+      ]
+    },
+    {
+      "id": "ext:32e4cf7c331d5b4d8921",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2246",
+      "designation": "ГОСТ 2246",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2246-70",
+        "ГОСТ 2246"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2246-70"
+      ],
+      "aliases": [],
+      "title_source": "Проволока стальная сварочная. Технические условия",
+      "title_evidence_occurrence_id": "xref:0032",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0032",
+        "xref:0213",
+        "xref:0218",
+        "xref:0221"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0032"
+      ]
+    },
+    {
+      "id": "ext:0be1fb408d19ad1e97c2",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 22727",
+      "designation": "ГОСТ 22727",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 22727-88",
+        "ГОСТ 22727"
+      ],
+      "explicit_editions": [
+        "ГОСТ 22727-88"
+      ],
+      "aliases": [],
+      "title_source": "Прокат листовой. Методы ультразвукового контроля",
+      "title_evidence_occurrence_id": "xref:0073",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0073",
+        "xref:0143"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0073"
+      ]
+    },
+    {
+      "id": "ext:52567566df0595278d69",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2284",
+      "designation": "ГОСТ 2284",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2284-79"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2284-79"
+      ],
+      "aliases": [],
+      "title_source": "Лента холоднокатаная из углеродистой конструкционной стали. Технические условия",
+      "title_evidence_occurrence_id": "xref:0033",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0033"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0033"
+      ]
+    },
+    {
+      "id": "ext:4bbaf014a51ef523b092",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 23949",
+      "designation": "ГОСТ 23949",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 23949-80",
+        "ГОСТ 23949"
+      ],
+      "explicit_editions": [
+        "ГОСТ 23949-80"
+      ],
+      "aliases": [],
+      "title_source": "Электроды вольфрамовые сварочные неплавящиеся. Технические условия",
+      "title_evidence_occurrence_id": "xref:0074",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0074",
+        "xref:0220"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0074"
+      ]
+    },
+    {
+      "id": "ext:569f983ec3353ff8b836",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 24297",
+      "designation": "ГОСТ 24297",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 24297-2013",
+        "ГОСТ 24297"
+      ],
+      "explicit_editions": [
+        "ГОСТ 24297-2013"
+      ],
+      "aliases": [],
+      "title_source": "Верификация закупленной продукции. Организация проведения и методы контроля",
+      "title_evidence_occurrence_id": "xref:0075",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0075",
+        "xref:0216",
+        "xref:0225",
+        "xref:0290"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0075"
+      ]
+    },
+    {
+      "id": "ext:1a903ab5a0a69141e79b",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 24507",
+      "designation": "ГОСТ 24507",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 24507-80",
+        "ГОСТ 24507"
+      ],
+      "explicit_editions": [
+        "ГОСТ 24507-80"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Поковки из черных и цветных металлов. Методы ультразвуковой дефектоскопии",
+      "title_evidence_occurrence_id": "xref:0076",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0076",
+        "xref:0141"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0076"
+      ]
+    },
+    {
+      "id": "ext:8257052c5d6eeec30989",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2590",
+      "designation": "ГОСТ 2590",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2590-2006",
+        "ГОСТ 2590"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2590-2006"
+      ],
+      "aliases": [],
+      "title_source": "Прокат сортовой стальной горячекатаный круглый. Сортамент",
+      "title_evidence_occurrence_id": "xref:0034",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0034",
+        "xref:0170"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0034"
+      ]
+    },
+    {
+      "id": "ext:d70292e567fc5c939140",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2601",
+      "designation": "ГОСТ 2601",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2601-84"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2601-84"
+      ],
+      "aliases": [],
+      "title_source": "Сварка металлов. Термины и определения основных понятий",
+      "title_evidence_occurrence_id": "xref:0035",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0035"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0035"
+      ]
+    },
+    {
+      "id": "ext:7887b49866884fc4c870",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 26828",
+      "designation": "ГОСТ 26828",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 26828-86",
+        "ГОСТ 26828"
+      ],
+      "explicit_editions": [
+        "ГОСТ 26828-86"
+      ],
+      "aliases": [],
+      "title_source": "Изделия машиностроения и приборостроения. Маркировка",
+      "title_evidence_occurrence_id": "xref:0077",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0077",
+        "xref:0306",
+        "xref:0353"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0077"
+      ]
+    },
+    {
+      "id": "ext:a48bd72448586d057d15",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 2789",
+      "designation": "ГОСТ 2789",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 2789-73"
+      ],
+      "explicit_editions": [
+        "ГОСТ 2789-73"
+      ],
+      "aliases": [],
+      "title_source": "Шероховатость поверхности. Параметры и характеристики",
+      "title_evidence_occurrence_id": "xref:0036",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0036"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0036"
+      ]
+    },
+    {
+      "id": "ext:de53aaba7e9915c0e72f",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 28269",
+      "designation": "ГОСТ 28269",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 28269-89",
+        "ГОСТ 28269"
+      ],
+      "explicit_editions": [
+        "ГОСТ 28269-89"
+      ],
+      "aliases": [],
+      "title_source": "Котлы паровые стационарные большой мощности. Общие технические требования",
+      "title_evidence_occurrence_id": "xref:0078",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0078",
+        "xref:0358"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0078"
+      ]
+    },
+    {
+      "id": "ext:90a0f130f6d20649c1b7",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 28702",
+      "designation": "ГОСТ 28702",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 28702-90"
+      ],
+      "explicit_editions": [
+        "ГОСТ 28702-90"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Толщиномеры ультразвуковые. Общие технические требования",
+      "title_evidence_occurrence_id": "xref:0079",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0079"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0079"
+      ]
+    },
+    {
+      "id": "ext:3d281db660bf1811acf5",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 3619",
+      "designation": "ГОСТ 3619",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 3619-89",
+        "ГОСТ 3619"
+      ],
+      "explicit_editions": [
+        "ГОСТ 3619-89"
+      ],
+      "aliases": [],
+      "title_source": "Котлы паровые стационарные. Типы и основные параметры",
+      "title_evidence_occurrence_id": "xref:0037",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0037",
+        "xref:0233"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0037"
+      ]
+    },
+    {
+      "id": "ext:713a75d874e248f3f478",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 3728",
+      "designation": "ГОСТ 3728",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 3728-78",
+        "ГОСТ 3728"
+      ],
+      "explicit_editions": [
+        "ГОСТ 3728-78"
+      ],
+      "aliases": [],
+      "title_source": "Трубы. Метод испытания на изгиб",
+      "title_evidence_occurrence_id": "xref:0038",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0038",
+        "xref:0162",
+        "xref:0178",
+        "xref:0201",
+        "xref:0300"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0038"
+      ]
+    },
+    {
+      "id": "ext:1eb28e26a639618e2949",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 3845",
+      "designation": "ГОСТ 3845",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 3845-75",
+        "ГОСТ 3845"
+      ],
+      "explicit_editions": [
+        "ГОСТ 3845-75"
+      ],
+      "aliases": [],
+      "title_source": "Трубы металлические. Метод испытания гидравлическим давлением",
+      "title_evidence_occurrence_id": "xref:0039",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0039",
+        "xref:0184",
+        "xref:0212"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0039"
+      ]
+    },
+    {
+      "id": "ext:ed6cf730436e32f808fe",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 427",
+      "designation": "ГОСТ 427",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 427-75",
+        "ГОСТ 427"
+      ],
+      "explicit_editions": [
+        "ГОСТ 427-75"
+      ],
+      "aliases": [],
+      "title_source": "Линейки измерительные металлические. Технические условия",
+      "title_evidence_occurrence_id": "xref:0027",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0027",
+        "xref:0239"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0027"
+      ]
+    },
+    {
+      "id": "ext:fb987a64513d96be3cd4",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 4543",
+      "designation": "ГОСТ 4543",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 4543-71",
+        "ГОСТ 4543"
+      ],
+      "explicit_editions": [
+        "ГОСТ 4543-71"
+      ],
+      "aliases": [],
+      "title_source": "Прокат из легированной конструкционной стали. Технические условия",
+      "title_evidence_occurrence_id": "xref:0040",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0040",
+        "xref:0150"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0040"
+      ]
+    },
+    {
+      "id": "ext:117162421770ff742d40",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 5264",
+      "designation": "ГОСТ 5264",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 5264-80"
+      ],
+      "explicit_editions": [
+        "ГОСТ 5264-80"
+      ],
+      "aliases": [],
+      "title_source": "Ручная дуговая сварка соединения сварные. Основные типы, конструктивные элементы и размеры",
+      "title_evidence_occurrence_id": "xref:0041",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0041"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0041"
+      ]
+    },
+    {
+      "id": "ext:2f6eb8445e479bf0b531",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 5520",
+      "designation": "ГОСТ 5520",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 5520-79",
+        "ГОСТ 5520"
+      ],
+      "explicit_editions": [
+        "ГОСТ 5520-79"
+      ],
+      "aliases": [],
+      "title_source": "Прокат листовой из углеродистой, низколегированной и легированной стали для котлов и сосудов, работающих под давлением. Технические условия",
+      "title_evidence_occurrence_id": "xref:0042",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0042",
+        "xref:0149"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0042"
+      ]
+    },
+    {
+      "id": "ext:03d082ff1cca048bd87d",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 5639",
+      "designation": "ГОСТ 5639",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 5639-82"
+      ],
+      "explicit_editions": [
+        "ГОСТ 5639-82"
+      ],
+      "aliases": [],
+      "title_source": "Стали и сплавы. Методы выявления и определения величины зерна",
+      "title_evidence_occurrence_id": "xref:0043",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0043"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0043"
+      ]
+    },
+    {
+      "id": "ext:b72b572d6fdd2627172e",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 6032",
+      "designation": "ГОСТ 6032",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 6032-2003",
+        "ГОСТ 6032"
+      ],
+      "explicit_editions": [
+        "ГОСТ 6032-2003"
+      ],
+      "aliases": [],
+      "title_source": "Стали и сплавы коррозионно-стойкие. Методы испытаний на стойкость к межкристаллитной коррозии",
+      "title_evidence_occurrence_id": "xref:0044",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0044",
+        "xref:0296"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0044"
+      ]
+    },
+    {
+      "id": "ext:c2b28ef1e5be7fcae6da",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 6533",
+      "designation": "ГОСТ 6533",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 6533-78",
+        "ГОСТ 6533"
+      ],
+      "explicit_editions": [
+        "ГОСТ 6533-78"
+      ],
+      "aliases": [],
+      "title_source": "Днища эллиптические отбортованные стальные для сосудов, аппаратов и котлов. Основные размеры",
+      "title_evidence_occurrence_id": "xref:0045",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0045",
+        "xref:0132",
+        "xref:0237"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0045"
+      ]
+    },
+    {
+      "id": "ext:6b266d17b473e147fffb",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 6996",
+      "designation": "ГОСТ 6996",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 6996-66",
+        "ГОСТ 6996"
+      ],
+      "explicit_editions": [
+        "ГОСТ 6996-66"
+      ],
+      "aliases": [],
+      "title_source": "Сварные соединения. Методы определения механических свойств",
+      "title_evidence_occurrence_id": "xref:0046",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0046",
+        "xref:0291",
+        "xref:0295",
+        "xref:0297",
+        "xref:0299",
+        "xref:0301",
+        "xref:0303"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0046"
+      ]
+    },
+    {
+      "id": "ext:cca43eeeaa6c6df45a48",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 7417",
+      "designation": "ГОСТ 7417",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 7417-75",
+        "ГОСТ 7417"
+      ],
+      "explicit_editions": [
+        "ГОСТ 7417-75"
+      ],
+      "aliases": [],
+      "title_source": "Сталь калиброванная круглая. Сортамент",
+      "title_evidence_occurrence_id": "xref:0047",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0047",
+        "xref:0168",
+        "xref:0241"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0047"
+      ]
+    },
+    {
+      "id": "ext:60eca62f8ad03db17433",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 7512",
+      "designation": "ГОСТ 7512",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 7512-82",
+        "ГОСТ 7512"
+      ],
+      "explicit_editions": [
+        "ГОСТ 7512-82"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Соединения сварные. Радиографический метод",
+      "title_evidence_occurrence_id": "xref:0048",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0048",
+        "xref:0260"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0048"
+      ]
+    },
+    {
+      "id": "ext:64f8ccf6f9d7ffad6627",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 7564",
+      "designation": "ГОСТ 7564",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 7564-97",
+        "ГОСТ 7564"
+      ],
+      "explicit_editions": [
+        "ГОСТ 7564-97"
+      ],
+      "aliases": [],
+      "title_source": "Прокат. Общие правила отбора проб, заготовок и образцов для механических и технологических испытаний",
+      "title_evidence_occurrence_id": "xref:0049",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0049",
+        "xref:0288"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0049"
+      ]
+    },
+    {
+      "id": "ext:b6926883974a7c987831",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 8479",
+      "designation": "ГОСТ 8479",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 8479-70",
+        "ГОСТ 8479"
+      ],
+      "explicit_editions": [
+        "ГОСТ 8479-70"
+      ],
+      "aliases": [],
+      "title_source": "Поковки из конструкционной углеродистой и легированной стали. Общие технические условия",
+      "title_evidence_occurrence_id": "xref:0050",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0050",
+        "xref:0138"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0050"
+      ]
+    },
+    {
+      "id": "ext:dd64e59a6e05269410ba",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 8694",
+      "designation": "ГОСТ 8694",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 8694-75",
+        "ГОСТ 8694"
+      ],
+      "explicit_editions": [
+        "ГОСТ 8694-75"
+      ],
+      "aliases": [],
+      "title_source": "Трубы. Метод испытания на раздачу",
+      "title_evidence_occurrence_id": "xref:0051",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0051",
+        "xref:0161",
+        "xref:0200"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0051"
+      ]
+    },
+    {
+      "id": "ext:1c984780ceba8ef2903c",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 8695",
+      "designation": "ГОСТ 8695",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 8695-75",
+        "ГОСТ 8695"
+      ],
+      "explicit_editions": [
+        "ГОСТ 8695-75"
+      ],
+      "aliases": [],
+      "title_source": "Трубы. Метод испытания на сплющивание",
+      "title_evidence_occurrence_id": "xref:0052",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0052",
+        "xref:0160",
+        "xref:0177",
+        "xref:0199"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0052"
+      ]
+    },
+    {
+      "id": "ext:ecfa2eb281265db49a2c",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 8731",
+      "designation": "ГОСТ 8731",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 8731-74",
+        "ГОСТ 8731"
+      ],
+      "explicit_editions": [
+        "ГОСТ 8731-74"
+      ],
+      "aliases": [],
+      "title_source": "Трубы стальные бесшовные горячедеформированные. Технические требования",
+      "title_evidence_occurrence_id": "xref:0053",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0053",
+        "xref:0190",
+        "xref:0226"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0053"
+      ]
+    },
+    {
+      "id": "ext:462f2d998ae4550ff099",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 8733",
+      "designation": "ГОСТ 8733",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 8733-74",
+        "ГОСТ 8733"
+      ],
+      "explicit_editions": [
+        "ГОСТ 8733-74"
+      ],
+      "aliases": [],
+      "title_source": "Трубы стальные бесшовные холоднодеформированные и теплодеформированные. Технические требования",
+      "title_evidence_occurrence_id": "xref:0054",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0054",
+        "xref:0191",
+        "xref:0227"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0054"
+      ]
+    },
+    {
+      "id": "ext:ef35fc82d798f29a31ef",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9.014",
+      "designation": "ГОСТ 9.014",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9.014-78",
+        "ГОСТ 9.014"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9.014-78"
+      ],
+      "aliases": [],
+      "title_source": "ЕСЗКС. Временная противокоррозионная защита изделий. Общие требования",
+      "title_evidence_occurrence_id": "xref:0017",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0017",
+        "xref:0356"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0017"
+      ]
+    },
+    {
+      "id": "ext:0b6258b1dbf79d61c104",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9.032",
+      "designation": "ГОСТ 9.032",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9.032-74",
+        "ГОСТ 9.032"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9.032-74"
+      ],
+      "aliases": [],
+      "title_source": "ЕСЗКС. Покрытия лакокрасочные. Группы, технические требования и обозначения",
+      "title_evidence_occurrence_id": "xref:0018",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0018",
+        "xref:0354"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0018"
+      ]
+    },
+    {
+      "id": "ext:5ab064001d67cd00f7dc",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9.104",
+      "designation": "ГОСТ 9.104",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9.104-79",
+        "ГОСТ 9.104"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9.104-79"
+      ],
+      "aliases": [],
+      "title_source": "Покрытия лакокрасочные. Группы условий эксплуатации",
+      "title_evidence_occurrence_id": "xref:0019",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0019",
+        "xref:0355"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0019"
+      ]
+    },
+    {
+      "id": "ext:9893efc8e68fa687b017",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9012",
+      "designation": "ГОСТ 9012",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9012-59",
+        "ГОСТ 9012"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9012-59"
+      ],
+      "aliases": [],
+      "title_source": "Металлы. Метод измерения твердости по Бринеллю",
+      "title_evidence_occurrence_id": "xref:0055",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0055",
+        "xref:0185"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0055"
+      ]
+    },
+    {
+      "id": "ext:c1d841cb2bd866b66fb1",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9087",
+      "designation": "ГОСТ 9087",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9087-81",
+        "ГОСТ 9087"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9087-81"
+      ],
+      "aliases": [],
+      "title_source": "Флюсы сварочные плавленые. Технические условия",
+      "title_evidence_occurrence_id": "xref:0056",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0056",
+        "xref:0215",
+        "xref:0223"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0056"
+      ]
+    },
+    {
+      "id": "ext:2401d8fd459d0c997675",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9454",
+      "designation": "ГОСТ 9454",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9454-78",
+        "ГОСТ 9454"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9454-78"
+      ],
+      "aliases": [],
+      "title_source": "Металлы. Метод испытания на ударный изгиб при пониженных, комнатной и повышенных температурах",
+      "title_evidence_occurrence_id": "xref:0057",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0057",
+        "xref:0176",
+        "xref:0198",
+        "xref:0302"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0057"
+      ]
+    },
+    {
+      "id": "ext:3e05e261f53b303bcb7d",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9466",
+      "designation": "ГОСТ 9466",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9466-75",
+        "ГОСТ 9466"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9466-75"
+      ],
+      "aliases": [],
+      "title_source": "Электроды покрытые металлические для ручной дуговой сварки сталей и наплавки. Классификация и общие технические условия",
+      "title_evidence_occurrence_id": "xref:0058",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0058",
+        "xref:0222"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0058"
+      ]
+    },
+    {
+      "id": "ext:79e8417064865cabf262",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9467",
+      "designation": "ГОСТ 9467",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9467-75",
+        "ГОСТ 9467"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9467-75"
+      ],
+      "aliases": [],
+      "title_source": "Электроды покрытые металлические для ручной дуговой сварки конструкционных и теплоустойчивых сталей. Типы",
+      "title_evidence_occurrence_id": "xref:0059",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0059",
+        "xref:0214",
+        "xref:0219",
+        "xref:0245"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0059"
+      ]
+    },
+    {
+      "id": "ext:51513e361fc5ae09f6c1",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ 9651",
+      "designation": "ГОСТ 9651",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ 9651-84",
+        "ГОСТ 9651"
+      ],
+      "explicit_editions": [
+        "ГОСТ 9651-84"
+      ],
+      "aliases": [],
+      "title_source": "Металлы. Методы испытаний на растяжение при повышенных температурах",
+      "title_evidence_occurrence_id": "xref:0060",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0060",
+        "xref:0165",
+        "xref:0182",
+        "xref:0205"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0060"
+      ]
+    },
+    {
+      "id": "ext:f9fd3a495b3ee53fa0e1",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 52222",
+      "designation": "ГОСТ Р 52222",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 52222-2004"
+      ],
+      "explicit_editions": [
+        "ГОСТ Р 52222-2004"
+      ],
+      "aliases": [],
+      "title_source": "Флюсы сварочные плавленые для автоматической сварки. Технические условия",
+      "title_evidence_occurrence_id": "xref:0080",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0080"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0080"
+      ]
+    },
+    {
+      "id": "ext:e3397c7f060e2f587478",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 52630",
+      "designation": "ГОСТ Р 52630",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 52630-2012",
+        "ГОСТ Р 52630"
+      ],
+      "explicit_editions": [
+        "ГОСТ Р 52630-2012"
+      ],
+      "aliases": [],
+      "title_source": "Сосуды и аппараты стальные сварные. Общие технические условия",
+      "title_evidence_occurrence_id": "xref:0081",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0081",
+        "xref:0293"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0081"
+      ]
+    },
+    {
+      "id": "ext:2f51a7d0025e818fe51f",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55614",
+      "designation": "ГОСТ Р 55614",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 55614-2013"
+      ],
+      "explicit_editions": [
+        "ГОСТ Р 55614-2013"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Толщиномеры ультразвуковые. Общие технические требования",
+      "title_evidence_occurrence_id": "xref:0082",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0082"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0082"
+      ]
+    },
+    {
+      "id": "ext:b4b33b80b1927bd94e7a",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55682",
+      "designation": "ГОСТ Р 55682",
+      "kind": "standard_series",
+      "cited_designations": [
+        "ГОСТ Р 55682-2013"
+      ],
+      "explicit_editions": [
+        "ГОСТ Р 55682-2013"
+      ],
+      "aliases": [],
+      "title_source": "Котлы водотрубные и котельно-вспомогательное оборудование (части 1 ÷ 7)",
+      "title_evidence_occurrence_id": "xref:0083",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0083"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0083"
+      ]
+    },
+    {
+      "id": "ext:992b652ba14aa0516360",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55682.2",
+      "designation": "ГОСТ Р 55682.2",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 55682.2"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0136",
+        "xref:0137",
+        "xref:0167"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:1cfdaa68d4d8f20bb475",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55682.5",
+      "designation": "ГОСТ Р 55682.5",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 55682.5"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0231",
+        "xref:0236",
+        "xref:0240",
+        "xref:0247",
+        "xref:0248",
+        "xref:0251"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:8ad1b8af2983f84da4f8",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55682.6",
+      "designation": "ГОСТ Р 55682.6",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 55682.6"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0217"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:cf6305ea3a7359511207",
+      "entity_type": "external_document",
+      "identity_key": "ГОСТ Р 55724",
+      "designation": "ГОСТ Р 55724",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ГОСТ Р 55724-2013"
+      ],
+      "explicit_editions": [
+        "ГОСТ Р 55724-2013"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Соединения сварные. Методы ультразвуковые",
+      "title_evidence_occurrence_id": "xref:0084",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0084"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0084"
+      ]
+    },
+    {
+      "id": "ext:4695c19bab2f58c353c2",
+      "entity_type": "external_document",
+      "identity_key": "И N 23 СД-80",
+      "designation": "И N 23 СД-80",
+      "kind": "normative_document",
+      "cited_designations": [
+        "И N 23 СД-80"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Инструкция по дефектоскопии гибов трубопроводов из перлитной стали",
+      "title_evidence_occurrence_id": "xref:0120",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0120",
+        "xref:0321",
+        "xref:0331",
+        "xref:0335"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0120"
+      ]
+    },
+    {
+      "id": "ext:96a04053835e9333ac45",
+      "entity_type": "external_document",
+      "identity_key": "Извещение БВАИ.150-2014",
+      "designation": "Извещение БВАИ.150-2014",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Извещение БВАИ.150-2014"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0010"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:6c0e167a2ea40063bf7e",
+      "entity_type": "external_document",
+      "identity_key": "Извещение БВАИ.184-2015",
+      "designation": "Извещение БВАИ.184-2015",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Извещение БВАИ.184-2015"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0012"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:51123778d2d855887bdb",
+      "entity_type": "external_document",
+      "identity_key": "Извещение БВАИ.В3-2011",
+      "designation": "Извещение БВАИ.В3-2011",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Извещение БВАИ.В3-2011"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0008"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:510588383756b341c0ea",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.004.101",
+      "designation": "ОСТ 108.004.101",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.004.101-80",
+        "ОСТ 108.004.101"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.004.101-80"
+      ],
+      "aliases": [],
+      "title_source": "Контроль неразрушающий. Люминесцентный, цветной или люминесцентно-цветной. Методы. Основные положения",
+      "title_evidence_occurrence_id": "xref:0103",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0103",
+        "xref:0275",
+        "xref:0323",
+        "xref:0333"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0103"
+      ]
+    },
+    {
+      "id": "ext:19ed96e5e953600a716a",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.004.109",
+      "designation": "ОСТ 108.004.109",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.004.109-80",
+        "ОСТ 108.004.109"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.004.109-80"
+      ],
+      "aliases": [],
+      "title_source": "Швы сварных соединений энергооборудования АЭС. Методика магнитопорошкового контроля",
+      "title_evidence_occurrence_id": "xref:0104",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0104",
+        "xref:0271"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0104"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 4,
+          "source_text_fragment": "На территории Российской Федерации документ не действует",
+          "type": "source_editorial_status_claim",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:3c7792cb8b78e960941e",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.004.110",
+      "designation": "ОСТ 108.004.110",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.004.110-87",
+        "ОСТ 108.004.110"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.004.110-87"
+      ],
+      "aliases": [],
+      "title_source": "Соединения сварные оборудования атомных электростанций. Радиографический контроль",
+      "title_evidence_occurrence_id": "xref:0106",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0106",
+        "xref:0261",
+        "xref:0315"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0106"
+      ]
+    },
+    {
+      "id": "ext:e11e9429bc8344888c22",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.030.113",
+      "designation": "ОСТ 108.030.113",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.030.113-87",
+        "ОСТ 108.030.113"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.030.113-87"
+      ],
+      "aliases": [],
+      "title_source": "Поковки из конструкционной углеродистой и легированной стали для оборудования и трубопроводов тепловых и атомных станций. Технические условия",
+      "title_evidence_occurrence_id": "xref:0107",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0107",
+        "xref:0139"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0107"
+      ]
+    },
+    {
+      "id": "ext:87c10460a2bb69909ec7",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.030.133",
+      "designation": "ОСТ 108.030.133",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.030.133-84"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.030.133-84"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0003"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:ae30bd030a1c05b63c74",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.030.40",
+      "designation": "ОСТ 108.030.40",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.030.40-79"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.030.40-79"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0002"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:57c1c95307c7c08d1770",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.885.01",
+      "designation": "ОСТ 108.885.01",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.885.01-96",
+        "ОСТ 108.885.01"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.885.01-96"
+      ],
+      "aliases": [],
+      "title_source": "Трубы для энергетического оборудования. Методика ультразвукового контроля",
+      "title_evidence_occurrence_id": "xref:0108",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0108",
+        "xref:0325"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0108"
+      ]
+    },
+    {
+      "id": "ext:8f9c8c15785302005104",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 108.958.03",
+      "designation": "ОСТ 108.958.03",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 108.958.03-96",
+        "ОСТ 108.958.03"
+      ],
+      "explicit_editions": [
+        "ОСТ 108.958.03-96"
+      ],
+      "aliases": [],
+      "title_source": "Поковки стальные для энергетического оборудования. Методика ультразвукового контроля",
+      "title_evidence_occurrence_id": "xref:0109",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0109",
+        "xref:0142"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0109"
+      ]
+    },
+    {
+      "id": "ext:6f28c4abd994a387664c",
+      "entity_type": "external_document",
+      "identity_key": "ОСТ 24.948.02",
+      "designation": "ОСТ 24.948.02",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ОСТ 24.948.02-99"
+      ],
+      "explicit_editions": [
+        "ОСТ 24.948.02-99"
+      ],
+      "aliases": [],
+      "title_source": "Флюсы сварочные плавленые для энергомашиностроения. Технические условия",
+      "title_evidence_occurrence_id": "xref:0102",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0102"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0102"
+      ]
+    },
+    {
+      "id": "ext:4d3ac899fe390b2cb5c8",
+      "entity_type": "external_document",
+      "identity_key": "ПБ 03-273",
+      "designation": "ПБ 03-273",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ПБ 03-273-99",
+        "ПБ 03-273"
+      ],
+      "explicit_editions": [
+        "ПБ 03-273-99"
+      ],
+      "aliases": [],
+      "title_source": "Правила аттестации сварщиков и специалистов сварочного производства",
+      "title_evidence_occurrence_id": "xref:0085",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0085",
+        "xref:0294"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0085"
+      ]
+    },
+    {
+      "id": "ext:4b5d401821a00892b6d4",
+      "entity_type": "external_document",
+      "identity_key": "ПБ 10-574",
+      "designation": "ПБ 10-574",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ПБ 10-574"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0305"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:812d5b7cf3b6485fad43",
+      "entity_type": "external_document",
+      "identity_key": "ПНАЭ Г-7-015",
+      "designation": "ПНАЭ Г-7-015",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ПНАЭ Г-7-015-89"
+      ],
+      "explicit_editions": [
+        "ПНАЭ Г-7-015-89"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0105"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:1d65a3f7f78073548298",
+      "entity_type": "external_document",
+      "identity_key": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "designation": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0007"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:2bca4377d2c9e04f1e56",
+      "entity_type": "external_document",
+      "identity_key": "Правила технической эксплуатации электроустановок потребителей",
+      "designation": "Правила технической эксплуатации электроустановок потребителей",
+      "kind": "normative_document",
+      "cited_designations": [
+        "Правила технической эксплуатации электроустановок потребителей"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Правила технической эксплуатации электроустановок потребителей",
+      "title_evidence_occurrence_id": "xref:0346",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0346"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:934fe2cdcb4c27973522",
+      "entity_type": "external_document",
+      "identity_key": "Приказ Минэнерго России от 22.01.03 N 6",
+      "designation": "Приказ Минэнерго России от 22.01.03 N 6",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Приказ Минэнерго России от 22.01.03 N 6"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0347"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:ba80a503f4fdd7178614",
+      "entity_type": "external_document",
+      "identity_key": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "designation": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Приказ ОАО НПО ЦКТИ 02.12.2011"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0009"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:d9c39c2a6970477acba0",
+      "entity_type": "external_document",
+      "identity_key": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "designation": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Приказ ОАО НПО ЦКТИ 24.04.2014"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0011"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:8d471f9d44872c6fa518",
+      "entity_type": "external_document",
+      "identity_key": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "designation": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0013"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:b4fe5010bb82739694f0",
+      "entity_type": "external_document",
+      "identity_key": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "designation": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "kind": "provenance_document",
+      "cited_designations": [
+        "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0001"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:f5f7c0c8489619c6b369",
+      "entity_type": "external_document",
+      "identity_key": "РД 03-606",
+      "designation": "РД 03-606",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 03-606-03",
+        "РД 03-606"
+      ],
+      "explicit_editions": [
+        "РД 03-606-03"
+      ],
+      "aliases": [],
+      "title_source": "Инструкция по визуальному и измерительному контролю",
+      "title_evidence_occurrence_id": "xref:0093",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0093",
+        "xref:0154",
+        "xref:0156",
+        "xref:0171",
+        "xref:0172",
+        "xref:0192",
+        "xref:0194",
+        "xref:0258",
+        "xref:0308",
+        "xref:0313",
+        "xref:0314",
+        "xref:0317",
+        "xref:0318",
+        "xref:0319",
+        "xref:0327",
+        "xref:0328"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0093"
+      ]
+    },
+    {
+      "id": "ext:1d7bde676f115b9d503d",
+      "entity_type": "external_document",
+      "identity_key": "РД 03-615",
+      "designation": "РД 03-615",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 03-615-03",
+        "РД 03-615"
+      ],
+      "explicit_editions": [
+        "РД 03-615-03"
+      ],
+      "aliases": [],
+      "title_source": "Порядок применения сварочных технологий при изготовлении, монтаже, ремонте и реконструкции технических устройств для опасных производственных объектов",
+      "title_evidence_occurrence_id": "xref:0086",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0086",
+        "xref:0126",
+        "xref:0243",
+        "xref:0249",
+        "xref:0256",
+        "xref:0289",
+        "xref:0292"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0086"
+      ]
+    },
+    {
+      "id": "ext:f606b701015bcd2e93a7",
+      "entity_type": "external_document",
+      "identity_key": "РД 10-249",
+      "designation": "РД 10-249",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 10-249-98",
+        "РД 10-249"
+      ],
+      "explicit_editions": [
+        "РД 10-249-98"
+      ],
+      "aliases": [],
+      "title_source": "Нормы расчета на прочность стационарных котлов и трубопроводов пара и горячей воды",
+      "title_evidence_occurrence_id": "xref:0087",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0087",
+        "xref:0128",
+        "xref:0230",
+        "xref:0234",
+        "xref:0235",
+        "xref:0238",
+        "xref:0338"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0087"
+      ]
+    },
+    {
+      "id": "ext:38974e41985607a0a693",
+      "entity_type": "external_document",
+      "identity_key": "РД 10-577",
+      "designation": "РД 10-577",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 10-577-03"
+      ],
+      "explicit_editions": [
+        "РД 10-577-03"
+      ],
+      "aliases": [],
+      "title_source": "Типовая инструкция по контролю металла и продлению срока службы основных элементов котлов, турбин и трубопроводов тепловых электростанций",
+      "title_evidence_occurrence_id": "xref:0088",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0088"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0088"
+      ]
+    },
+    {
+      "id": "ext:2202b93d3ecd444731f2",
+      "entity_type": "external_document",
+      "identity_key": "РД 13-03",
+      "designation": "РД 13-03",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 13-03-2006"
+      ],
+      "explicit_editions": [
+        "РД 13-03-2006"
+      ],
+      "aliases": [],
+      "title_source": "Методические рекомендации о порядке проведения вихретокового контроля технических устройств и сооружений, применяемых и эксплуатируемых на опасных производственных объектах",
+      "title_evidence_occurrence_id": "xref:0089",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0089"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0089"
+      ]
+    },
+    {
+      "id": "ext:a207697148d2c13f905b",
+      "entity_type": "external_document",
+      "identity_key": "РД 13-05",
+      "designation": "РД 13-05",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 13-05-2006",
+        "РД 13-05"
+      ],
+      "explicit_editions": [
+        "РД 13-05-2006"
+      ],
+      "aliases": [],
+      "title_source": "Методические рекомендации о порядке проведения магнитопорошкового контроля технических устройств и сооружений, применяемых и эксплуатируемых на опасных производственных объектах",
+      "title_evidence_occurrence_id": "xref:0090",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0090",
+        "xref:0272",
+        "xref:0311"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0090"
+      ]
+    },
+    {
+      "id": "ext:762a84e95dc013464024",
+      "entity_type": "external_document",
+      "identity_key": "РД 13-06",
+      "designation": "РД 13-06",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 13-06-2006",
+        "РД 13-06"
+      ],
+      "explicit_editions": [
+        "РД 13-06-2006"
+      ],
+      "aliases": [],
+      "title_source": "Методические рекомендации о порядке проведения капиллярного контроля технических устройств и сооружений, применяемых и эксплуатируемых на опасных производственных объектах",
+      "title_evidence_occurrence_id": "xref:0091",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0091",
+        "xref:0277",
+        "xref:0312",
+        "xref:0326"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0091"
+      ]
+    },
+    {
+      "id": "ext:38dd06be8202bdb39e52",
+      "entity_type": "external_document",
+      "identity_key": "РД 153-34.1-003",
+      "designation": "РД 153-34.1-003",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 153-34.1-003-01",
+        "РТМ-1с"
+      ],
+      "explicit_editions": [
+        "РД 153-34.1-003-01"
+      ],
+      "aliases": [
+        "РТМ-1с"
+      ],
+      "title_source": "Сварка, термообработка и контроль трубных систем котлов и трубопроводов при монтаже и ремонте энергетического оборудования",
+      "title_evidence_occurrence_id": "xref:0097",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0097",
+        "xref:0098",
+        "xref:0135"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0097"
+      ]
+    },
+    {
+      "id": "ext:24f7580d8beebd193fcd",
+      "entity_type": "external_document",
+      "identity_key": "РД 153-34.1-17.461",
+      "designation": "РД 153-34.1-17.461",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 153-34.1-17.461-00",
+        "РД 153-34.1-17.461"
+      ],
+      "explicit_editions": [
+        "РД 153-34.1-17.461-00"
+      ],
+      "aliases": [],
+      "title_source": "Методические указания по капиллярному методу контроля сварных соединений, наплавок и основного металла при изготовлении, монтаже, эксплуатации и ремонте оборудования и трубопроводов ТЭС",
+      "title_evidence_occurrence_id": "xref:0096",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0096",
+        "xref:0276"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0096"
+      ]
+    },
+    {
+      "id": "ext:b581a38654cb3bceb4bb",
+      "entity_type": "external_document",
+      "identity_key": "РД 24.031.22",
+      "designation": "РД 24.031.22",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 24.031.22-90"
+      ],
+      "explicit_editions": [
+        "РД 24.031.22-90"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0004"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:48d0d0b942dc55dec021",
+      "entity_type": "external_document",
+      "identity_key": "РД 24.031.23",
+      "designation": "РД 24.031.23",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 24.031.23-90"
+      ],
+      "explicit_editions": [
+        "РД 24.031.23-90"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0005"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:6d6dd89776ea4807bf86",
+      "entity_type": "external_document",
+      "identity_key": "РД 24.982.101",
+      "designation": "РД 24.982.101",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 24.982.101-89",
+        "РД 24.982.101"
+      ],
+      "explicit_editions": [
+        "РД 24.982.101-89"
+      ],
+      "aliases": [],
+      "title_source": "Временная противокоррозионная защита изделий котлостроения. Покрытия лакокрасочные консервационные. Технические требования",
+      "title_evidence_occurrence_id": "xref:0092",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0092",
+        "xref:0357"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0092"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 4,
+          "source_text_fragment": "Документ в информационных продуктах не содержится",
+          "type": "source_database_availability",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:fa0b52c4fdb697f4ebe4",
+      "entity_type": "external_document",
+      "identity_key": "РД 2730.940.102",
+      "designation": "РД 2730.940.102",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 2730.940.102-92",
+        "РД 2730.940.102"
+      ],
+      "explicit_editions": [
+        "РД 2730.940.102-92"
+      ],
+      "aliases": [],
+      "title_source": "Котлы паровые и водогрейные, трубопроводы пара и горячей воды. Сварные соединения. Общие требования",
+      "title_evidence_occurrence_id": "xref:0099",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0099",
+        "xref:0244",
+        "xref:0246",
+        "xref:0250",
+        "xref:0254",
+        "xref:0284",
+        "xref:0285"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0099"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 4,
+          "source_text_fragment": "Документы, упомянутые здесь и далее по тексту, являются авторской разработкой",
+          "type": "source_database_authorship_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:6b872a34feb8e921611d",
+      "entity_type": "external_document",
+      "identity_key": "РД 2730.940.103",
+      "designation": "РД 2730.940.103",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 2730.940.103-92",
+        "РД 2730.940.103"
+      ],
+      "explicit_editions": [
+        "РД 2730.940.103-92"
+      ],
+      "aliases": [],
+      "title_source": "Котлы паровые и водогрейные, трубопроводы пара и горячей воды. Сварные соединения. Контроль качества",
+      "title_evidence_occurrence_id": "xref:0100",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0100",
+        "xref:0257",
+        "xref:0259",
+        "xref:0263",
+        "xref:0267",
+        "xref:0273",
+        "xref:0278",
+        "xref:0281",
+        "xref:0283",
+        "xref:0286",
+        "xref:0287",
+        "xref:0310"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0100"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 4,
+          "source_text_fragment": "Документы, упомянутые здесь и далее по тексту, являются авторской разработкой",
+          "type": "source_database_authorship_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:359bae9af725189df038",
+      "entity_type": "external_document",
+      "identity_key": "РД 34 10.122",
+      "designation": "РД 34 10.122",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 34 10.122-94",
+        "РД 34 10.122"
+      ],
+      "explicit_editions": [
+        "РД 34 10.122-94"
+      ],
+      "aliases": [],
+      "title_source": "Унифицированная методика стилоскопирования деталей и сварных швов энергетических установок",
+      "title_evidence_occurrence_id": "xref:0123",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0123",
+        "xref:0282"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0123"
+      ]
+    },
+    {
+      "id": "ext:fbf961168236b4627da9",
+      "entity_type": "external_document",
+      "identity_key": "РД 34.17.302",
+      "designation": "РД 34.17.302",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РД 34.17.302-97",
+        "ОП N 501 ЦД",
+        "РД 34.17.302"
+      ],
+      "explicit_editions": [
+        "РД 34.17.302-97"
+      ],
+      "aliases": [
+        "ОП N 501 ЦД"
+      ],
+      "title_source": "Котлы паровые и водогрейные. Трубопроводы пара и горячей воды, сосуды. Сварные соединения. Контроль качества. Ультразвуковой контроль. Основные положения",
+      "title_evidence_occurrence_id": "xref:0094",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0094",
+        "xref:0095",
+        "xref:0265",
+        "xref:0266",
+        "xref:0268",
+        "xref:0269",
+        "xref:0316"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0094"
+      ]
+    },
+    {
+      "id": "ext:f48caadb26797c3fca9f",
+      "entity_type": "external_document",
+      "identity_key": "РТМ 108.004.56",
+      "designation": "РТМ 108.004.56",
+      "kind": "normative_document",
+      "cited_designations": [
+        "РТМ 108.004.56-80",
+        "РТМ 108.004.56"
+      ],
+      "explicit_editions": [
+        "РТМ 108.004.56-80"
+      ],
+      "aliases": [],
+      "title_source": "Выбор и назначения средств измерения линейных размеров и отклонения от прямолинейности и плоскостности",
+      "title_evidence_occurrence_id": "xref:0101",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0101",
+        "xref:0309"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0101"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 4,
+          "source_text_fragment": "Документы, упомянутые здесь и далее по тексту, являются авторской разработкой",
+          "type": "source_database_authorship_note",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:5c92cc3b7f0a920c7b56",
+      "entity_type": "external_document",
+      "identity_key": "СДОС-01",
+      "designation": "СДОС-01",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СДОС-01-2008",
+        "СДОС-01"
+      ],
+      "explicit_editions": [
+        "СДОС-01-2008"
+      ],
+      "aliases": [],
+      "title_source": "Методические рекомендации о порядке проведения радиационного контроля технических устройств и сооружений, применяемых и эксплуатируемых на опасных производственных объектах",
+      "title_evidence_occurrence_id": "xref:0113",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0113",
+        "xref:0262"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0113"
+      ],
+      "source_editorial_notes": [
+        {
+          "pdf_page": 5,
+          "source_text_fragment": "Документ в информационных продуктах не содержится",
+          "type": "source_database_availability",
+          "current_status_verified": false
+        }
+      ]
+    },
+    {
+      "id": "ext:eb359572ab6a2367be29",
+      "entity_type": "external_document",
+      "identity_key": "СТО ЦКТИ 10.003",
+      "designation": "СТО ЦКТИ 10.003",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СТО ЦКТИ 10.003-2007",
+        "СТО ЦКТИ 10.003"
+      ],
+      "explicit_editions": [
+        "СТО ЦКТИ 10.003-2007"
+      ],
+      "aliases": [],
+      "title_source": "Трубопроводы пара и горячей воды тепловых станций. Общие технические требования к изготовлению",
+      "title_evidence_occurrence_id": "xref:0110",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0110",
+        "xref:0127",
+        "xref:0131",
+        "xref:0232"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0110"
+      ]
+    },
+    {
+      "id": "ext:c4de41399e71affec4a8",
+      "entity_type": "external_document",
+      "identity_key": "СТО ЦКТИ 462.01",
+      "designation": "СТО ЦКТИ 462.01",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СТО ЦКТИ 462.01-2009"
+      ],
+      "explicit_editions": [
+        "СТО ЦКТИ 462.01-2009"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0252"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:c02ded16fe6d934acb11",
+      "entity_type": "external_document",
+      "identity_key": "СТО ЦКТИ 462.05",
+      "designation": "СТО ЦКТИ 462.05",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СТО ЦКТИ 462.05-2009"
+      ],
+      "explicit_editions": [
+        "СТО ЦКТИ 462.05-2009"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0253"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:11a2ed79167961de26d4",
+      "entity_type": "external_document",
+      "identity_key": "СТО ЦКТИ 504.01",
+      "designation": "СТО ЦКТИ 504.01",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СТО ЦКТИ 504.01-2009",
+        "СТО ЦКТИ 504.01"
+      ],
+      "explicit_editions": [
+        "СТО ЦКТИ 504.01-2009"
+      ],
+      "aliases": [],
+      "title_source": "Донышки приварные для трубопроводов тепловых станций. Конструкция и размеры",
+      "title_evidence_occurrence_id": "xref:0111",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0111",
+        "xref:0133"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0111"
+      ]
+    },
+    {
+      "id": "ext:335e92ef7422cc5169ed",
+      "entity_type": "external_document",
+      "identity_key": "СТО ЦКТИ 504.02",
+      "designation": "СТО ЦКТИ 504.02",
+      "kind": "normative_document",
+      "cited_designations": [
+        "СТО ЦКТИ 504.02-2009",
+        "СТО ЦКТИ 504.02"
+      ],
+      "explicit_editions": [
+        "СТО ЦКТИ 504.02-2009"
+      ],
+      "aliases": [],
+      "title_source": "Донышки приварные для паропроводов тепловых станций. Конструкция и размеры",
+      "title_evidence_occurrence_id": "xref:0112",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0112",
+        "xref:0134"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0112"
+      ]
+    },
+    {
+      "id": "ext:64aa8fb8fc90682835a0",
+      "entity_type": "external_document",
+      "identity_key": "ТР ТС 032/2013",
+      "designation": "ТР ТС 032/2013",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТР ТС 032/2013"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0014",
+        "xref:0129",
+        "xref:0339",
+        "xref:0345"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:7205c5c1474052e249be",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 108-970",
+      "designation": "ТУ 108-970",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 108-970-90"
+      ],
+      "explicit_editions": [
+        "ТУ 108-970-90"
+      ],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0006"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:798cc0bf399d7b3e59a4",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 1301-039-00212179",
+      "designation": "ТУ 1301-039-00212179",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 1301-039-00212179-2010"
+      ],
+      "explicit_editions": [
+        "ТУ 1301-039-00212179-2010"
+      ],
+      "aliases": [],
+      "title_source": "Трубы бесшовные из углеродистой и легированных сталей, изготовленные методом ЭШВ, для трубопроводов ТЭС и АЭС. Технические условия",
+      "title_evidence_occurrence_id": "xref:0122",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0122"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0122"
+      ]
+    },
+    {
+      "id": "ext:9deb28be86446362c0f4",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 1310-030-00212179",
+      "designation": "ТУ 1310-030-00212179",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 1310-030-00212179-2007"
+      ],
+      "explicit_editions": [
+        "ТУ 1310-030-00212179-2007"
+      ],
+      "aliases": [],
+      "title_source": "Трубы бесшовные горячедеформированные механически обработанные из углеродистой и легированных марок стали для трубопроводов ТЭС и АЭС. Технические условия",
+      "title_evidence_occurrence_id": "xref:0121",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0121"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0121"
+      ]
+    },
+    {
+      "id": "ext:f80b54e9ad2916b4c06c",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 14-1-1529",
+      "designation": "ТУ 14-1-1529",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 14-1-1529"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0140"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:782b9b64b4b52a7a7444",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 14-14-1059",
+      "designation": "ТУ 14-14-1059",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 14-14-1059-80"
+      ],
+      "explicit_editions": [
+        "ТУ 14-14-1059-80"
+      ],
+      "aliases": [],
+      "title_source": "Проволока порошковая марки ПП-АН8. Технические условия",
+      "title_evidence_occurrence_id": "xref:0116",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0116"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0116"
+      ]
+    },
+    {
+      "id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 14-3-190",
+      "designation": "ТУ 14-3-190",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 14-3-190-2004",
+        "ТУ 14-3-190"
+      ],
+      "explicit_editions": [
+        "ТУ 14-3-190-2004"
+      ],
+      "aliases": [],
+      "title_source": "Трубы стальные бесшовные для котельных установок и трубопроводов. Технические условия",
+      "title_evidence_occurrence_id": "xref:0114",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0114",
+        "xref:0145",
+        "xref:0189",
+        "xref:0228"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0114"
+      ]
+    },
+    {
+      "id": "ext:cae6208c64e5ccefd2d8",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 14-3Р-55",
+      "designation": "ТУ 14-3Р-55",
+      "kind": "unresolved_designation",
+      "cited_designations": [
+        "ТУ 14-3Р-55"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": null,
+      "title_evidence_occurrence_id": null,
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0146",
+        "xref:0329"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:1ca475d67c2c90f5f725",
+      "entity_type": "external_document",
+      "identity_key": "ТУ 14-ЗР-55",
+      "designation": "ТУ 14-ЗР-55",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ТУ 14-ЗР-55-2001",
+        "ТУ 14-ЗР-55"
+      ],
+      "explicit_editions": [
+        "ТУ 14-ЗР-55-2001"
+      ],
+      "aliases": [],
+      "title_source": "Трубы стальные бесшовные для паровых котлов и трубопроводов. Технические условия",
+      "title_evidence_occurrence_id": "xref:0115",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0115",
+        "xref:0144",
+        "xref:0155",
+        "xref:0157",
+        "xref:0164",
+        "xref:0166",
+        "xref:0173",
+        "xref:0180",
+        "xref:0183",
+        "xref:0186",
+        "xref:0188",
+        "xref:0193",
+        "xref:0195",
+        "xref:0203",
+        "xref:0207",
+        "xref:0208",
+        "xref:0209",
+        "xref:0210",
+        "xref:0229",
+        "xref:0334"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0115"
+      ]
+    },
+    {
+      "id": "ext:2be699705dea4be4a9b1",
+      "entity_type": "external_document",
+      "identity_key": "Технические условия погрузки и крепления грузов",
+      "designation": "Технические условия погрузки и крепления грузов",
+      "kind": "normative_document",
+      "cited_designations": [
+        "Технические условия погрузки и крепления грузов"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Технические условия погрузки и крепления грузов",
+      "title_evidence_occurrence_id": "xref:0349",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0349"
+      ],
+      "bibliography_occurrence_ids": []
+    },
+    {
+      "id": "ext:9a0fb0f556eb1276a805",
+      "entity_type": "external_document",
+      "identity_key": "ФНП",
+      "designation": "ФНП",
+      "kind": "normative_document",
+      "cited_designations": [
+        "ФНП"
+      ],
+      "explicit_editions": [],
+      "aliases": [],
+      "title_source": "Федеральные нормы и правила в области промышленной безопасности. Правила промышленной безопасности опасных производственных объектов, на которых используется оборудование, работающее под избыточным давлением",
+      "title_evidence_occurrence_id": "xref:0124",
+      "validity_status": "not_verified",
+      "content_status": "not_loaded",
+      "official_url": null,
+      "occurrence_ids": [
+        "xref:0015",
+        "xref:0124",
+        "xref:0130",
+        "xref:0307",
+        "xref:0336",
+        "xref:0337"
+      ],
+      "bibliography_occurrence_ids": [
+        "xref:0124"
+      ]
+    }
+  ]
+}

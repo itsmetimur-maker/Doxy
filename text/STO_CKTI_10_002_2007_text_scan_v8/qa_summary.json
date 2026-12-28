@@ -108,5 +108,45 @@
     "table_note_references": 3,
     "recovered_symbol_pngs": 6,
     "status": "static_cross_object_link_audit_completed; runtime integration and official validity not verified"
+  },
+  "stage72_external_reference_audit": {
+    "status": "prepared_pending_repository_publication",
+    "source_pages_scanned": 103,
+    "figure_previews_reviewed": 71,
+    "pages_with_explicit_reference": 48,
+    "registry_entities": 137,
+    "entity_kinds": {
+      "provenance_document": 9,
+      "normative_document": 120,
+      "standard_series": 5,
+      "unresolved_designation": 1,
+      "unspecified_standard_family": 2
+    },
+    "distinct_cited_designation_keys": 221,
+    "occurrences": 358,
+    "text_occurrences": 286,
+    "table_cell_occurrences": 72,
+    "tables_with_cell_occurrences": 8,
+    "relationship_count": 369,
+    "inter_external_relationships": 11,
+    "entities_listed_in_section_2": 106,
+    "identified_entity_not_listed_section_2": 20,
+    "generic_candidate_mentions": 24,
+    "matched_pdf_text_map_and_document": 286,
+    "matched_pdf_table_cells": 72,
+    "orphans": 0,
+    "explicit_target_locators": 22,
+    "source_fidelity_corrections": [
+      {
+        "file": "tables/T23_03.json",
+        "page": 94,
+        "change": "В строке дефектоскопии убрано отсутствующее в источнике слово «вихретоковая»; уточнены номера изменений по подписи после таблицы. Примечания 1 и 2 сохраняются в текстовом слое."
+      },
+      {
+        "file": "tables/T23_04.json",
+        "page": 94,
+        "change": "Удалены отсутствующие в PDF строка контроля и примечание ***; сохранены две фактические сноски. Изм. N 1, 3 уже находится в document.md после таблицы. Исключены 3 ложные ссылки: РД-13-06, РД-13-03, ТУ 14-ЗР-55 (последняя была продублирована в notes)."
+      }
+    ]
   }
 }
