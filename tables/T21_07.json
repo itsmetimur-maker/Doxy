@@ -1,194 +1,178 @@
-{
-    "schema":  "tka.table.v3",
-    "schema_version":  3,
-    "document":  {
-                     "designation":  "СТО ЦКТИ 10.002-2007"
-                 },
-    "table":  {
-                  "id":  "STO-CKTI-10.002-2007-T21_7",
-                  "number":  "21.7",
-                  "title":  "Предельные отклонения положения приварных деталей",
-                  "section":  "21",
-                  "source_clause":  "21.2.9",
-                  "row_count":  5,
-                  "column_count":  2,
-                  "header_row_count":  1,
-                  "rows":  [
-                               {
-                                   "kind":  "header",
-                                   "cells":  [
-                                                 {
-                                                     "kind":  "header",
-                                                     "text":  "Размеры",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Размеры",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 },
-                                                 {
-                                                     "kind":  "header",
-                                                     "text":  "Предельные отклонения",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Предельные отклонения",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 }
-                                             ]
-                               },
-                               {
-                                   "kind":  "data",
-                                   "cells":  [
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "Шаг приварных деталей t",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Шаг приварных деталей t",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 },
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "±2,5",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "±2,5",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 }
-                                             ]
-                               },
-                               {
-                                   "kind":  "data",
-                                   "cells":  [
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "Расстояние между крайними приварными деталями T",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Расстояние между крайними приварными деталями T",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 },
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "±5,0",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "±5,0",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 }
-                                             ]
-                               },
-                               {
-                                   "kind":  "data",
-                                   "cells":  [
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "Расстояние от крайней приварной детали до гиба l₁",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Расстояние от крайней приварной детали до гиба l₁",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 },
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "±3,0",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "±3,0",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 }
-                                             ]
-                               },
-                               {
-                                   "kind":  "data",
-                                   "cells":  [
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "Смещение и перекос оси приварной детали от номинального расположения, y",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "Смещение и перекос оси приварной детали от номинального расположения, y",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 },
-                                                 {
-                                                     "kind":  "data",
-                                                     "text":  "±3,0",
-                                                     "segments":  [
-                                                                      {
-                                                                          "text":  "±3,0",
-                                                                          "marks":  {
-
-                                                                                    }
-                                                                      }
-                                                                  ]
-                                                 }
-                                             ]
-                               }
-                           ],
-                  "notes":  "Измененная редакция, Изм. № 1.",
-                  "review":  {
-                                 "status":  "source_verified",
-                                 "structure_verified":  true,
-                                 "values_verified":  true,
-                                 "source_crosscheck":  true
-                             }
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "STO-CKTI-10.002-2007-T21_7",
+    "number": "21.7",
+    "title": "Предельные отклонения положения приварных деталей",
+    "section": "21",
+    "source_clause": "21.2.9",
+    "row_count": 5,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения",
+            "segments": [
+              {
+                "text": "Предельные отклонения",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг приварных деталей t",
+            "segments": [
+              {
+                "text": "Шаг приварных деталей t",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,5",
+            "segments": [
+              {
+                "text": "±2,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между крайними приварными деталями T",
+            "segments": [
+              {
+                "text": "Расстояние между крайними приварными деталями T",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5,0",
+            "segments": [
+              {
+                "text": "±5,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние от крайней приварной детали до гиба l",
+            "segments": [
+              {
+                "text": "Расстояние от крайней приварной детали до гиба ",
+                "marks": {}
               },
-    "provenance":  {
-                       "representation":  "transcribed_from_pdf_page_image",
-                       "source_title":  "СТО ЦКТИ 10.002-2007. Переиздание 2011 года с изменениями № 1 и № 2",
-                       "source_file":  "https://bkstroy.ru/wp-content/uploads/2025/08/100021.pdf",
-                       "source_pdf_page":  85,
-                       "source_printed_page":  81,
-                       "cell_text_preserved":  true,
-                       "formatting":  [
-                                          "italic",
-                                          "subscript",
-                                          "superscript",
-                                          "bold"
-                                      ],
-                       "cell_semantics":  "per_cell_th_td",
-                       "merged_cells":  {
-                                            "encoding":  "rowspan_colspan",
-                                            "merge_reversible":  true
-                                        },
-                       "transcription_method":  "visual reading of PDF page images, cross-checked against the PDF text layer",
-                       "quality_issues":  [
-
-                                          ]
-                   }
+              {
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0",
+            "segments": [
+              {
+                "text": "±3,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Смещение и перекос оси приварной детали от номинального расположения, y",
+            "segments": [
+              {
+                "text": "Смещение и перекос оси приварной детали от номинального расположения, y",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0",
+            "segments": [
+              {
+                "text": "±3,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "Измененная редакция, Изм. № 1.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "transcribed_from_pdf_page_image",
+    "source_title": "СТО ЦКТИ 10.002-2007. Переиздание 2011 года с изменениями № 1 и № 2",
+    "source_file": "https://bkstroy.ru/wp-content/uploads/2025/08/100021.pdf",
+    "source_pdf_page": 85,
+    "source_printed_page": 81,
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "subscript",
+      "superscript",
+      "bold"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    },
+    "transcription_method": "visual reading of PDF page images, cross-checked against the PDF text layer",
+    "quality_issues": []
+  }
 }

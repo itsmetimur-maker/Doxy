@@ -4254,7 +4254,7 @@
     },
     {
       "id": "occurrence:0172",
-      "symbol_notation": "Б",
+      "symbol_notation": "B",
       "source_object_id": "STO-CKTI-10.002-2007-T21_10",
       "source_object_type": "table",
       "source_clause": "21.2.13",
@@ -4263,9 +4263,9 @@
         88
       ],
       "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Б",
+      "expression_or_context": "B",
       "status": "mapped_to_table_cell",
-      "verification_basis": "table_json_segment_markup",
+      "verification_basis": "user_supplied_table_screenshot_and_explicit_latin_encoding",
       "match_method": "segment_markup_rendering",
       "table_number": "21.10",
       "table_file": "T21_10.json",
@@ -4277,14 +4277,14 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "data",
-      "raw_cell_text": "Б",
+      "raw_cell_text": "B",
       "match_count": 1,
       "match_offsets": [
         0
       ],
       "match_offset_unit": "UTF-16 code units",
       "table_review_status": "source_verified",
-      "candidate_id": "table-symbol:tables_21_1_and_21_7_to_21_10:04",
+      "candidate_id": "table-symbol:tables_21_1_and_21_7_to_21_10:20",
       "candidate_group_id": "tables_21_1_and_21_7_to_21_10"
     },
     {
@@ -4569,7 +4569,7 @@
     },
     {
       "id": "occurrence:0181",
-      "symbol_notation": "l₁",
+      "symbol_notation": "l",
       "source_object_id": "STO-CKTI-10.002-2007-T21_7",
       "source_object_type": "table",
       "source_clause": "21.2.9",
@@ -4578,9 +4578,9 @@
         86
       ],
       "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Расстояние от крайней приварной детали до гиба l₁",
+      "expression_or_context": "Расстояние от крайней приварной детали до гиба l",
       "status": "mapped_to_table_cell",
-      "verification_basis": "table_json_segment_markup",
+      "verification_basis": "user_supplied_table_screenshot_and_figure_crosscheck",
       "match_method": "segment_markup_rendering",
       "table_number": "21.7",
       "table_file": "T21_07.json",
@@ -4592,7 +4592,7 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "data",
-      "raw_cell_text": "Расстояние от крайней приварной детали до гиба l₁",
+      "raw_cell_text": "Расстояние от крайней приварной детали до гиба l",
       "match_count": 1,
       "match_offsets": [
         47
