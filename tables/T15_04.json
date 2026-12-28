@@ -155,7 +155,7 @@
           },
           {
             "kind": "header",
-            "text": "n1м2, шт.",
+            "text": "n1м², шт.",
             "segments": [
               {
                 "text": "n",
@@ -164,7 +164,7 @@
                 }
               },
               {
-                "text": "1м2",
+                "text": "1м²",
                 "marks": {
                   "sub": true
                 }
