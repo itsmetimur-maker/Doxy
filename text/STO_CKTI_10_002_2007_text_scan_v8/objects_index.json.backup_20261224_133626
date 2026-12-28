@@ -1,0 +1,6835 @@
+{
+  "schema": "ntd.document_object_index.v1",
+  "document_id": "doc:sto-ckti-10-002-2007",
+  "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "objects": [
+    {
+      "id": "STO-CKTI-10.002-2007-T3_1",
+      "type": "table",
+      "number": "3.1",
+      "status": "available_json",
+      "source_pdf_page": 7,
+      "source_bbox_pt": [
+        23.47,
+        745.5,
+        70.1,
+        754.98
+      ],
+      "caption_source_text": "Таблица 3.1",
+      "file_path": "tables/T03_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 7,
+          "source_bbox_pt": [
+            23.47,
+            745.5,
+            70.1,
+            754.98
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 7,
+          "bbox_pt": [
+            0.0,
+            764.05,
+            594.75,
+            810.5
+          ],
+          "rows_detected": 2,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T3_2",
+      "type": "table",
+      "number": "3.2",
+      "status": "available_json",
+      "source_pdf_page": 8,
+      "source_bbox_pt": [
+        23.47,
+        714.04,
+        70.1,
+        723.52
+      ],
+      "caption_source_text": "Таблица 3.2",
+      "file_path": "tables/T03_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 8,
+          "source_bbox_pt": [
+            23.47,
+            714.04,
+            70.1,
+            723.52
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 8,
+          "bbox_pt": [
+            0.0,
+            42.96,
+            594.75,
+            639.81
+          ],
+          "rows_detected": 24,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 8,
+          "bbox_pt": [
+            23.71,
+            732.58,
+            334.39,
+            804.62
+          ],
+          "rows_detected": 3,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 9,
+          "bbox_pt": [
+            0.0,
+            42.95,
+            594.75,
+            161.43
+          ],
+          "rows_detected": 4,
+          "columns_detected": 4,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T6_1",
+      "type": "table",
+      "number": "6.1",
+      "status": "available_json",
+      "source_pdf_page": 14,
+      "source_bbox_pt": [
+        23.47,
+        669.09,
+        70.1,
+        678.58
+      ],
+      "caption_source_text": "Таблица 6.1",
+      "file_path": "tables/T06_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 14,
+          "source_bbox_pt": [
+            23.47,
+            669.09,
+            70.1,
+            678.58
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 14,
+          "bbox_pt": [
+            23.68,
+            687.65,
+            343.36,
+            789.61
+          ],
+          "rows_detected": 5,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T6_2",
+      "type": "table",
+      "number": "6.2",
+      "status": "available_json",
+      "source_pdf_page": 15,
+      "source_bbox_pt": [
+        23.47,
+        549.24,
+        70.1,
+        558.73
+      ],
+      "caption_source_text": "Таблица 6.2",
+      "file_path": "tables/T06_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 15,
+          "source_bbox_pt": [
+            23.47,
+            549.24,
+            70.1,
+            558.73
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 15,
+          "bbox_pt": [
+            0.0,
+            42.97,
+            594.75,
+            202.35
+          ],
+          "rows_detected": 6,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 15,
+          "bbox_pt": [
+            23.71,
+            567.8,
+            343.33,
+            801.09
+          ],
+          "rows_detected": 11,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T6_3",
+      "type": "table",
+      "number": "6.3",
+      "status": "available_json",
+      "source_pdf_page": 16,
+      "source_bbox_pt": [
+        23.47,
+        412.41,
+        70.1,
+        421.9
+      ],
+      "caption_source_text": "Таблица 6.3",
+      "file_path": "tables/T06_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 16,
+          "source_bbox_pt": [
+            23.47,
+            412.41,
+            70.1,
+            421.9
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 16,
+          "bbox_pt": [
+            0.0,
+            42.97,
+            594.75,
+            191.36
+          ],
+          "rows_detected": 6,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 16,
+          "bbox_pt": [
+            0.0,
+            430.97,
+            594.75,
+            810.09
+          ],
+          "rows_detected": 16,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 17,
+          "bbox_pt": [
+            0.0,
+            42.97,
+            594.75,
+            141.93
+          ],
+          "rows_detected": 3,
+          "columns_detected": 6,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T6_4",
+      "type": "table",
+      "number": "6.4",
+      "status": "excluded_in_source",
+      "source_pdf_page": 14,
+      "source_bbox_pt": [
+        39.95,
+        204.68,
+        168.09,
+        214.17
+      ],
+      "caption_source_text": "Таблица 6.4 (Исключена, Изм. 1)",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": []
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T9_1",
+      "type": "table",
+      "number": "9.1",
+      "status": "available_json",
+      "source_pdf_page": 20,
+      "source_bbox_pt": [
+        23.47,
+        231.15,
+        280.98,
+        240.63
+      ],
+      "caption_source_text": "Таблица 9.1 - Области применения способов раздачи концов труб",
+      "file_path": "tables/T09_01.json",
+      "nested_objects": [
+        "formula:sto-ckti-10-002-2007:9-3-2-01"
+      ],
+      "occurrences": [
+        {
+          "page": 20,
+          "source_bbox_pt": [
+            23.47,
+            231.15,
+            280.98,
+            240.63
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 20,
+          "bbox_pt": [
+            23.7,
+            249.72,
+            349.33,
+            509.04
+          ],
+          "rows_detected": 6,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        }
+      ],
+      "nested_object_occurrences": [
+        {
+          "object_id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+          "page": 20,
+          "kind": "nested_object",
+          "source_clause": "9.3.2"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T10_1",
+      "type": "table",
+      "number": "10.1",
+      "status": "available_json",
+      "source_pdf_page": 21,
+      "source_bbox_pt": [
+        23.47,
+        564.22,
+        142.62,
+        573.71
+      ],
+      "caption_source_text": "Таблица 10.1 (рекомендуемая)",
+      "file_path": "tables/T10_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 21,
+          "source_bbox_pt": [
+            23.47,
+            564.22,
+            142.62,
+            573.71
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 21,
+          "bbox_pt": [
+            23.71,
+            582.8,
+            366.8,
+            800.07
+          ],
+          "rows_detected": 9,
+          "columns_detected": 9,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T10_2",
+      "type": "table",
+      "number": "10.2",
+      "status": "available_json",
+      "source_pdf_page": 22,
+      "source_bbox_pt": [
+        23.47,
+        436.39,
+        142.62,
+        445.87
+      ],
+      "caption_source_text": "Таблица 10.2 (рекомендуемая)",
+      "file_path": "tables/T10_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 22,
+          "source_bbox_pt": [
+            23.47,
+            436.39,
+            142.62,
+            445.87
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 22,
+          "bbox_pt": [
+            0.0,
+            42.98,
+            594.75,
+            183.85
+          ],
+          "rows_detected": 6,
+          "columns_detected": 11,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 22,
+          "bbox_pt": [
+            23.71,
+            454.96,
+            379.78,
+            800.29
+          ],
+          "rows_detected": 15,
+          "columns_detected": 11,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T10_3",
+      "type": "table",
+      "number": "10.3",
+      "status": "available_json",
+      "source_pdf_page": 23,
+      "source_bbox_pt": [
+        23.47,
+        65.85,
+        361.85,
+        75.34
+      ],
+      "caption_source_text": "Таблица 10.3 (рекомендуемая) - Размеры прямых участков гладких труб (рисунок 10.1)",
+      "file_path": "tables/T10_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 23,
+          "source_bbox_pt": [
+            23.47,
+            65.85,
+            361.85,
+            75.34
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 23,
+          "bbox_pt": [
+            0.0,
+            42.9,
+            594.75,
+            54.51
+          ],
+          "rows_detected": 1,
+          "columns_detected": 13,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 23,
+          "bbox_pt": [
+            23.71,
+            102.88,
+            338.83,
+            379.64
+          ],
+          "rows_detected": 22,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T10_4",
+      "type": "table",
+      "number": "10.4",
+      "status": "available_json",
+      "source_pdf_page": 25,
+      "source_bbox_pt": [
+        23.47,
+        720.03,
+        276.86,
+        729.52
+      ],
+      "caption_source_text": "Таблица 10.4 - Предельные значения относительной овальности",
+      "file_path": "tables/T10_04.json",
+      "nested_objects": [
+        "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+        "relation:sto-ckti-10-002-2007:10-4-table-10-4-01"
+      ],
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            23.47,
+            720.03,
+            276.86,
+            729.52
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 25,
+          "bbox_pt": [
+            23.64,
+            738.57,
+            335.41,
+            774.66
+          ],
+          "rows_detected": 2,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ],
+      "nested_object_occurrences": [
+        {
+          "object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+          "page": 25,
+          "kind": "nested_object",
+          "source_clause": "10.4.1"
+        },
+        {
+          "object_id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+          "page": 26,
+          "kind": "nested_object",
+          "source_clause": "10.4.1"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T10_5",
+      "type": "table",
+      "number": "10.5",
+      "status": "available_json",
+      "source_pdf_page": 26,
+      "source_bbox_pt": [
+        23.47,
+        294.57,
+        243.68,
+        304.05
+      ],
+      "caption_source_text": "Таблица 10.5 - Предельные значения волнистости гибов",
+      "file_path": "tables/T10_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 26,
+          "source_bbox_pt": [
+            23.47,
+            294.57,
+            243.68,
+            304.05
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 26,
+          "bbox_pt": [
+            0.0,
+            42.95,
+            594.75,
+            199.43
+          ],
+          "rows_detected": 2,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 26,
+          "bbox_pt": [
+            23.68,
+            331.61,
+            368.34,
+            438.03
+          ],
+          "rows_detected": 4,
+          "columns_detected": 8,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_1",
+      "type": "table",
+      "number": "11.1",
+      "status": "available_json",
+      "source_pdf_page": 28,
+      "source_bbox_pt": [
+        23.47,
+        795.43,
+        276.21,
+        804.92
+      ],
+      "caption_source_text": "Таблица 11.1 - Расчетные зазоры между шаром и стенкой трубы",
+      "file_path": "tables/T11_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            795.43,
+            276.21,
+            804.92
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 29,
+          "bbox_pt": [
+            23.69,
+            69.93,
+            343.85,
+            166.89
+          ],
+          "rows_detected": 7,
+          "columns_detected": 4,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_2",
+      "type": "table",
+      "number": "11.2",
+      "status": "available_json",
+      "source_pdf_page": 30,
+      "source_bbox_pt": [
+        23.47,
+        422.9,
+        74.6,
+        432.39
+      ],
+      "caption_source_text": "Таблица 11.2",
+      "file_path": "tables/T11_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 30,
+          "source_bbox_pt": [
+            23.47,
+            422.9,
+            74.6,
+            432.39
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 30,
+          "bbox_pt": [
+            23.7,
+            459.92,
+            334.85,
+            589.39
+          ],
+          "rows_detected": 5,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_3",
+      "type": "table",
+      "number": "11.3",
+      "status": "available_json",
+      "source_pdf_page": 30,
+      "source_bbox_pt": [
+        23.47,
+        785.45,
+        74.6,
+        794.93
+      ],
+      "caption_source_text": "Таблица 11.3",
+      "file_path": "tables/T11_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 30,
+          "source_bbox_pt": [
+            23.47,
+            785.45,
+            74.6,
+            794.93
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 31,
+          "bbox_pt": [
+            23.68,
+            54.93,
+            334.37,
+            114.99
+          ],
+          "rows_detected": 3,
+          "columns_detected": 2,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_4",
+      "type": "table",
+      "number": "11.4",
+      "status": "available_json",
+      "source_pdf_page": 33,
+      "source_bbox_pt": [
+        23.47,
+        273.59,
+        74.6,
+        283.08
+      ],
+      "caption_source_text": "Таблица 11.4",
+      "file_path": "tables/T11_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 33,
+          "source_bbox_pt": [
+            23.47,
+            273.59,
+            74.6,
+            283.08
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 33,
+          "bbox_pt": [
+            23.68,
+            310.61,
+            334.86,
+            431.09
+          ],
+          "rows_detected": 6,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_5",
+      "type": "table",
+      "number": "11.5",
+      "status": "available_json",
+      "source_pdf_page": 34,
+      "source_bbox_pt": [
+        23.47,
+        309.55,
+        74.6,
+        319.03
+      ],
+      "caption_source_text": "Таблица 11.5",
+      "file_path": "tables/T11_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 34,
+          "source_bbox_pt": [
+            23.47,
+            309.55,
+            74.6,
+            319.03
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 34,
+          "bbox_pt": [
+            23.68,
+            346.57,
+            339.37,
+            439.06
+          ],
+          "rows_detected": 4,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T11_6",
+      "type": "table",
+      "number": "11.6",
+      "status": "available_json",
+      "source_pdf_page": 34,
+      "source_bbox_pt": [
+        23.47,
+        450.37,
+        74.6,
+        459.86
+      ],
+      "caption_source_text": "Таблица 11.6",
+      "file_path": "tables/T11_06.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 34,
+          "source_bbox_pt": [
+            23.47,
+            450.37,
+            74.6,
+            459.86
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 34,
+          "bbox_pt": [
+            23.68,
+            487.39,
+            334.86,
+            574.41
+          ],
+          "rows_detected": 6,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T12_1",
+      "type": "table",
+      "number": "12.1",
+      "status": "available_json",
+      "source_pdf_page": 35,
+      "source_bbox_pt": [
+        23.47,
+        381.46,
+        74.6,
+        390.94
+      ],
+      "caption_source_text": "Таблица 12.1",
+      "file_path": "tables/T12_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 35,
+          "source_bbox_pt": [
+            23.47,
+            381.46,
+            74.6,
+            390.94
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 35,
+          "bbox_pt": [
+            23.7,
+            418.49,
+            367.31,
+            712.78
+          ],
+          "rows_detected": 5,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_1",
+      "type": "table",
+      "number": "13.1",
+      "status": "available_json",
+      "source_pdf_page": 38,
+      "source_bbox_pt": [
+        23.47,
+        391.44,
+        255.87,
+        400.93
+      ],
+      "caption_source_text": "Таблица 13.1 - Отклонение от прямолинейности коллектора",
+      "file_path": "tables/T13_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 38,
+          "source_bbox_pt": [
+            23.47,
+            391.44,
+            255.87,
+            400.93
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 38,
+          "bbox_pt": [
+            23.67,
+            428.48,
+            340.37,
+            497.99
+          ],
+          "rows_detected": 4,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_2",
+      "type": "table",
+      "number": "13.2",
+      "status": "available_json",
+      "source_pdf_page": 39,
+      "source_bbox_pt": [
+        23.47,
+        126.78,
+        315.09,
+        136.27
+      ],
+      "caption_source_text": "Таблица 13.2 - Предельные отклонения размеров расположения штуцеров",
+      "file_path": "tables/T13_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 39,
+          "source_bbox_pt": [
+            23.47,
+            126.78,
+            315.09,
+            136.27
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 39,
+          "bbox_pt": [
+            23.7,
+            163.8,
+            334.85,
+            334.72
+          ],
+          "rows_detected": 9,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_3",
+      "type": "table",
+      "number": "13.3",
+      "status": "available_json",
+      "source_pdf_page": 40,
+      "source_bbox_pt": [
+        23.47,
+        160.23,
+        262.36,
+        169.72
+      ],
+      "caption_source_text": "Таблица 13.3 - Предельные отклонения размеров коллектора",
+      "file_path": "tables/T13_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 40,
+          "source_bbox_pt": [
+            23.47,
+            160.23,
+            262.36,
+            169.72
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 40,
+          "bbox_pt": [
+            23.69,
+            197.25,
+            335.15,
+            352.19
+          ],
+          "rows_detected": 8,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_4",
+      "type": "table",
+      "number": "13.4",
+      "status": "available_json",
+      "source_pdf_page": 40,
+      "source_bbox_pt": [
+        23.47,
+        384.45,
+        293.47,
+        393.94
+      ],
+      "caption_source_text": "Таблица 13.4 - Отклонения диаметров отверстий под вальцовку труб",
+      "file_path": "tables/T13_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 40,
+          "source_bbox_pt": [
+            23.47,
+            384.45,
+            293.47,
+            393.94
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 40,
+          "bbox_pt": [
+            23.69,
+            421.49,
+            339.84,
+            587.87
+          ],
+          "rows_detected": 13,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_5",
+      "type": "table",
+      "number": "13.5",
+      "status": "available_json",
+      "source_pdf_page": 40,
+      "source_bbox_pt": [
+        23.47,
+        641.13,
+        310.8,
+        650.61
+      ],
+      "caption_source_text": "Таблица 13.5 - Отклонения размеров концов труб, введенных в коллектор",
+      "file_path": "tables/T13_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 40,
+          "source_bbox_pt": [
+            23.47,
+            641.13,
+            310.8,
+            650.61
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 40,
+          "bbox_pt": [
+            23.69,
+            678.15,
+            335.15,
+            727.72
+          ],
+          "rows_detected": 4,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_6",
+      "type": "table",
+      "number": "13.6",
+      "status": "available_json",
+      "source_pdf_page": 43,
+      "source_bbox_pt": [
+        23.47,
+        380.46,
+        250.4,
+        389.95
+      ],
+      "caption_source_text": "Таблица 13.6 - Допуск формы эллиптической поверхности",
+      "file_path": "tables/T13_06.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 43,
+          "source_bbox_pt": [
+            23.47,
+            380.46,
+            250.4,
+            389.95
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 43,
+          "bbox_pt": [
+            23.66,
+            417.49,
+            363.36,
+            477.52
+          ],
+          "rows_detected": 3,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_7",
+      "type": "table",
+      "number": "13.7",
+      "status": "available_json",
+      "source_pdf_page": 43,
+      "source_bbox_pt": [
+        23.47,
+        559.73,
+        74.6,
+        569.22
+      ],
+      "caption_source_text": "Таблица 13.7",
+      "file_path": "tables/T13_07.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 43,
+          "source_bbox_pt": [
+            23.47,
+            559.73,
+            74.6,
+            569.22
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 43,
+          "bbox_pt": [
+            23.66,
+            596.75,
+            358.84,
+            657.31
+          ],
+          "rows_detected": 5,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T13_8",
+      "type": "table",
+      "number": "13.8",
+      "status": "available_json",
+      "source_pdf_page": 43,
+      "source_bbox_pt": [
+        23.47,
+        718.53,
+        74.6,
+        728.02
+      ],
+      "caption_source_text": "Таблица 13.8",
+      "file_path": "tables/T13_08.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 43,
+          "source_bbox_pt": [
+            23.47,
+            718.53,
+            74.6,
+            728.02
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 43,
+          "bbox_pt": [
+            23.66,
+            755.57,
+            363.36,
+            803.11
+          ],
+          "rows_detected": 2,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T14_1",
+      "type": "table",
+      "number": "14.1",
+      "status": "available_json",
+      "source_pdf_page": 44,
+      "source_bbox_pt": [
+        23.47,
+        608.66,
+        142.62,
+        618.15
+      ],
+      "caption_source_text": "Таблица 14.1 (рекомендуемая)",
+      "file_path": "tables/T14_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 44,
+          "source_bbox_pt": [
+            23.47,
+            608.66,
+            142.62,
+            618.15
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 44,
+          "bbox_pt": [
+            23.6,
+            645.72,
+            361.92,
+            678.73
+          ],
+          "rows_detected": 1,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T14_2",
+      "type": "table",
+      "number": "14.2",
+      "status": "available_json",
+      "source_pdf_page": 45,
+      "source_bbox_pt": [
+        23.47,
+        688.07,
+        145.16,
+        697.56
+      ],
+      "caption_source_text": "Таблица 14.2 (рекомендуемая)",
+      "file_path": "tables/T14_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 45,
+          "source_bbox_pt": [
+            23.47,
+            688.07,
+            145.16,
+            697.56
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 45,
+          "bbox_pt": [
+            0.0,
+            42.98,
+            594.75,
+            383.2
+          ],
+          "rows_detected": 10,
+          "columns_detected": 8,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 45,
+          "bbox_pt": [
+            23.7,
+            725.12,
+            347.87,
+            782.11
+          ],
+          "rows_detected": 3,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T14_3",
+      "type": "table",
+      "number": "14.3",
+      "status": "available_json",
+      "source_pdf_page": 46,
+      "source_bbox_pt": [
+        23.47,
+        126.77,
+        422.18,
+        136.26
+      ],
+      "caption_source_text": "Таблица 14.3 (рекомендуемая) - Радиусы гибов и размеры прямых участков оребренных труб панелей",
+      "file_path": "tables/T14_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 46,
+          "source_bbox_pt": [
+            23.47,
+            126.77,
+            422.18,
+            136.26
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 46,
+          "bbox_pt": [
+            23.7,
+            163.82,
+            344.83,
+            419.65
+          ],
+          "rows_detected": 14,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T14_4",
+      "type": "table",
+      "number": "14.4",
+      "status": "available_json",
+      "source_pdf_page": 49,
+      "source_bbox_pt": [
+        23.47,
+        552.24,
+        74.6,
+        561.73
+      ],
+      "caption_source_text": "Таблица 14.4",
+      "file_path": "tables/T14_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 49,
+          "source_bbox_pt": [
+            23.47,
+            552.24,
+            74.6,
+            561.73
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 49,
+          "bbox_pt": [
+            23.7,
+            589.27,
+            339.34,
+            747.18
+          ],
+          "rows_detected": 7,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T14_5",
+      "type": "table",
+      "number": "14.5",
+      "status": "available_json",
+      "source_pdf_page": 52,
+      "source_bbox_pt": [
+        23.47,
+        85.33,
+        74.6,
+        94.82
+      ],
+      "caption_source_text": "Таблица 14.5",
+      "file_path": "tables/T14_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 52,
+          "source_bbox_pt": [
+            23.47,
+            85.33,
+            74.6,
+            94.82
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 52,
+          "bbox_pt": [
+            23.7,
+            122.39,
+            399.77,
+            303.19
+          ],
+          "rows_detected": 9,
+          "columns_detected": 16,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T15_1",
+      "type": "table",
+      "number": "15.1",
+      "status": "available_json",
+      "source_pdf_page": 53,
+      "source_bbox_pt": [
+        23.47,
+        288.07,
+        74.6,
+        297.56
+      ],
+      "caption_source_text": "Таблица 15.1",
+      "file_path": "tables/T15_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 53,
+          "source_bbox_pt": [
+            23.47,
+            288.07,
+            74.6,
+            297.56
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 53,
+          "bbox_pt": [
+            23.69,
+            306.64,
+            344.84,
+            499.48
+          ],
+          "rows_detected": 8,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T15_2",
+      "type": "table",
+      "number": "15.2",
+      "status": "excluded_in_source",
+      "source_pdf_page": 53,
+      "source_bbox_pt": [
+        39.95,
+        678.58,
+        186.07,
+        688.07
+      ],
+      "caption_source_text": "Таблица 15.2 - (Исключена, Изм. N 1)",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": []
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T15_3",
+      "type": "table",
+      "number": "15.3",
+      "status": "available_json",
+      "source_pdf_page": 55,
+      "source_bbox_pt": [
+        23.47,
+        277.09,
+        74.6,
+        286.57
+      ],
+      "caption_source_text": "Таблица 15.3",
+      "file_path": "tables/T15_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 55,
+          "source_bbox_pt": [
+            23.47,
+            277.09,
+            74.6,
+            286.57
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 55,
+          "bbox_pt": [
+            23.71,
+            295.67,
+            367.29,
+            749.23
+          ],
+          "rows_detected": 30,
+          "columns_detected": 9,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T15_4",
+      "type": "table",
+      "number": "15.4",
+      "status": "available_json",
+      "source_pdf_page": 56,
+      "source_bbox_pt": [
+        23.47,
+        251.62,
+        74.6,
+        261.11
+      ],
+      "caption_source_text": "Таблица 15.4",
+      "file_path": "tables/T15_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 56,
+          "source_bbox_pt": [
+            23.47,
+            251.62,
+            74.6,
+            261.11
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 56,
+          "bbox_pt": [
+            23.71,
+            270.2,
+            366.29,
+            803.57
+          ],
+          "rows_detected": 42,
+          "columns_detected": 9,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T15_5",
+      "type": "table",
+      "number": "15.5",
+      "status": "available_json",
+      "source_pdf_page": 57,
+      "source_bbox_pt": [
+        23.47,
+        166.72,
+        74.6,
+        176.21
+      ],
+      "caption_source_text": "Таблица 15.5",
+      "file_path": "tables/T15_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 57,
+          "source_bbox_pt": [
+            23.47,
+            166.72,
+            74.6,
+            176.21
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 57,
+          "bbox_pt": [
+            0.0,
+            42.98,
+            594.75,
+            113.54
+          ],
+          "rows_detected": 5,
+          "columns_detected": 11,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 57,
+          "bbox_pt": [
+            23.69,
+            203.75,
+            335.02,
+            255.31
+          ],
+          "rows_detected": 3,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T17_1",
+      "type": "table",
+      "number": "17.1",
+      "status": "available_json",
+      "source_pdf_page": 61,
+      "source_bbox_pt": [
+        23.47,
+        116.29,
+        491.36,
+        125.77
+      ],
+      "caption_source_text": "Таблица 17.1 - Рекомендуемые сварочные материалы, предназначенные для сварки труб мембранных панелей экранов",
+      "file_path": "tables/T17_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 61,
+          "source_bbox_pt": [
+            23.47,
+            116.29,
+            491.36,
+            125.77
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 61,
+          "bbox_pt": [
+            23.71,
+            134.86,
+            377.78,
+            769.67
+          ],
+          "rows_detected": 22,
+          "columns_detected": 8,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 62,
+          "bbox_pt": [
+            0.0,
+            42.95,
+            594.75,
+            618.4
+          ],
+          "rows_detected": 11,
+          "columns_detected": 9,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T17_4",
+      "type": "table",
+      "number": "17.4",
+      "status": "excluded_in_source",
+      "source_pdf_page": 60,
+      "source_bbox_pt": [
+        39.95,
+        725.02,
+        180.57,
+        734.51
+      ],
+      "caption_source_text": "Таблица 17.4 (Исключена, Изм. N 1)",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": []
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T18_1",
+      "type": "table",
+      "number": "18.1",
+      "status": "available_json",
+      "source_pdf_page": 63,
+      "source_bbox_pt": [
+        23.47,
+        717.03,
+        228.42,
+        726.52
+      ],
+      "caption_source_text": "Таблица 18.1 - Объем контроля сварных соединений",
+      "file_path": "tables/T18_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 63,
+          "source_bbox_pt": [
+            23.47,
+            717.03,
+            228.42,
+            726.52
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 63,
+          "bbox_pt": [
+            23.64,
+            735.61,
+            400.33,
+            791.12
+          ],
+          "rows_detected": 2,
+          "columns_detected": 7,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 64,
+          "bbox_pt": [
+            0.0,
+            42.98,
+            594.75,
+            789.12
+          ],
+          "rows_detected": 24,
+          "columns_detected": 11,
+          "association_method": "continuation_inferred"
+        },
+        {
+          "page": 65,
+          "bbox_pt": [
+            0.0,
+            42.96,
+            594.75,
+            804.07
+          ],
+          "rows_detected": 16,
+          "columns_detected": 12,
+          "association_method": "continuation_inferred"
+        },
+        {
+          "page": 66,
+          "bbox_pt": [
+            0.0,
+            42.98,
+            594.75,
+            302.3
+          ],
+          "rows_detected": 5,
+          "columns_detected": 11,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T18_2",
+      "type": "table",
+      "number": "18.2",
+      "status": "available_json",
+      "source_pdf_page": 68,
+      "source_bbox_pt": [
+        23.47,
+        74.34,
+        204.93,
+        83.83
+      ],
+      "caption_source_text": "Таблица 18.2 - Нормы твердости металла шва",
+      "file_path": "tables/T18_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 68,
+          "source_bbox_pt": [
+            23.47,
+            74.34,
+            204.93,
+            83.83
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 68,
+          "bbox_pt": [
+            23.7,
+            92.91,
+            357.32,
+            431.63
+          ],
+          "rows_detected": 9,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T19_1",
+      "type": "table",
+      "number": "19.1",
+      "status": "available_json",
+      "source_pdf_page": 70,
+      "source_bbox_pt": [
+        23.47,
+        514.79,
+        356.39,
+        524.28
+      ],
+      "caption_source_text": "Таблица 19.1 - Требования к выполнению термической обработки гибов и гнутых труб",
+      "file_path": "tables/T19_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 70,
+          "source_bbox_pt": [
+            23.47,
+            514.79,
+            356.39,
+            524.28
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 70,
+          "bbox_pt": [
+            23.69,
+            533.36,
+            358.33,
+            799.63
+          ],
+          "rows_detected": 7,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T19_2",
+      "type": "table",
+      "number": "19.2",
+      "status": "available_json",
+      "source_pdf_page": 71,
+      "source_bbox_pt": [
+        23.47,
+        512.79,
+        314.17,
+        522.28
+      ],
+      "caption_source_text": "Таблица 19.2 - Режимы термообработки после холодного формоизменения",
+      "file_path": "tables/T19_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 71,
+          "source_bbox_pt": [
+            23.47,
+            512.79,
+            314.17,
+            522.28
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 71,
+          "bbox_pt": [
+            0.0,
+            42.97,
+            594.75,
+            155.48
+          ],
+          "rows_detected": 5,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 71,
+          "bbox_pt": [
+            23.71,
+            531.35,
+            340.34,
+            771.17
+          ],
+          "rows_detected": 13,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T19_3",
+      "type": "table",
+      "number": "19.3",
+      "status": "available_json",
+      "source_pdf_page": 72,
+      "source_bbox_pt": [
+        23.47,
+        181.71,
+        308.18,
+        191.2
+      ],
+      "caption_source_text": "Таблица 19.3 - Режимы термообработки после горячего формоизменения",
+      "file_path": "tables/T19_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 72,
+          "source_bbox_pt": [
+            23.47,
+            181.71,
+            308.18,
+            191.2
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 72,
+          "bbox_pt": [
+            0.0,
+            42.94,
+            594.75,
+            128.52
+          ],
+          "rows_detected": 1,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 72,
+          "bbox_pt": [
+            23.71,
+            200.27,
+            385.28,
+            588.44
+          ],
+          "rows_detected": 16,
+          "columns_detected": 5,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T19_4",
+      "type": "table",
+      "number": "19.4",
+      "status": "available_json",
+      "source_pdf_page": 73,
+      "source_bbox_pt": [
+        23.47,
+        305.55,
+        469.12,
+        315.04
+      ],
+      "caption_source_text": "Таблица 19.4 - Режим термообработки стыковых сварных соединений, выполненных всеми видами дуговой сварки",
+      "file_path": "tables/T19_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 73,
+          "source_bbox_pt": [
+            23.47,
+            305.55,
+            469.12,
+            315.04
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 73,
+          "bbox_pt": [
+            23.67,
+            324.12,
+            386.8,
+            457.56
+          ],
+          "rows_detected": 5,
+          "columns_detected": 6,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T19_5",
+      "type": "table",
+      "number": "19.5",
+      "status": "available_json",
+      "source_pdf_page": 73,
+      "source_bbox_pt": [
+        23.47,
+        531.77,
+        258.89,
+        541.25
+      ],
+      "caption_source_text": "Таблица 19.5 - Температура выдержки при высоких отпусках",
+      "file_path": "tables/T19_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 73,
+          "source_bbox_pt": [
+            23.47,
+            531.77,
+            258.89,
+            541.25
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 73,
+          "bbox_pt": [
+            23.67,
+            550.32,
+            345.36,
+            640.33
+          ],
+          "rows_detected": 4,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T20_1",
+      "type": "table",
+      "number": "20.1",
+      "status": "available_json",
+      "source_pdf_page": 77,
+      "source_bbox_pt": [
+        23.47,
+        483.33,
+        413.05,
+        492.82
+      ],
+      "caption_source_text": "Таблица 20.1 - Количество и тип образцов из каждого контрольного стыкового сварного соединения",
+      "file_path": "tables/T20_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 77,
+          "source_bbox_pt": [
+            23.47,
+            483.33,
+            413.05,
+            492.82
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 77,
+          "bbox_pt": [
+            23.68,
+            501.89,
+            340.36,
+            802.17
+          ],
+          "rows_detected": 6,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_1",
+      "type": "table",
+      "number": "21.1",
+      "status": "available_json",
+      "source_pdf_page": 80,
+      "source_bbox_pt": [
+        23.47,
+        370.47,
+        74.6,
+        379.95
+      ],
+      "caption_source_text": "Таблица 21.1",
+      "file_path": "tables/T21_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 80,
+          "source_bbox_pt": [
+            23.47,
+            370.47,
+            74.6,
+            379.95
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 80,
+          "bbox_pt": [
+            23.7,
+            407.49,
+            335.85,
+            575.95
+          ],
+          "rows_detected": 6,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_2",
+      "type": "table",
+      "number": "21.2",
+      "status": "available_json",
+      "source_pdf_page": 81,
+      "source_bbox_pt": [
+        23.47,
+        337.01,
+        74.6,
+        346.5
+      ],
+      "caption_source_text": "Таблица 21.2",
+      "file_path": "tables/T21_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 81,
+          "source_bbox_pt": [
+            23.47,
+            337.01,
+            74.6,
+            346.5
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 81,
+          "bbox_pt": [
+            23.69,
+            374.03,
+            335.86,
+            458.06
+          ],
+          "rows_detected": 3,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_3",
+      "type": "table",
+      "number": "21.3",
+      "status": "available_json",
+      "source_pdf_page": 82,
+      "source_bbox_pt": [
+        23.47,
+        397.43,
+        74.6,
+        406.92
+      ],
+      "caption_source_text": "Таблица 21.3",
+      "file_path": "tables/T21_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 82,
+          "source_bbox_pt": [
+            23.47,
+            397.43,
+            74.6,
+            406.92
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 82,
+          "bbox_pt": [
+            23.69,
+            434.46,
+            335.11,
+            544.95
+          ],
+          "rows_detected": 4,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_4",
+      "type": "table",
+      "number": "21.4",
+      "status": "available_json",
+      "source_pdf_page": 82,
+      "source_bbox_pt": [
+        23.47,
+        619.15,
+        74.6,
+        628.64
+      ],
+      "caption_source_text": "Таблица 21.4",
+      "file_path": "tables/T21_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 82,
+          "source_bbox_pt": [
+            23.47,
+            619.15,
+            74.6,
+            628.64
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 82,
+          "bbox_pt": [
+            23.69,
+            656.18,
+            335.11,
+            804.12
+          ],
+          "rows_detected": 8,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_5",
+      "type": "table",
+      "number": "21.5",
+      "status": "available_json",
+      "source_pdf_page": 83,
+      "source_bbox_pt": [
+        23.47,
+        746.0,
+        74.6,
+        755.48
+      ],
+      "caption_source_text": "Таблица 21.5",
+      "file_path": "tables/T21_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 83,
+          "source_bbox_pt": [
+            23.47,
+            746.0,
+            74.6,
+            755.48
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 83,
+          "bbox_pt": [
+            23.72,
+            783.02,
+            334.83,
+            795.05
+          ],
+          "rows_detected": 1,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 84,
+          "bbox_pt": [
+            0.0,
+            42.9,
+            594.75,
+            153.49
+          ],
+          "rows_detected": 5,
+          "columns_detected": 4,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_6",
+      "type": "table",
+      "number": "21.6",
+      "status": "available_json",
+      "source_pdf_page": 85,
+      "source_bbox_pt": [
+        23.47,
+        442.38,
+        74.6,
+        451.87
+      ],
+      "caption_source_text": "Таблица 21.6",
+      "file_path": "tables/T21_06.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 85,
+          "source_bbox_pt": [
+            23.47,
+            442.38,
+            74.6,
+            451.87
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 85,
+          "bbox_pt": [
+            23.69,
+            479.4,
+            334.36,
+            590.9
+          ],
+          "rows_detected": 6,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_7",
+      "type": "table",
+      "number": "21.7",
+      "status": "available_json",
+      "source_pdf_page": 86,
+      "source_bbox_pt": [
+        23.47,
+        251.61,
+        74.6,
+        261.1
+      ],
+      "caption_source_text": "Таблица 21.7",
+      "file_path": "tables/T21_07.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 86,
+          "source_bbox_pt": [
+            23.47,
+            251.61,
+            74.6,
+            261.1
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 86,
+          "bbox_pt": [
+            23.69,
+            288.64,
+            334.86,
+            373.66
+          ],
+          "rows_detected": 5,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_8",
+      "type": "table",
+      "number": "21.8",
+      "status": "available_json",
+      "source_pdf_page": 86,
+      "source_bbox_pt": [
+        23.47,
+        626.64,
+        74.6,
+        636.13
+      ],
+      "caption_source_text": "Таблица 21.8",
+      "file_path": "tables/T21_08.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 86,
+          "source_bbox_pt": [
+            23.47,
+            626.64,
+            74.6,
+            636.13
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 86,
+          "bbox_pt": [
+            23.69,
+            663.66,
+            334.86,
+            799.12
+          ],
+          "rows_detected": 6,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_9",
+      "type": "table",
+      "number": "21.9",
+      "status": "available_json",
+      "source_pdf_page": 87,
+      "source_bbox_pt": [
+        23.47,
+        557.23,
+        74.6,
+        566.72
+      ],
+      "caption_source_text": "Таблица 21.9",
+      "file_path": "tables/T21_09.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 87,
+          "source_bbox_pt": [
+            23.47,
+            557.23,
+            74.6,
+            566.72
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 87,
+          "bbox_pt": [
+            0.0,
+            42.95,
+            594.75,
+            78.04
+          ],
+          "rows_detected": 1,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 87,
+          "bbox_pt": [
+            23.7,
+            594.25,
+            334.85,
+            690.26
+          ],
+          "rows_detected": 7,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T21_10",
+      "type": "table",
+      "number": "21.10",
+      "status": "available_json",
+      "source_pdf_page": 88,
+      "source_bbox_pt": [
+        23.47,
+        225.15,
+        79.09,
+        234.64
+      ],
+      "caption_source_text": "Таблица 21.10",
+      "file_path": "tables/T21_10.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            225.15,
+            79.09,
+            234.64
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 88,
+          "bbox_pt": [
+            23.69,
+            262.17,
+            333.86,
+            354.68
+          ],
+          "rows_detected": 7,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T23_1",
+      "type": "table",
+      "number": "23.1",
+      "status": "available_json",
+      "source_pdf_page": 92,
+      "source_bbox_pt": [
+        23.47,
+        305.06,
+        251.38,
+        314.54
+      ],
+      "caption_source_text": "Таблица 23.1 - Объем контроля горловин одного диаметра",
+      "file_path": "tables/T23_01.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 92,
+          "source_bbox_pt": [
+            23.47,
+            305.06,
+            251.38,
+            314.54
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 92,
+          "bbox_pt": [
+            23.68,
+            323.61,
+            355.84,
+            467.53
+          ],
+          "rows_detected": 5,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T23_2",
+      "type": "table",
+      "number": "23.2",
+      "status": "available_json",
+      "source_pdf_page": 92,
+      "source_bbox_pt": [
+        23.47,
+        573.21,
+        74.6,
+        582.7
+      ],
+      "caption_source_text": "Таблица 23.2",
+      "file_path": "tables/T23_02.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 92,
+          "source_bbox_pt": [
+            23.47,
+            573.21,
+            74.6,
+            582.7
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 92,
+          "bbox_pt": [
+            23.68,
+            591.77,
+            343.36,
+            703.22
+          ],
+          "rows_detected": 5,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T23_3",
+      "type": "table",
+      "number": "23.3",
+      "status": "available_json",
+      "source_pdf_page": 94,
+      "source_bbox_pt": [
+        23.47,
+        53.87,
+        74.6,
+        63.36
+      ],
+      "caption_source_text": "Таблица 23.3",
+      "file_path": "tables/T23_03.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 94,
+          "source_bbox_pt": [
+            23.47,
+            53.87,
+            74.6,
+            63.36
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 94,
+          "bbox_pt": [
+            23.69,
+            72.43,
+            344.34,
+            301.73
+          ],
+          "rows_detected": 10,
+          "columns_detected": 4,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T23_4",
+      "type": "table",
+      "number": "23.4",
+      "status": "available_json",
+      "source_pdf_page": 94,
+      "source_bbox_pt": [
+        23.47,
+        417.91,
+        74.6,
+        427.4
+      ],
+      "caption_source_text": "Таблица 23.4",
+      "file_path": "tables/T23_04.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 94,
+          "source_bbox_pt": [
+            23.47,
+            417.91,
+            74.6,
+            427.4
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 94,
+          "bbox_pt": [
+            23.69,
+            436.46,
+            337.37,
+            559.48
+          ],
+          "rows_detected": 5,
+          "columns_detected": 2,
+          "association_method": "same_page_caption"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-T23_5",
+      "type": "table",
+      "number": "23.5",
+      "status": "available_json",
+      "source_pdf_page": 97,
+      "source_bbox_pt": [
+        23.47,
+        693.06,
+        74.6,
+        702.55
+      ],
+      "caption_source_text": "Таблица 23.5",
+      "file_path": "tables/T23_05.json",
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 97,
+          "source_bbox_pt": [
+            23.47,
+            693.06,
+            74.6,
+            702.55
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "table_fragments": [
+        {
+          "page": 97,
+          "bbox_pt": [
+            23.6,
+            730.1,
+            347.94,
+            784.13
+          ],
+          "rows_detected": 1,
+          "columns_detected": 3,
+          "association_method": "same_page_caption"
+        },
+        {
+          "page": 98,
+          "bbox_pt": [
+            0.0,
+            42.97,
+            594.75,
+            143.94
+          ],
+          "rows_detected": 6,
+          "columns_detected": 5,
+          "association_method": "continuation_inferred"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_1",
+      "type": "figure",
+      "number": "5.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 11,
+      "source_bbox_pt": [
+        274.65,
+        495.31,
+        320.29,
+        504.8
+      ],
+      "caption_source_text": "Рисунок 5.1",
+      "file_path": null,
+      "nested_objects": [
+        "relation:sto-ckti-10-002-2007:5-2-3-1-01"
+      ],
+      "occurrences": [
+        {
+          "page": 11,
+          "source_bbox_pt": [
+            274.65,
+            495.31,
+            320.29,
+            504.8
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 11,
+          "bbox_pt": [
+            238.2,
+            376.33,
+            356.55,
+            447.74
+          ],
+          "association_score": 83.3
+        }
+      ],
+      "nested_object_occurrences": [
+        {
+          "object_id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+          "page": 11,
+          "kind": "nested_object",
+          "source_clause": "5.2.3.1"
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_2",
+      "type": "figure",
+      "number": "5.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 12,
+      "source_bbox_pt": [
+        274.65,
+        375.96,
+        320.29,
+        385.45
+      ],
+      "caption_source_text": "Рисунок 5.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 12,
+          "source_bbox_pt": [
+            274.65,
+            375.96,
+            320.29,
+            385.45
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 12,
+          "bbox_pt": [
+            131.83,
+            83.2,
+            462.92,
+            194.56
+          ],
+          "association_score": 237.1
+        },
+        {
+          "page": 12,
+          "bbox_pt": [
+            184.77,
+            214.53,
+            410.48,
+            364.34
+          ],
+          "association_score": 86.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_3",
+      "type": "figure",
+      "number": "5.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 13,
+      "source_bbox_pt": [
+        274.65,
+        214.17,
+        320.29,
+        223.65
+      ],
+      "caption_source_text": "Рисунок 5.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            274.65,
+            214.17,
+            320.29,
+            223.65
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 13,
+          "bbox_pt": [
+            206.74,
+            106.67,
+            388.51,
+            202.55
+          ],
+          "association_score": 59.6
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_4",
+      "type": "figure",
+      "number": "5.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 14,
+      "source_bbox_pt": [
+        274.65,
+        183.7,
+        320.29,
+        193.19
+      ],
+      "caption_source_text": "Рисунок 5.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 14,
+          "source_bbox_pt": [
+            274.65,
+            183.7,
+            320.29,
+            193.19
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 14,
+          "bbox_pt": [
+            188.26,
+            43.25,
+            406.49,
+            148.62
+          ],
+          "association_score": 87.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F9_1",
+      "type": "figure",
+      "number": "9.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 19,
+      "source_bbox_pt": [
+        274.65,
+        350.49,
+        320.29,
+        359.98
+      ],
+      "caption_source_text": "Рисунок 9.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 19,
+          "source_bbox_pt": [
+            274.65,
+            350.49,
+            320.29,
+            359.98
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 19,
+          "bbox_pt": [
+            190.76,
+            194.06,
+            403.99,
+            338.88
+          ],
+          "association_score": 84.0
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F9_2",
+      "type": "figure",
+      "number": "9.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 20,
+      "source_bbox_pt": [
+        274.65,
+        147.25,
+        320.29,
+        156.74
+      ],
+      "caption_source_text": "Рисунок 9.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 20,
+          "source_bbox_pt": [
+            274.65,
+            147.25,
+            320.29,
+            156.74
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 20,
+          "bbox_pt": [
+            158.8,
+            62.23,
+            436.45,
+            135.63
+          ],
+          "association_score": 48.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_1",
+      "type": "figure",
+      "number": "10.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 24,
+      "source_bbox_pt": [
+        272.41,
+        240.13,
+        322.54,
+        249.62
+      ],
+      "caption_source_text": "Рисунок 10.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 24,
+          "source_bbox_pt": [
+            272.41,
+            240.13,
+            322.54,
+            249.62
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 23,
+          "bbox_pt": [
+            171.78,
+            556.6,
+            422.97,
+            625.52
+          ],
+          "association_score": 1082.1
+        },
+        {
+          "page": 23,
+          "bbox_pt": [
+            200.75,
+            655.98,
+            394.0,
+            734.38
+          ],
+          "association_score": 1082.1
+        },
+        {
+          "page": 24,
+          "bbox_pt": [
+            249.69,
+            43.25,
+            345.56,
+            114.66
+          ],
+          "association_score": 161.2
+        },
+        {
+          "page": 24,
+          "bbox_pt": [
+            237.2,
+            145.12,
+            358.05,
+            228.52
+          ],
+          "association_score": 53.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_2",
+      "type": "figure",
+      "number": "10.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 24,
+      "source_bbox_pt": [
+        272.41,
+        787.44,
+        322.54,
+        796.93
+      ],
+      "caption_source_text": "Рисунок 10.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 24,
+          "source_bbox_pt": [
+            272.41,
+            787.44,
+            322.54,
+            796.93
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 24,
+          "bbox_pt": [
+            219.22,
+            647.99,
+            376.03,
+            775.83
+          ],
+          "association_score": 75.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_3",
+      "type": "figure",
+      "number": "10.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 25,
+      "source_bbox_pt": [
+        272.41,
+        699.06,
+        322.54,
+        708.54
+      ],
+      "caption_source_text": "Рисунок 10.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            272.41,
+            699.06,
+            322.54,
+            708.54
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 25,
+          "bbox_pt": [
+            183.77,
+            610.53,
+            411.48,
+            687.44
+          ],
+          "association_score": 50.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_4",
+      "type": "figure",
+      "number": "10.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 26,
+      "source_bbox_pt": [
+        271.16,
+        586.7,
+        323.44,
+        596.18
+      ],
+      "caption_source_text": "Рисунок 10.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 26,
+          "source_bbox_pt": [
+            271.16,
+            586.7,
+            323.44,
+            596.18
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 26,
+          "bbox_pt": [
+            246.69,
+            512.66,
+            348.06,
+            575.08
+          ],
+          "association_score": 42.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_5",
+      "type": "figure",
+      "number": "10.5",
+      "status": "pending_extraction",
+      "source_pdf_page": 26,
+      "source_bbox_pt": [
+        272.41,
+        775.96,
+        322.54,
+        785.45
+      ],
+      "caption_source_text": "Рисунок 10.5",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 26,
+          "source_bbox_pt": [
+            272.41,
+            775.96,
+            322.54,
+            785.45
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 26,
+          "bbox_pt": [
+            233.71,
+            616.03,
+            361.04,
+            719.4
+          ],
+          "association_score": 108.2
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_1",
+      "type": "figure",
+      "number": "11.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 28,
+      "source_bbox_pt": [
+        272.41,
+        677.58,
+        322.54,
+        687.07
+      ],
+      "caption_source_text": "Рисунок 11.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            272.41,
+            677.58,
+            322.54,
+            687.07
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 28,
+          "bbox_pt": [
+            239.2,
+            621.52,
+            356.05,
+            665.96
+          ],
+          "association_score": 33.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_2",
+      "type": "figure",
+      "number": "11.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 29,
+      "source_bbox_pt": [
+        272.41,
+        526.27,
+        322.54,
+        535.76
+      ],
+      "caption_source_text": "Рисунок 11.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 29,
+          "source_bbox_pt": [
+            272.41,
+            526.27,
+            322.54,
+            535.76
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 29,
+          "bbox_pt": [
+            231.21,
+            440.75,
+            363.54,
+            514.65
+          ],
+          "association_score": 48.6
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_3",
+      "type": "figure",
+      "number": "11.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 29,
+      "source_bbox_pt": [
+        272.41,
+        759.48,
+        322.54,
+        768.97
+      ],
+      "caption_source_text": "Рисунок 11.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 29,
+          "source_bbox_pt": [
+            272.41,
+            759.48,
+            322.54,
+            768.97
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 29,
+          "bbox_pt": [
+            254.68,
+            660.47,
+            340.57,
+            718.9
+          ],
+          "association_score": 69.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_4",
+      "type": "figure",
+      "number": "11.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 30,
+      "source_bbox_pt": [
+        271.16,
+        238.14,
+        323.44,
+        247.62
+      ],
+      "caption_source_text": "Рисунок 11.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 30,
+          "source_bbox_pt": [
+            271.16,
+            238.14,
+            323.44,
+            247.62
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 30,
+          "bbox_pt": [
+            198.75,
+            114.66,
+            396.0,
+            226.52
+          ],
+          "association_score": 67.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_5",
+      "type": "figure",
+      "number": "11.5",
+      "status": "pending_extraction",
+      "source_pdf_page": 30,
+      "source_bbox_pt": [
+        272.41,
+        401.93,
+        322.54,
+        411.42
+      ],
+      "caption_source_text": "Рисунок 11.5",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 30,
+          "source_bbox_pt": [
+            272.41,
+            401.93,
+            322.54,
+            411.42
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 30,
+          "bbox_pt": [
+            210.23,
+            267.47,
+            384.52,
+            390.31
+          ],
+          "association_score": 73.0
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_6",
+      "type": "figure",
+      "number": "11.6",
+      "status": "pending_extraction",
+      "source_pdf_page": 30,
+      "source_bbox_pt": [
+        272.41,
+        700.55,
+        322.54,
+        710.04
+      ],
+      "caption_source_text": "Рисунок 11.6",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 30,
+          "source_bbox_pt": [
+            272.41,
+            700.55,
+            322.54,
+            710.04
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 30,
+          "bbox_pt": [
+            234.7,
+            619.52,
+            360.05,
+            688.94
+          ],
+          "association_score": 46.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_7",
+      "type": "figure",
+      "number": "11.7",
+      "status": "pending_extraction",
+      "source_pdf_page": 32,
+      "source_bbox_pt": [
+        271.16,
+        309.55,
+        323.44,
+        319.03
+      ],
+      "caption_source_text": "Рисунок 11.7",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 32,
+          "source_bbox_pt": [
+            271.16,
+            309.55,
+            323.44,
+            319.03
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 32,
+          "bbox_pt": [
+            152.81,
+            43.25,
+            441.94,
+            276.45
+          ],
+          "association_score": 149.7
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_8",
+      "type": "figure",
+      "number": "11.8",
+      "status": "pending_extraction",
+      "source_pdf_page": 32,
+      "source_bbox_pt": [
+        272.41,
+        573.71,
+        322.54,
+        583.2
+      ],
+      "caption_source_text": "Рисунок 11.8",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 32,
+          "source_bbox_pt": [
+            272.41,
+            573.71,
+            322.54,
+            583.2
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 32,
+          "bbox_pt": [
+            168.79,
+            338.88,
+            425.96,
+            528.14
+          ],
+          "association_score": 140.2
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_9",
+      "type": "figure",
+      "number": "11.9",
+      "status": "pending_extraction",
+      "source_pdf_page": 32,
+      "source_bbox_pt": [
+        272.41,
+        773.96,
+        322.54,
+        783.45
+      ],
+      "caption_source_text": "Рисунок 11.9",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 32,
+          "source_bbox_pt": [
+            272.41,
+            773.96,
+            322.54,
+            783.45
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 32,
+          "bbox_pt": [
+            225.22,
+            644.99,
+            370.03,
+            762.34
+          ],
+          "association_score": 70.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_10",
+      "type": "figure",
+      "number": "11.10",
+      "status": "pending_extraction",
+      "source_pdf_page": 33,
+      "source_bbox_pt": [
+        270.16,
+        741.0,
+        324.78,
+        750.49
+      ],
+      "caption_source_text": "Рисунок 11.10",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 33,
+          "source_bbox_pt": [
+            270.16,
+            741.0,
+            324.78,
+            750.49
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 33,
+          "bbox_pt": [
+            251.18,
+            643.99,
+            343.57,
+            729.38
+          ],
+          "association_score": 54.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_11",
+      "type": "figure",
+      "number": "11.11",
+      "status": "pending_extraction",
+      "source_pdf_page": 34,
+      "source_bbox_pt": [
+        268.91,
+        191.19,
+        325.69,
+        200.68
+      ],
+      "caption_source_text": "Рисунок 11.11",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 34,
+          "source_bbox_pt": [
+            268.91,
+            191.19,
+            325.69,
+            200.68
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 34,
+          "bbox_pt": [
+            237.2,
+            43.25,
+            357.55,
+            121.15
+          ],
+          "association_score": 109.0
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_12",
+      "type": "figure",
+      "number": "11.12",
+      "status": "pending_extraction",
+      "source_pdf_page": 34,
+      "source_bbox_pt": [
+        270.16,
+        288.57,
+        324.78,
+        298.06
+      ],
+      "caption_source_text": "Рисунок 11.12",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 34,
+          "source_bbox_pt": [
+            270.16,
+            288.57,
+            324.78,
+            298.06
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 34,
+          "bbox_pt": [
+            264.17,
+            220.53,
+            330.58,
+            276.95
+          ],
+          "association_score": 39.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_1",
+      "type": "figure",
+      "number": "13.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 37,
+      "source_bbox_pt": [
+        272.41,
+        291.57,
+        322.54,
+        301.06
+      ],
+      "caption_source_text": "Рисунок 13.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 37,
+          "source_bbox_pt": [
+            272.41,
+            291.57,
+            322.54,
+            301.06
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 37,
+          "bbox_pt": [
+            148.31,
+            82.7,
+            445.94,
+            256.98
+          ],
+          "association_score": 121.7
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_2",
+      "type": "figure",
+      "number": "13.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 38,
+      "source_bbox_pt": [
+        272.41,
+        370.47,
+        322.54,
+        379.96
+      ],
+      "caption_source_text": "Рисунок 13.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 38,
+          "source_bbox_pt": [
+            272.41,
+            370.47,
+            322.54,
+            379.96
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 38,
+          "bbox_pt": [
+            212.73,
+            305.92,
+            382.52,
+            358.85
+          ],
+          "association_score": 38.1
+        },
+        {
+          "page": 38,
+          "bbox_pt": [
+            163.29,
+            684.94,
+            431.96,
+            786.31
+          ],
+          "association_score": 545.2
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_3",
+      "type": "figure",
+      "number": "13.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 39,
+      "source_bbox_pt": [
+        272.41,
+        53.37,
+        322.54,
+        62.86
+      ],
+      "caption_source_text": "Рисунок 13.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 39,
+          "source_bbox_pt": [
+            272.41,
+            53.37,
+            322.54,
+            62.86
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": []
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_4",
+      "type": "figure",
+      "number": "13.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 39,
+      "source_bbox_pt": [
+        271.16,
+        651.62,
+        323.44,
+        661.1
+      ],
+      "caption_source_text": "Рисунок 13.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 39,
+          "source_bbox_pt": [
+            271.16,
+            651.62,
+            323.44,
+            661.1
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 39,
+          "bbox_pt": [
+            213.73,
+            533.63,
+            381.52,
+            640.0
+          ],
+          "association_score": 64.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_5",
+      "type": "figure",
+      "number": "13.5",
+      "status": "pending_extraction",
+      "source_pdf_page": 39,
+      "source_bbox_pt": [
+        272.41,
+        771.47,
+        322.54,
+        780.95
+      ],
+      "caption_source_text": "Рисунок 13.5",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 39,
+          "source_bbox_pt": [
+            272.41,
+            771.47,
+            322.54,
+            780.95
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 39,
+          "bbox_pt": [
+            251.68,
+            680.95,
+            343.57,
+            759.85
+          ],
+          "association_score": 51.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_6",
+      "type": "figure",
+      "number": "13.6",
+      "status": "pending_extraction",
+      "source_pdf_page": 42,
+      "source_bbox_pt": [
+        280.9,
+        524.77,
+        314.05,
+        534.26
+      ],
+      "caption_source_text": "Рис.13.6",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 42,
+          "source_bbox_pt": [
+            280.9,
+            524.77,
+            314.05,
+            534.26
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 42,
+          "bbox_pt": [
+            127.34,
+            43.25,
+            466.91,
+            281.45
+          ],
+          "association_score": 362.4
+        },
+        {
+          "page": 42,
+          "bbox_pt": [
+            129.84,
+            690.43,
+            464.41,
+            803.29
+          ],
+          "association_score": 402.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_7",
+      "type": "figure",
+      "number": "13.7",
+      "status": "pending_extraction",
+      "source_pdf_page": 43,
+      "source_bbox_pt": [
+        193.76,
+        53.87,
+        401.19,
+        63.36
+      ],
+      "caption_source_text": "Рис.13.7 - Отклонения формы эллиптического днища",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 43,
+          "source_bbox_pt": [
+            193.76,
+            53.87,
+            401.19,
+            63.36
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": []
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_8",
+      "type": "figure",
+      "number": "13.8",
+      "status": "pending_extraction",
+      "source_pdf_page": 43,
+      "source_bbox_pt": [
+        188.26,
+        306.05,
+        406.68,
+        315.54
+      ],
+      "caption_source_text": "Рис.13.8 - Отклонение формы полусферического днища",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 43,
+          "source_bbox_pt": [
+            188.26,
+            306.05,
+            406.68,
+            315.54
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 43,
+          "bbox_pt": [
+            184.77,
+            167.09,
+            410.48,
+            294.43
+          ],
+          "association_score": 75.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_1",
+      "type": "figure",
+      "number": "14.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 47,
+      "source_bbox_pt": [
+        271.16,
+        219.66,
+        323.44,
+        229.15
+      ],
+      "caption_source_text": "Рисунок 14.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 47,
+          "source_bbox_pt": [
+            271.16,
+            219.66,
+            323.44,
+            229.15
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 47,
+          "bbox_pt": [
+            246.69,
+            135.63,
+            348.56,
+            208.04
+          ],
+          "association_score": 47.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_2",
+      "type": "figure",
+      "number": "14.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 47,
+      "source_bbox_pt": [
+        271.16,
+        338.01,
+        323.44,
+        347.5
+      ],
+      "caption_source_text": "Рисунок 14.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 47,
+          "source_bbox_pt": [
+            271.16,
+            338.01,
+            323.44,
+            347.5
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 47,
+          "bbox_pt": [
+            239.7,
+            248.99,
+            355.55,
+            303.92
+          ],
+          "association_score": 61.6
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_3",
+      "type": "figure",
+      "number": "14.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 47,
+      "source_bbox_pt": [
+        272.41,
+        452.37,
+        322.54,
+        461.86
+      ],
+      "caption_source_text": "Рисунок 14.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 47,
+          "source_bbox_pt": [
+            272.41,
+            452.37,
+            322.54,
+            461.86
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 47,
+          "bbox_pt": [
+            243.19,
+            367.34,
+            351.56,
+            427.26
+          ],
+          "association_score": 55.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_4",
+      "type": "figure",
+      "number": "14.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 47,
+      "source_bbox_pt": [
+        271.16,
+        692.06,
+        323.44,
+        701.55
+      ],
+      "caption_source_text": "Рисунок 14.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 47,
+          "source_bbox_pt": [
+            271.16,
+            692.06,
+            323.44,
+            701.55
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 47,
+          "bbox_pt": [
+            238.2,
+            598.05,
+            356.55,
+            680.45
+          ],
+          "association_score": 52.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_5",
+      "type": "figure",
+      "number": "14.5",
+      "status": "pending_extraction",
+      "source_pdf_page": 48,
+      "source_bbox_pt": [
+        272.41,
+        144.75,
+        322.54,
+        154.24
+      ],
+      "caption_source_text": "Рисунок 14.5",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 48,
+          "source_bbox_pt": [
+            272.41,
+            144.75,
+            322.54,
+            154.24
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 48,
+          "bbox_pt": [
+            232.21,
+            43.25,
+            362.54,
+            133.14
+          ],
+          "association_score": 56.6
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_6",
+      "type": "figure",
+      "number": "14.6",
+      "status": "pending_extraction",
+      "source_pdf_page": 48,
+      "source_bbox_pt": [
+        271.16,
+        495.81,
+        323.44,
+        505.3
+      ],
+      "caption_source_text": "Рисунок 14.6",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 48,
+          "source_bbox_pt": [
+            271.16,
+            495.81,
+            323.44,
+            505.3
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 48,
+          "bbox_pt": [
+            258.17,
+            415.28,
+            337.07,
+            484.19
+          ],
+          "association_score": 46.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_7",
+      "type": "figure",
+      "number": "14.7",
+      "status": "pending_extraction",
+      "source_pdf_page": 48,
+      "source_bbox_pt": [
+        271.16,
+        603.68,
+        323.44,
+        613.16
+      ],
+      "caption_source_text": "Рисунок 14.7",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 48,
+          "source_bbox_pt": [
+            271.16,
+            603.68,
+            323.44,
+            613.16
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 48,
+          "bbox_pt": [
+            257.18,
+            525.14,
+            337.57,
+            592.06
+          ],
+          "association_score": 45.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_8",
+      "type": "figure",
+      "number": "14.8",
+      "status": "pending_extraction",
+      "source_pdf_page": 48,
+      "source_bbox_pt": [
+        272.41,
+        703.05,
+        322.54,
+        712.54
+      ],
+      "caption_source_text": "Рисунок 14.8",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 48,
+          "source_bbox_pt": [
+            272.41,
+            703.05,
+            322.54,
+            712.54
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 48,
+          "bbox_pt": [
+            243.19,
+            633.01,
+            351.56,
+            691.43
+          ],
+          "association_score": 40.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_9",
+      "type": "figure",
+      "number": "14.9",
+      "status": "pending_extraction",
+      "source_pdf_page": 49,
+      "source_bbox_pt": [
+        272.41,
+        531.27,
+        322.54,
+        540.76
+      ],
+      "caption_source_text": "Рисунок 14.9",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 49,
+          "source_bbox_pt": [
+            272.41,
+            531.27,
+            322.54,
+            540.76
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 49,
+          "bbox_pt": [
+            166.79,
+            219.03,
+            427.96,
+            400.8
+          ],
+          "association_score": 221.4
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_10",
+      "type": "figure",
+      "number": "14.10",
+      "status": "pending_extraction",
+      "source_pdf_page": 50,
+      "source_bbox_pt": [
+        268.91,
+        365.98,
+        325.69,
+        375.47
+      ],
+      "caption_source_text": "Рисунок 14.10",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 50,
+          "source_bbox_pt": [
+            268.91,
+            365.98,
+            325.69,
+            375.47
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 50,
+          "bbox_pt": [
+            234.2,
+            222.03,
+            360.55,
+            354.36
+          ],
+          "association_score": 77.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_11",
+      "type": "figure",
+      "number": "14.11",
+      "status": "pending_extraction",
+      "source_pdf_page": 50,
+      "source_bbox_pt": [
+        268.91,
+        523.28,
+        325.69,
+        532.77
+      ],
+      "caption_source_text": "Рисунок 14.11",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 50,
+          "source_bbox_pt": [
+            268.91,
+            523.28,
+            325.69,
+            532.77
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 50,
+          "bbox_pt": [
+            230.71,
+            395.31,
+            364.04,
+            511.66
+          ],
+          "association_score": 69.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_12",
+      "type": "figure",
+      "number": "14.12",
+      "status": "pending_extraction",
+      "source_pdf_page": 50,
+      "source_bbox_pt": [
+        270.16,
+        641.13,
+        324.78,
+        650.62
+      ],
+      "caption_source_text": "Рисунок 14.12",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 50,
+          "source_bbox_pt": [
+            270.16,
+            641.13,
+            324.78,
+            650.62
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 50,
+          "bbox_pt": [
+            202.24,
+            552.61,
+            392.51,
+            629.51
+          ],
+          "association_score": 50.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_13",
+      "type": "figure",
+      "number": "14.13",
+      "status": "pending_extraction",
+      "source_pdf_page": 51,
+      "source_bbox_pt": [
+        270.16,
+        269.59,
+        324.78,
+        279.08
+      ],
+      "caption_source_text": "Рисунок 14.13",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 51,
+          "source_bbox_pt": [
+            270.16,
+            269.59,
+            324.78,
+            279.08
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 51,
+          "bbox_pt": [
+            234.2,
+            114.16,
+            361.04,
+            257.98
+          ],
+          "association_score": 83.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_14",
+      "type": "figure",
+      "number": "14.14",
+      "status": "pending_extraction",
+      "source_pdf_page": 51,
+      "source_bbox_pt": [
+        270.16,
+        440.88,
+        324.78,
+        450.37
+      ],
+      "caption_source_text": "Рисунок 14.14",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 51,
+          "source_bbox_pt": [
+            270.16,
+            440.88,
+            324.78,
+            450.37
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 51,
+          "bbox_pt": [
+            217.23,
+            330.39,
+            377.52,
+            429.26
+          ],
+          "association_score": 61.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_15",
+      "type": "figure",
+      "number": "14.15",
+      "status": "pending_extraction",
+      "source_pdf_page": 51,
+      "source_bbox_pt": [
+        270.16,
+        785.45,
+        324.78,
+        794.93
+      ],
+      "caption_source_text": "Рисунок 14.15",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 51,
+          "source_bbox_pt": [
+            270.16,
+            785.45,
+            324.78,
+            794.93
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 51,
+          "bbox_pt": [
+            130.84,
+            638.0,
+            463.91,
+            773.83
+          ],
+          "association_score": 79.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_1",
+      "type": "figure",
+      "number": "15.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 52,
+      "source_bbox_pt": [
+        271.16,
+        679.58,
+        323.44,
+        689.07
+      ],
+      "caption_source_text": "Рисунок 15.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 52,
+          "source_bbox_pt": [
+            271.16,
+            679.58,
+            323.44,
+            689.07
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 52,
+          "bbox_pt": [
+            238.7,
+            535.13,
+            356.05,
+            644.49
+          ],
+          "association_score": 89.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_2",
+      "type": "figure",
+      "number": "15.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 53,
+      "source_bbox_pt": [
+        272.41,
+        193.69,
+        322.54,
+        203.18
+      ],
+      "caption_source_text": "Рисунок 15.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 53,
+          "source_bbox_pt": [
+            272.41,
+            193.69,
+            322.54,
+            203.18
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 53,
+          "bbox_pt": [
+            235.2,
+            43.25,
+            359.55,
+            158.6
+          ],
+          "association_score": 92.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_3",
+      "type": "figure",
+      "number": "15.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 55,
+      "source_bbox_pt": [
+        272.41,
+        256.11,
+        322.54,
+        265.6
+      ],
+      "caption_source_text": "Рисунок 15.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 55,
+          "source_bbox_pt": [
+            272.41,
+            256.11,
+            322.54,
+            265.6
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 54,
+          "bbox_pt": [
+            25.47,
+            252.98,
+            592.75,
+            406.79
+          ],
+          "association_score": 1098.1
+        },
+        {
+          "page": 54,
+          "bbox_pt": [
+            240.2,
+            447.74,
+            355.05,
+            574.08
+          ],
+          "association_score": 1098.1
+        },
+        {
+          "page": 54,
+          "bbox_pt": [
+            166.29,
+            604.54,
+            428.96,
+            741.37
+          ],
+          "association_score": 1098.1
+        },
+        {
+          "page": 55,
+          "bbox_pt": [
+            238.7,
+            43.25,
+            356.55,
+            174.58
+          ],
+          "association_score": 147.2
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_4",
+      "type": "figure",
+      "number": "15.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 56,
+      "source_bbox_pt": [
+        272.41,
+        230.65,
+        322.54,
+        240.13
+      ],
+      "caption_source_text": "Рисунок 15.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 56,
+          "source_bbox_pt": [
+            272.41,
+            230.65,
+            322.54,
+            240.13
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 56,
+          "bbox_pt": [
+            203.24,
+            135.13,
+            391.51,
+            171.09
+          ],
+          "association_score": 77.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_1",
+      "type": "figure",
+      "number": "17.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 59,
+      "source_bbox_pt": [
+        271.16,
+        245.13,
+        323.44,
+        254.61
+      ],
+      "caption_source_text": "Рисунок 17.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 59,
+          "source_bbox_pt": [
+            271.16,
+            245.13,
+            323.44,
+            254.61
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 59,
+          "bbox_pt": [
+            233.71,
+            124.64,
+            361.54,
+            233.51
+          ],
+          "association_score": 66.0
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_2",
+      "type": "figure",
+      "number": "17.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 59,
+      "source_bbox_pt": [
+        271.16,
+        394.44,
+        323.44,
+        403.93
+      ],
+      "caption_source_text": "Рисунок 17.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 59,
+          "source_bbox_pt": [
+            271.16,
+            394.44,
+            323.44,
+            403.93
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 59,
+          "bbox_pt": [
+            227.21,
+            274.46,
+            368.04,
+            382.82
+          ],
+          "association_score": 65.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_3",
+      "type": "figure",
+      "number": "17.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 59,
+      "source_bbox_pt": [
+        272.41,
+        533.76,
+        322.54,
+        543.25
+      ],
+      "caption_source_text": "Рисунок 17.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 59,
+          "source_bbox_pt": [
+            272.41,
+            533.76,
+            322.54,
+            543.25
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 59,
+          "bbox_pt": [
+            258.17,
+            423.77,
+            336.58,
+            522.15
+          ],
+          "association_score": 60.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F20_1",
+      "type": "figure",
+      "number": "20.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 78,
+      "source_bbox_pt": [
+        272.41,
+        640.13,
+        322.54,
+        649.62
+      ],
+      "caption_source_text": "Рисунок 20.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 78,
+          "source_bbox_pt": [
+            272.41,
+            640.13,
+            322.54,
+            649.62
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 78,
+          "bbox_pt": [
+            229.71,
+            536.63,
+            365.04,
+            628.52
+          ],
+          "association_score": 57.6
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_1",
+      "type": "figure",
+      "number": "21.1",
+      "status": "pending_extraction",
+      "source_pdf_page": 80,
+      "source_bbox_pt": [
+        272.41,
+        349.49,
+        322.54,
+        358.98
+      ],
+      "caption_source_text": "Рисунок 21.1",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 80,
+          "source_bbox_pt": [
+            272.41,
+            349.49,
+            322.54,
+            358.98
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 80,
+          "bbox_pt": [
+            163.29,
+            167.09,
+            431.46,
+            337.88
+          ],
+          "association_score": 97.0
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_2",
+      "type": "figure",
+      "number": "21.2",
+      "status": "pending_extraction",
+      "source_pdf_page": 81,
+      "source_bbox_pt": [
+        272.41,
+        316.04,
+        322.54,
+        325.52
+      ],
+      "caption_source_text": "Рисунок 21.2",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 81,
+          "source_bbox_pt": [
+            272.41,
+            316.04,
+            322.54,
+            325.52
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 81,
+          "bbox_pt": [
+            133.33,
+            43.25,
+            461.42,
+            207.04
+          ],
+          "association_score": 190.9
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_3",
+      "type": "figure",
+      "number": "21.3",
+      "status": "pending_extraction",
+      "source_pdf_page": 82,
+      "source_bbox_pt": [
+        272.41,
+        376.46,
+        322.54,
+        385.95
+      ],
+      "caption_source_text": "Рисунок 21.3",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 82,
+          "source_bbox_pt": [
+            272.41,
+            376.46,
+            322.54,
+            385.95
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 82,
+          "bbox_pt": [
+            147.31,
+            43.25,
+            446.94,
+            223.52
+          ],
+          "association_score": 243.1
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_4",
+      "type": "figure",
+      "number": "21.4",
+      "status": "pending_extraction",
+      "source_pdf_page": 83,
+      "source_bbox_pt": [
+        271.16,
+        317.54,
+        323.44,
+        327.02
+      ],
+      "caption_source_text": "Рисунок 21.4",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 83,
+          "source_bbox_pt": [
+            271.16,
+            317.54,
+            323.44,
+            327.02
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 83,
+          "bbox_pt": [
+            155.3,
+            72.71,
+            439.45,
+            305.92
+          ],
+          "association_score": 128.2
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_5",
+      "type": "figure",
+      "number": "21.5",
+      "status": "pending_extraction",
+      "source_pdf_page": 83,
+      "source_bbox_pt": [
+        272.41,
+        506.8,
+        322.54,
+        516.29
+      ],
+      "caption_source_text": "Рисунок 21.5",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 83,
+          "source_bbox_pt": [
+            272.41,
+            506.8,
+            322.54,
+            516.29
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 83,
+          "bbox_pt": [
+            155.8,
+            346.87,
+            438.95,
+            495.18
+          ],
+          "association_score": 85.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_6",
+      "type": "figure",
+      "number": "21.6",
+      "status": "pending_extraction",
+      "source_pdf_page": 83,
+      "source_bbox_pt": [
+        272.41,
+        725.02,
+        322.54,
+        734.51
+      ],
+      "caption_source_text": "Рисунок 21.6",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 83,
+          "source_bbox_pt": [
+            272.41,
+            725.02,
+            322.54,
+            734.51
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 83,
+          "bbox_pt": [
+            229.21,
+            620.02,
+            366.04,
+            713.4
+          ],
+          "association_score": 58.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_7",
+      "type": "figure",
+      "number": "21.7",
+      "status": "pending_extraction",
+      "source_pdf_page": 84,
+      "source_bbox_pt": [
+        271.16,
+        376.96,
+        323.44,
+        386.45
+      ],
+      "caption_source_text": "Рисунок 21.7",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 84,
+          "source_bbox_pt": [
+            271.16,
+            376.96,
+            323.44,
+            386.45
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 84,
+          "bbox_pt": [
+            206.24,
+            261.97,
+            389.01,
+            365.34
+          ],
+          "association_score": 63.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_8",
+      "type": "figure",
+      "number": "21.8",
+      "status": "pending_extraction",
+      "source_pdf_page": 84,
+      "source_bbox_pt": [
+        272.41,
+        486.32,
+        322.54,
+        495.81
+      ],
+      "caption_source_text": "Рисунок 21.8",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 84,
+          "source_bbox_pt": [
+            272.41,
+            486.32,
+            322.54,
+            495.81
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 84,
+          "bbox_pt": [
+            233.21,
+            406.29,
+            362.04,
+            468.71
+          ],
+          "association_score": 48.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_9",
+      "type": "figure",
+      "number": "21.9",
+      "status": "pending_extraction",
+      "source_pdf_page": 85,
+      "source_bbox_pt": [
+        272.41,
+        327.02,
+        322.54,
+        336.51
+      ],
+      "caption_source_text": "Рисунок 21.9",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 85,
+          "source_bbox_pt": [
+            272.41,
+            327.02,
+            322.54,
+            336.51
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 85,
+          "bbox_pt": [
+            151.81,
+            43.25,
+            443.44,
+            315.41
+          ],
+          "association_score": 147.7
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_10",
+      "type": "figure",
+      "number": "21.10",
+      "status": "pending_extraction",
+      "source_pdf_page": 85,
+      "source_bbox_pt": [
+        268.91,
+        764.97,
+        325.69,
+        774.46
+      ],
+      "caption_source_text": "Рисунок 21.10",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 85,
+          "source_bbox_pt": [
+            268.91,
+            764.97,
+            325.69,
+            774.46
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 85,
+          "bbox_pt": [
+            244.19,
+            621.02,
+            351.06,
+            753.35
+          ],
+          "association_score": 77.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_11",
+      "type": "figure",
+      "number": "21.11",
+      "status": "pending_extraction",
+      "source_pdf_page": 86,
+      "source_bbox_pt": [
+        270.16,
+        188.69,
+        324.78,
+        198.18
+      ],
+      "caption_source_text": "Рисунок 21.11",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 86,
+          "source_bbox_pt": [
+            270.16,
+            188.69,
+            324.78,
+            198.18
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 86,
+          "bbox_pt": [
+            190.76,
+            43.25,
+            404.49,
+            177.08
+          ],
+          "association_score": 78.5
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_12",
+      "type": "figure",
+      "number": "21.12",
+      "status": "pending_extraction",
+      "source_pdf_page": 86,
+      "source_bbox_pt": [
+        270.16,
+        605.66,
+        324.78,
+        615.15
+      ],
+      "caption_source_text": "Рисунок 21.12",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 86,
+          "source_bbox_pt": [
+            270.16,
+            605.66,
+            324.78,
+            615.15
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 86,
+          "bbox_pt": [
+            202.74,
+            487.69,
+            392.01,
+            594.05
+          ],
+          "association_score": 64.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_13",
+      "type": "figure",
+      "number": "21.13",
+      "status": "pending_extraction",
+      "source_pdf_page": 87,
+      "source_bbox_pt": [
+        270.16,
+        244.13,
+        324.78,
+        253.61
+      ],
+      "caption_source_text": "Рисунок 21.13",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 87,
+          "source_bbox_pt": [
+            270.16,
+            244.13,
+            324.78,
+            253.61
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 87,
+          "bbox_pt": [
+            168.29,
+            129.14,
+            426.96,
+            232.51
+          ],
+          "association_score": 63.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_14",
+      "type": "figure",
+      "number": "21.14",
+      "status": "pending_extraction",
+      "source_pdf_page": 87,
+      "source_bbox_pt": [
+        270.16,
+        536.26,
+        324.78,
+        545.75
+      ],
+      "caption_source_text": "Рисунок 21.14",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 87,
+          "source_bbox_pt": [
+            270.16,
+            536.26,
+            324.78,
+            545.75
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 87,
+          "bbox_pt": [
+            216.23,
+            378.33,
+            379.02,
+            524.64
+          ],
+          "association_score": 84.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_15",
+      "type": "figure",
+      "number": "21.15",
+      "status": "pending_extraction",
+      "source_pdf_page": 88,
+      "source_bbox_pt": [
+        270.16,
+        162.23,
+        324.78,
+        171.72
+      ],
+      "caption_source_text": "Рисунок 21.15",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            270.16,
+            162.23,
+            324.78,
+            171.72
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 88,
+          "bbox_pt": [
+            169.29,
+            43.25,
+            425.96,
+            150.61
+          ],
+          "association_score": 65.3
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_16",
+      "type": "figure",
+      "number": "21.16",
+      "status": "pending_extraction",
+      "source_pdf_page": 88,
+      "source_bbox_pt": [
+        270.16,
+        553.23,
+        324.78,
+        562.72
+      ],
+      "caption_source_text": "Рисунок 21.16",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            270.16,
+            553.23,
+            324.78,
+            562.72
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 88,
+          "bbox_pt": [
+            213.73,
+            483.19,
+            381.52,
+            541.62
+          ],
+          "association_score": 40.8
+        }
+      ]
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_17",
+      "type": "figure",
+      "number": "21.17",
+      "status": "pending_extraction",
+      "source_pdf_page": 89,
+      "source_bbox_pt": [
+        270.16,
+        586.2,
+        324.78,
+        595.68
+      ],
+      "caption_source_text": "Рисунок 21.17",
+      "file_path": null,
+      "nested_objects": [],
+      "occurrences": [
+        {
+          "page": 89,
+          "source_bbox_pt": [
+            270.16,
+            586.2,
+            324.78,
+            595.68
+          ],
+          "kind": "caption_position"
+        }
+      ],
+      "figure_regions": [
+        {
+          "page": 89,
+          "bbox_pt": [
+            175.28,
+            43.25,
+            419.97,
+            400.3
+          ],
+          "association_score": 364.4
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "9.3.2",
+      "registry_printed_page": 20,
+      "source_pdf_page": 20,
+      "expression_original": "α = 100 · (D₂ − D₁) / D₁, %",
+      "source_table": null,
+      "nested_in": "STO-CKTI-10.002-2007-T9_1",
+      "occurrences": []
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.1",
+      "registry_printed_page": 24,
+      "source_pdf_page": 24,
+      "expression_original": "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 24,
+          "source_bbox_pt": null,
+          "kind": "standalone_marker",
+          "note": "Пункт 10.4.1; формула после вводного предложения."
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "b = s / (1 + 2R/Dₐ)",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            83.39,
+            73.84,
+            319.94,
+            83.33
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0002"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "b = s / (1 + 3R/Dₐ)",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            82.4,
+            117.79,
+            387.86,
+            127.28
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0003"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "b = s / (1 + 4R/Dₐ)",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            83.39,
+            161.73,
+            366.88,
+            171.22
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0004"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "b = s / (4R/Dₐ)",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            72.41,
+            205.68,
+            401.34,
+            215.17
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0005"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "sₘᵢₙ = s − c₁₁ − b",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            23.47,
+            240.13,
+            576.62,
+            294.07
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0006"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.2",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "c₁₁ = s · Δ(s₋) / 100, мм",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            23.47,
+            308.55,
+            215.08,
+            339.01
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0008"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "10.4.1",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "α = 20 / (R/Dₐ), но не более 10 %",
+      "source_table": "10.4",
+      "nested_in": "STO-CKTI-10.002-2007-T10_4",
+      "occurrences": []
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "11.1.2",
+      "registry_printed_page": 28,
+      "source_pdf_page": 28,
+      "expression_original": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            384.95,
+            571.5,
+            530.77
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0013"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "11.1.2, 11.1.3, 11.1.4",
+      "registry_printed_page": 28,
+      "source_pdf_page": 28,
+      "expression_original": "Dₛ = 0,8Dₘᵢₙ",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            384.95,
+            571.5,
+            530.77
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0013"
+        },
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            544.75,
+            571.13,
+            577.71
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0014"
+        },
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            39.95,
+            730.01,
+            246.04,
+            739.5
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0016"
+        },
+        {
+          "page": 46,
+          "source_bbox_pt": [
+            23.47,
+            198.19,
+            175.47,
+            228.65
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p046_b0005",
+          "note": "Повторное использование выражения диаметра контрольного шара."
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "11.1.3, 11.1.4",
+      "registry_printed_page": 29,
+      "source_pdf_page": 29,
+      "expression_original": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            544.75,
+            571.13,
+            577.71
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0014"
+        }
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "type": "formula",
+      "status": "available_registry",
+      "source_clause": "15.3.1",
+      "registry_printed_page": 54,
+      "source_pdf_page": 54,
+      "expression_original": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "source_table": null,
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 54,
+          "source_bbox_pt": null,
+          "kind": "standalone_marker",
+          "note": "Пункт 15.3.1; формула в верхней части страницы."
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "5.2.3.1",
+      "registry_printed_page": 11,
+      "source_pdf_page": 11,
+      "expression_original": "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+      "nested_in": "STO-CKTI-10.002-2007-F5_1",
+      "occurrences": []
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "5.2.4.1",
+      "registry_printed_page": 11,
+      "source_pdf_page": 11,
+      "expression_original": "R/Dₐ ≥ 2,0",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 11,
+          "source_bbox_pt": [
+            23.47,
+            579.21,
+            570.97,
+            638.13
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p011_b0008"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "5.2.4.1",
+      "registry_printed_page": 11,
+      "source_pdf_page": 11,
+      "expression_original": "R/Dₐ ≥ 1,7",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 11,
+          "source_bbox_pt": [
+            39.95,
+            649.62,
+            171.13,
+            659.1
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p011_b0009"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "5.2.4.1",
+      "registry_printed_page": 11,
+      "source_pdf_page": 11,
+      "expression_original": "1,7 ≥ R/Dₐ ≥ 1,0",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 11,
+          "source_bbox_pt": [
+            39.95,
+            673.09,
+            534.67,
+            682.57
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p011_b0010"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "5.2.4.1",
+      "registry_printed_page": 11,
+      "source_pdf_page": 11,
+      "expression_original": "0,8 ≥ R/Dₐ ≥ 0,5",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 11,
+          "source_bbox_pt": [
+            39.95,
+            696.56,
+            323.94,
+            706.05
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p011_b0011"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.3.1",
+      "registry_printed_page": 21,
+      "source_pdf_page": 21,
+      "expression_original": "s ≥ 0,1Dₐ",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 21,
+          "source_bbox_pt": [
+            23.47,
+            430.89,
+            571.5,
+            486.82
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p021_b0011"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.3.1",
+      "registry_printed_page": 21,
+      "source_pdf_page": 21,
+      "expression_original": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 21,
+          "source_bbox_pt": [
+            23.47,
+            430.89,
+            571.5,
+            486.82
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p021_b0011"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-03",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.3.1",
+      "registry_printed_page": 21,
+      "source_pdf_page": 21,
+      "expression_original": "L ≥ 2Dₐ",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 21,
+          "source_bbox_pt": [
+            23.47,
+            430.89,
+            571.5,
+            486.82
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p021_b0011"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.3.2",
+      "registry_printed_page": 21,
+      "source_pdf_page": 21,
+      "expression_original": "R/Dₐ ≥ 1,7",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 21,
+          "source_bbox_pt": [
+            39.95,
+            499.81,
+            511.7,
+            531.77
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p021_b0012"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-4-4-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.4.4",
+      "registry_printed_page": 25,
+      "source_pdf_page": 25,
+      "expression_original": "t ≥ 3h",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            23.47,
+            495.81,
+            570.76,
+            569.72
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0013"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "10.4.1",
+      "registry_printed_page": 26,
+      "source_pdf_page": 26,
+      "expression_original": "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ > 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+      "nested_in": "STO-CKTI-10.002-2007-T10_4",
+      "occurrences": []
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-1-2-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "11.1.2",
+      "registry_printed_page": 28,
+      "source_pdf_page": 28,
+      "expression_original": "Dₛ ≥ 0,9Dₘᵢₙ",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 28,
+          "source_bbox_pt": [
+            23.47,
+            384.95,
+            571.5,
+            530.77
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p028_b0013"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-1-01",
+      "type": "relation",
+      "status": "available_registry",
+      "source_clause": "11.2.1",
+      "registry_printed_page": 29,
+      "source_pdf_page": 29,
+      "expression_original": "± IT14/2 и ± IT16/2",
+      "nested_in": null,
+      "occurrences": [
+        {
+          "page": 29,
+          "source_bbox_pt": [
+            23.47,
+            328.02,
+            571.5,
+            378.96
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p029_b0005"
+        }
+      ]
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-4-01",
+      "type": "relation",
+      "source_clause": "5.2.7.4",
+      "source_pdf_page": 13,
+      "expression_original": "t₂ ≥ s; при s > 8 мм: t₂ ≥ 100 мм; при s ≤ 8 мм: t₂ ≥ 50 мм",
+      "meaning": "Минимальное расстояние между осями соседних несопрягаемых стыковых сварных соединений.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            53.87,
+            571.49,
+            76.34
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0002"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-4-02",
+      "type": "relation",
+      "source_clause": "5.2.7.4",
+      "source_pdf_page": 13,
+      "expression_original": "L₃, L₄ ≥ Dₐ при Dₐ ≤ 100 мм, но не менее 50 мм; при Dₐ > 100 мм: L₃, L₄ ≥ √(Dₐ·s), но не менее 100 мм",
+      "meaning": "Минимальные расстояния от начала гиба/наружной поверхности элемента до оси поперечного шва либо начала гиба.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            248.12,
+            571.57,
+            270.6
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0004"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-4-03",
+      "type": "relation",
+      "source_clause": "5.2.7.4",
+      "source_pdf_page": 13,
+      "expression_original": "L₅ ≥ 50 мм; в отдельных случаях, при выполнении условий пункта, L₅ ≥ 20 мм",
+      "meaning": "Минимальное расстояние от кромки стойки, опоры или подвески до края сварного стыка.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            298.56,
+            571.85,
+            402.43
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0006"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-5-01",
+      "type": "relation",
+      "source_clause": "5.2.7.5",
+      "source_pdf_page": 13,
+      "expression_original": "L₁ ≥ 0,9·d",
+      "meaning": "Минимальное расстояние от края стыкового шва до центра ближайшего отверстия.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            413.91,
+            571.57,
+            614.66
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0007"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-5-02",
+      "type": "relation",
+      "source_clause": "5.2.7.5",
+      "source_pdf_page": 13,
+      "expression_original": "Длина участка контроля у отверстия: не менее √(Dₘ·s), но не менее 100 мм в каждую сторону сварного шва",
+      "meaning": "Припуск зоны радиографического или ультразвукового контроля до расточки отверстий.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            413.91,
+            571.57,
+            614.66
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0007"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-5-03",
+      "type": "relation",
+      "source_clause": "5.2.7.5",
+      "source_pdf_page": 13,
+      "expression_original": "Для отверстий в продольном шве: расстояние между кромками ≥ 2√(Dₘ·s)",
+      "meaning": "Минимальное расстояние между кромками отверстий, расположенных в продольном сварном шве.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            413.91,
+            571.57,
+            614.66
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0007"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-5-04",
+      "type": "relation",
+      "source_clause": "5.2.7.5",
+      "source_pdf_page": 13,
+      "expression_original": "Для отверстий в кольцевом (поперечном) шве: расстояние между кромками ≥ √(Dₘ·s)",
+      "meaning": "Минимальное расстояние между кромками отверстий, расположенных в кольцевом (поперечном) сварном шве.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            413.91,
+            571.57,
+            614.66
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0007"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-7-7-01",
+      "type": "relation",
+      "source_clause": "5.2.7.7",
+      "source_pdf_page": 13,
+      "expression_original": "l₃ ≥ 3·S",
+      "meaning": "Минимальное расстояние между краем углового сварного шва приварки штуцера/трубы и краем ближайшего стыкового сварного шва.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            647.12,
+            571.57,
+            703.55
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0009"
+        }
+      ],
+      "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-6-1-01",
+      "type": "relation",
+      "source_clause": "11.2.6.1",
+      "source_pdf_page": 31,
+      "expression_original": "δ, δ₁: ±5 мм при B₁ ≤ 500 мм; ±0,01·B₁ при B₁ > 500 мм, но не более 20 мм.",
+      "meaning": "Допуски отклонения осей труб от номинального расположения в плоскости плаза и от плоскости плаза для труб с одним гибом.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 31,
+          "source_bbox_pt": [
+            39.95,
+            157.74,
+            571.18,
+            167.22
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p031_b0002"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-6-2-01",
+      "type": "relation",
+      "source_clause": "11.2.6.2",
+      "source_pdf_page": 31,
+      "expression_original": "δ: ±5 мм при B₁ ≤ 500 мм; ±0,01 при B₁ > 500 мм, но не более 20 мм.",
+      "meaning": "Допуск отклонения осей труб от номинального расположения в плоскости плаза для труб с двумя гибами в одной плоскости.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 31,
+          "source_bbox_pt": [
+            39.95,
+            246.62,
+            553.65,
+            256.11
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p031_b0007"
+        }
+      ],
+      "verification_note": "В источнике после ±0,01 множитель не указан; сохранено как напечатано. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-6-2-02",
+      "type": "relation",
+      "source_clause": "11.2.6.2",
+      "source_pdf_page": 31,
+      "expression_original": "δ₁ ≤ ±0,02(B₁ + R).",
+      "meaning": "Допуск отклонения плоскости гиба от плоскости плаза для труб с двумя гибами в одной плоскости.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 31,
+          "source_bbox_pt": [
+            39.95,
+            280.58,
+            383.36,
+            290.07
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p031_b0009"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-6-3-01",
+      "type": "relation",
+      "source_clause": "11.2.6.3",
+      "source_pdf_page": 31,
+      "expression_original": "δ: ±5 мм при m ≤ 500 мм; ±0,01·m при m > 500 мм, но не более 20 мм.",
+      "meaning": "Допуск отклонения оси трубы на прямом участке между гибами, плоскость которых развернута на 90°.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 31,
+          "source_bbox_pt": [
+            39.95,
+            404.42,
+            556.64,
+            413.91
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p031_b0013"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-6-3-02",
+      "type": "relation",
+      "source_clause": "11.2.6.3",
+      "source_pdf_page": 31,
+      "expression_original": "δ₂ ≤ ±0,02(B₁ + R).",
+      "meaning": "Допуск отклонения от перпендикулярности к плоскости плаза конца короткого участка трубы.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 31,
+          "source_bbox_pt": [
+            39.95,
+            439.38,
+            571.18,
+            448.87
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p031_b0015"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-3-2-2-01",
+      "type": "relation",
+      "source_clause": "11.3.2.2",
+      "source_pdf_page": 33,
+      "expression_original": "Отклонение высоты пакета: ±4,5·n мм.",
+      "meaning": "Допуск отклонения высоты пакета, где n — число спиральных змеевиков в пакете.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 33,
+          "source_bbox_pt": [
+            23.47,
+            486.82,
+            571.5,
+            508.8
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p033_b0012"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 33; печатная запись — ±4,5n мм. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:20-6-4-01",
+      "type": "relation",
+      "source_clause": "20.6.4",
+      "source_pdf_page": 79,
+      "expression_original": "0,1·s.",
+      "meaning": "Допускаемая величина непровара по толщине ребер при автоматической дуговой сварке.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 79,
+          "source_bbox_pt": [
+            39.95,
+            105.8,
+            213.58,
+            115.29
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p079_b0003"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 79. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:20-6-4-02",
+      "type": "relation",
+      "source_clause": "20.6.4",
+      "source_pdf_page": 79,
+      "expression_original": "0,3·s.",
+      "meaning": "Допускаемая величина непровара по толщине ребер при ручной дуговой сварке.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 79,
+          "source_bbox_pt": [
+            39.95,
+            128.77,
+            273.0,
+            138.26
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p079_b0004"
+        }
+      ],
+      "verification_note": "Визуально сверено с PDF, стр. 79. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:13-3-4-01",
+      "type": "relation",
+      "source_clause": "13.3.4",
+      "source_pdf_page": 38,
+      "expression_original": "IT16/2",
+      "meaning": "Предельное отклонение длины коллектора по точности IT16, делённое на два.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 38,
+          "source_bbox_pt": [
+            23.47,
+            596.18,
+            572.07,
+            644.12
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p038_b0006"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 38: в пункте 13.3.4 напечатано IT16/2. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:21-3-1-01",
+      "type": "relation",
+      "source_clause": "21.3.1",
+      "source_pdf_page": 88,
+      "expression_original": "δ_A ≤ 0,005·A; не более 30 мм.",
+      "meaning": "Допуск отклонения оси участка A блока от оси контрольного чертежа на плазе внутри блока.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            407.92,
+            571.47,
+            452.86
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p088_b0005"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:21-3-1-02",
+      "type": "relation",
+      "source_clause": "21.3.1",
+      "source_pdf_page": 88,
+      "expression_original": "δ_b ≤ 0,015·b.",
+      "meaning": "Допуск отклонения оси участка b блока.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            407.92,
+            571.47,
+            452.86
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p088_b0005"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:21-3-1-03",
+      "type": "relation",
+      "source_clause": "21.3.1",
+      "source_pdf_page": 88,
+      "expression_original": "δ_c ≤ 0,015·c.",
+      "meaning": "Допуск отклонения оси участка c блока.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            407.92,
+            571.47,
+            452.86
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p088_b0005"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:21-3-2-01",
+      "type": "relation",
+      "source_clause": "21.3.2",
+      "source_pdf_page": 88,
+      "expression_original": "δ_a ≤ 0,01·a; δ_a₁ ≤ 0,01·a₁.",
+      "meaning": "Допускаемое отклонение осей от проектного положения и выход из плоскости на торцах блока для каждого прямого участка a и a₁.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            574.21,
+            571.18,
+            607.17
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p088_b0006"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:21-3-3-01",
+      "type": "relation",
+      "source_clause": "21.3.3",
+      "source_pdf_page": 89,
+      "expression_original": "β < 30′ для гибов, повернутых в одну сторону; β < 1° для гибов, развернутых в разные стороны.",
+      "meaning": "Предельный угол выхода из плоскости блока.",
+      "status": "pending_registry_review",
+      "registry_source": null,
+      "occurrences": [
+        {
+          "page": 89,
+          "source_bbox_pt": [
+            23.47,
+            607.16,
+            571.13,
+            692.06
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p089_b0001"
+        }
+      ],
+      "verification_note": "Визуально сверено с исходным PDF, стр. 89. Объект не включён в основной JSON-реестр и требует экспертного утверждения."
+    }
+  ],
+  "object_link_syntax": {
+    "standalone": "[[OBJECT:TYPE:OBJECT_ID]]",
+    "inline_reference": "[[OBJECT_REF:TYPE:OBJECT_ID]]",
+    "types": [
+      "TABLE",
+      "FIGURE",
+      "FORMULA",
+      "RELATION"
+    ],
+    "pending_registry_status": "pending_registry_review"
+  }
+}

@@ -1,0 +1,2578 @@
+{
+  "schema": "ntd.document_figure_catalog.v1",
+  "document_id": "doc:sto-ckti-10-002-2007",
+  "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "source_pdf": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+  "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+  "source_pdf_pages": 103,
+  "figure_count": 71,
+  "render_dpi": 288,
+  "coordinate_system": "PDF points, top-left origin for stored crop rectangles",
+  "figures": [
+    {
+      "id": "STO-CKTI-10.002-2007-F5_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "5.1",
+      "caption": "Рисунок 5.1",
+      "source_pdf_caption_page": 11,
+      "source_pdf_image_page": 11,
+      "source_pdf_pages": [
+        11
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        495.31,
+        320.29,
+        504.8
+      ],
+      "source_image_bbox_pt": [
+        238.2,
+        376.33,
+        356.55,
+        466.71
+      ],
+      "source_image_xrefs": [
+        135
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F5_1.png",
+      "mime_type": "image/png",
+      "width_px": 531,
+      "height_px": 559,
+      "sha256": "1bb4baf6d0a4a279134302d5d5f8f47b6fe09da5506557ceebbc4b56578c3ae8",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "5.2",
+      "caption": "Рисунок 5.2",
+      "source_pdf_caption_page": 12,
+      "source_pdf_image_page": 12,
+      "source_pdf_pages": [
+        12
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        375.96,
+        320.29,
+        385.45
+      ],
+      "source_image_bbox_pt": [
+        131.83,
+        83.2,
+        462.92,
+        364.34
+      ],
+      "source_image_xrefs": [
+        152,
+        154
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F5_2.png",
+      "mime_type": "image/png",
+      "width_px": 1381,
+      "height_px": 1254,
+      "sha256": "b694b96f46f57b05aa795e6c5e8b68b5298f394891ba1efcdea8d8d9975fa4d0",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "5.3",
+      "caption": "Рисунок 5.3",
+      "source_pdf_caption_page": 13,
+      "source_pdf_image_page": 13,
+      "source_pdf_pages": [
+        13
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        214.17,
+        320.29,
+        223.65
+      ],
+      "source_image_bbox_pt": [
+        206.74,
+        106.67,
+        388.51,
+        202.55
+      ],
+      "source_image_xrefs": [
+        167
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F5_3.png",
+      "mime_type": "image/png",
+      "width_px": 785,
+      "height_px": 513,
+      "sha256": "d50ed4d49eb1a907259344a0bdac0a590113354ae6dfbf832bdb9f86279a858a",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F5_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "5.4",
+      "caption": "Рисунок 5.4",
+      "source_pdf_caption_page": 14,
+      "source_pdf_image_page": 14,
+      "source_pdf_pages": [
+        14
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        183.7,
+        320.29,
+        193.19
+      ],
+      "source_image_bbox_pt": [
+        188.26,
+        43.25,
+        406.49,
+        172.59
+      ],
+      "source_image_xrefs": [
+        186
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F5_4.png",
+      "mime_type": "image/png",
+      "width_px": 929,
+      "height_px": 645,
+      "sha256": "7420d1b5a016720884640395f7dc80173ae47c2c3f55552c1316dcae2b61c9d1",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F9_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "9.1",
+      "caption": "Рисунок 9.1",
+      "source_pdf_caption_page": 19,
+      "source_pdf_image_page": 19,
+      "source_pdf_pages": [
+        19
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        350.49,
+        320.29,
+        359.98
+      ],
+      "source_image_bbox_pt": [
+        190.76,
+        194.06,
+        403.99,
+        338.88
+      ],
+      "source_image_xrefs": [
+        237
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F9_1.png",
+      "mime_type": "image/png",
+      "width_px": 909,
+      "height_px": 708,
+      "sha256": "9e1ceb8a91e89b71f2c12b9d68c9783101a1d0b4434fe1cc114a71901a597c3e",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F9_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "9.2",
+      "caption": "Рисунок 9.2",
+      "source_pdf_caption_page": 20,
+      "source_pdf_image_page": 20,
+      "source_pdf_pages": [
+        20
+      ],
+      "source_caption_bbox_pt": [
+        274.65,
+        147.25,
+        320.29,
+        156.74
+      ],
+      "source_image_bbox_pt": [
+        158.8,
+        62.23,
+        436.45,
+        135.63
+      ],
+      "source_image_xrefs": [
+        244
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F9_2.png",
+      "mime_type": "image/png",
+      "width_px": 1167,
+      "height_px": 423,
+      "sha256": "a3a8d22e4e26ac45822cd9143187fc022aab7215a1e78cdec6156f2a20444f8e",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "10.1",
+      "caption": "Рисунок 10.1",
+      "source_pdf_caption_page": 24,
+      "source_pdf_image_page": 24,
+      "source_pdf_pages": [
+        24
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        240.13,
+        322.54,
+        249.62
+      ],
+      "source_image_bbox_pt": [
+        237.2,
+        43.25,
+        358.05,
+        228.52
+      ],
+      "source_image_xrefs": [
+        288,
+        290
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F10_1.png",
+      "mime_type": "image/png",
+      "width_px": 541,
+      "height_px": 870,
+      "sha256": "45b306521aa18a6875b9c9d140304685c9ee12ef30ebfe846c2fb41c620f4eb1",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "10.2",
+      "caption": "Рисунок 10.2",
+      "source_pdf_caption_page": 24,
+      "source_pdf_image_page": 24,
+      "source_pdf_pages": [
+        24
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        787.44,
+        322.54,
+        796.93
+      ],
+      "source_image_bbox_pt": [
+        219.22,
+        647.99,
+        376.03,
+        775.83
+      ],
+      "source_image_xrefs": [
+        306
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F10_2.png",
+      "mime_type": "image/png",
+      "width_px": 685,
+      "height_px": 641,
+      "sha256": "c791ec1e998638a54fded3d471a398ffd858f6a4ff01faac769b2c2b8c80b506",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "10.3",
+      "caption": "Рисунок 10.3",
+      "source_pdf_caption_page": 25,
+      "source_pdf_image_page": 25,
+      "source_pdf_pages": [
+        25
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        699.06,
+        322.54,
+        708.54
+      ],
+      "source_image_bbox_pt": [
+        183.77,
+        610.53,
+        411.48,
+        687.44
+      ],
+      "source_image_xrefs": [
+        341
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F10_3.png",
+      "mime_type": "image/png",
+      "width_px": 967,
+      "height_px": 437,
+      "sha256": "bee3ba5125b5b77d4bedeab567800a48d1bca10b95b9ce34629dd85ce0eacde3",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "10.4",
+      "caption": "Рисунок 10.4",
+      "source_pdf_caption_page": 26,
+      "source_pdf_image_page": 26,
+      "source_pdf_pages": [
+        26
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        586.7,
+        323.44,
+        596.18
+      ],
+      "source_image_bbox_pt": [
+        246.69,
+        512.66,
+        348.06,
+        575.08
+      ],
+      "source_image_xrefs": [
+        356
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F10_4.png",
+      "mime_type": "image/png",
+      "width_px": 463,
+      "height_px": 379,
+      "sha256": "07ff2329ec6ae3c692702a6c372a57df3ba3ffc3d570d1bd0b19f723f2dffa33",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F10_5",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "10.5",
+      "caption": "Рисунок 10.5",
+      "source_pdf_caption_page": 26,
+      "source_pdf_image_page": 26,
+      "source_pdf_pages": [
+        26
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        775.96,
+        322.54,
+        785.45
+      ],
+      "source_image_bbox_pt": [
+        233.71,
+        616.03,
+        361.04,
+        719.4
+      ],
+      "source_image_xrefs": [
+        358
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F10_5.png",
+      "mime_type": "image/png",
+      "width_px": 567,
+      "height_px": 722,
+      "sha256": "ffeb96d0e4c4f15914a319210b6d095ee64881367a945fb772a54f2939cd42d5",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.1",
+      "caption": "Рисунок 11.1",
+      "source_pdf_caption_page": 28,
+      "source_pdf_image_page": 28,
+      "source_pdf_pages": [
+        28
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        677.58,
+        322.54,
+        687.07
+      ],
+      "source_image_bbox_pt": [
+        239.2,
+        621.52,
+        356.05,
+        665.96
+      ],
+      "source_image_xrefs": [
+        404
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_1.png",
+      "mime_type": "image/png",
+      "width_px": 525,
+      "height_px": 307,
+      "sha256": "41fa9442e08e4d8b2e76ba6746d9d17b4042d8c45b569d6cab846a80b04c118a",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.2",
+      "caption": "Рисунок 11.2",
+      "source_pdf_caption_page": 29,
+      "source_pdf_image_page": 29,
+      "source_pdf_pages": [
+        29
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        526.27,
+        322.54,
+        535.76
+      ],
+      "source_image_bbox_pt": [
+        231.21,
+        440.75,
+        363.54,
+        514.65
+      ],
+      "source_image_xrefs": [
+        419
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_2.png",
+      "mime_type": "image/png",
+      "width_px": 587,
+      "height_px": 426,
+      "sha256": "0337264f357a6db37e03032c56c91c6f798ece37184df4a7b29fc0553e8f66f9",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.3",
+      "caption": "Рисунок 11.3",
+      "source_pdf_caption_page": 29,
+      "source_pdf_image_page": 29,
+      "source_pdf_pages": [
+        29
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        759.48,
+        322.54,
+        768.97
+      ],
+      "source_image_bbox_pt": [
+        254.68,
+        660.47,
+        340.57,
+        718.9
+      ],
+      "source_image_xrefs": [
+        421
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_3.png",
+      "mime_type": "image/png",
+      "width_px": 401,
+      "height_px": 479,
+      "sha256": "a0d496a39dace8f0df079a9a5d881f8109198cbb25129c29b3ef1555e76b85e6",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.4",
+      "caption": "Рисунок 11.4",
+      "source_pdf_caption_page": 30,
+      "source_pdf_image_page": 30,
+      "source_pdf_pages": [
+        30
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        238.14,
+        323.44,
+        247.62
+      ],
+      "source_image_bbox_pt": [
+        198.75,
+        114.66,
+        396.0,
+        226.52
+      ],
+      "source_image_xrefs": [
+        428
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_4.png",
+      "mime_type": "image/png",
+      "width_px": 847,
+      "height_px": 577,
+      "sha256": "ee50635dfebb1ffb2a48ab1d61b42154073406649ae8425b0f5731f61b547e50",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_5",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.5",
+      "caption": "Рисунок 11.5",
+      "source_pdf_caption_page": 30,
+      "source_pdf_image_page": 30,
+      "source_pdf_pages": [
+        30
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        401.93,
+        322.54,
+        411.42
+      ],
+      "source_image_bbox_pt": [
+        210.23,
+        267.47,
+        384.52,
+        390.31
+      ],
+      "source_image_xrefs": [
+        430
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_5.png",
+      "mime_type": "image/png",
+      "width_px": 755,
+      "height_px": 621,
+      "sha256": "646458ae69b6e386c38a6486b38b0e430a320351241baa0bfc94872a071310cf",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_6",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.6",
+      "caption": "Рисунок 11.6",
+      "source_pdf_caption_page": 30,
+      "source_pdf_image_page": 30,
+      "source_pdf_pages": [
+        30
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        700.55,
+        322.54,
+        710.04
+      ],
+      "source_image_bbox_pt": [
+        234.7,
+        619.52,
+        360.05,
+        688.94
+      ],
+      "source_image_xrefs": [
+        444
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_6.png",
+      "mime_type": "image/png",
+      "width_px": 559,
+      "height_px": 407,
+      "sha256": "5771621b238c5a94da0ccbc66727c35dfce95f0e1904b396e37cfc842289a46b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_7",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.7",
+      "caption": "Рисунок 11.7",
+      "source_pdf_caption_page": 32,
+      "source_pdf_image_page": 32,
+      "source_pdf_pages": [
+        32
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        309.55,
+        323.44,
+        319.03
+      ],
+      "source_image_bbox_pt": [
+        152.81,
+        43.25,
+        441.94,
+        298.43
+      ],
+      "source_image_xrefs": [
+        482
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_7.png",
+      "mime_type": "image/png",
+      "width_px": 1213,
+      "height_px": 1149,
+      "sha256": "def717e12b671e990badced2198b6118cc3684327c875f9b19a4420d0e25ed7f",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_8",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.8",
+      "caption": "Рисунок 11.8",
+      "source_pdf_caption_page": 32,
+      "source_pdf_image_page": 32,
+      "source_pdf_pages": [
+        32
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        573.71,
+        322.54,
+        583.2
+      ],
+      "source_image_bbox_pt": [
+        168.79,
+        338.88,
+        425.96,
+        528.14
+      ],
+      "source_image_xrefs": [
+        490
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_8.png",
+      "mime_type": "image/png",
+      "width_px": 1085,
+      "height_px": 1022,
+      "sha256": "37ba2e694412337396fb25fe3e0066bb742329d41bc61debe08f3cb1c3957cf3",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_9",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.9",
+      "caption": "Рисунок 11.9",
+      "source_pdf_caption_page": 32,
+      "source_pdf_image_page": 32,
+      "source_pdf_pages": [
+        32
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        773.96,
+        322.54,
+        783.45
+      ],
+      "source_image_bbox_pt": [
+        225.22,
+        644.99,
+        370.03,
+        762.34
+      ],
+      "source_image_xrefs": [
+        492
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_9.png",
+      "mime_type": "image/png",
+      "width_px": 637,
+      "height_px": 599,
+      "sha256": "2c8ab21fe444cf6e2e43af4be87f704227def820ef5944534c18c60028e6d02b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_10",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.10",
+      "caption": "Рисунок 11.10",
+      "source_pdf_caption_page": 33,
+      "source_pdf_image_page": 33,
+      "source_pdf_pages": [
+        33
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        741.0,
+        324.78,
+        750.49
+      ],
+      "source_image_bbox_pt": [
+        251.18,
+        643.99,
+        343.57,
+        729.38
+      ],
+      "source_image_xrefs": [
+        501
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_10.png",
+      "mime_type": "image/png",
+      "width_px": 427,
+      "height_px": 471,
+      "sha256": "16b2d8b346bcced84b5f8fb098f074bed1da0c3140a34eadb142f9ff129e54b6",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_11",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.11",
+      "caption": "Рисунок 11.11",
+      "source_pdf_caption_page": 34,
+      "source_pdf_image_page": 34,
+      "source_pdf_pages": [
+        34
+      ],
+      "source_caption_bbox_pt": [
+        268.91,
+        191.19,
+        325.69,
+        200.68
+      ],
+      "source_image_bbox_pt": [
+        237.2,
+        43.25,
+        357.55,
+        121.15
+      ],
+      "source_image_xrefs": [
+        508
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F11_11.png",
+      "mime_type": "image/png",
+      "width_px": 539,
+      "height_px": 452,
+      "sha256": "37289175074d5e6db5ed849935f43f81aa69f9b3df72ee35c8773a387b77100b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F11_12",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "11.12",
+      "caption": "Рисунок 11.12",
+      "source_pdf_caption_page": 34,
+      "source_pdf_image_page": 34,
+      "source_pdf_pages": [
+        34
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        288.57,
+        324.78,
+        298.06
+      ],
+      "source_image_bbox_pt": [
+        264.17,
+        220.53,
+        330.58,
+        276.95
+      ],
+      "source_image_xrefs": [
+        510
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F11_12.png",
+      "mime_type": "image/png",
+      "width_px": 323,
+      "height_px": 355,
+      "sha256": "958484f1aaf989f93493a7411b15fd7f141e4283e8c8c0c8a4803fc19b58880e",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.1",
+      "caption": "Рисунок 13.1",
+      "source_pdf_caption_page": 37,
+      "source_pdf_image_page": 37,
+      "source_pdf_pages": [
+        37
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        291.57,
+        322.54,
+        301.06
+      ],
+      "source_image_bbox_pt": [
+        148.31,
+        82.7,
+        445.94,
+        256.98
+      ],
+      "source_image_xrefs": [
+        543
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F13_1.png",
+      "mime_type": "image/png",
+      "width_px": 1247,
+      "height_px": 919,
+      "sha256": "a074b0b51ea2fe0c69b8147d9a469bb6435aa26d66ae31aa52b56087155ee698",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.2",
+      "caption": "Рисунок 13.2",
+      "source_pdf_caption_page": 38,
+      "source_pdf_image_page": 38,
+      "source_pdf_pages": [
+        38
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        370.47,
+        322.54,
+        379.96
+      ],
+      "source_image_bbox_pt": [
+        212.73,
+        305.92,
+        382.52,
+        358.85
+      ],
+      "source_image_xrefs": [
+        556
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F13_2.png",
+      "mime_type": "image/png",
+      "width_px": 737,
+      "height_px": 341,
+      "sha256": "b2147db66050974d72f4e6029253933223b5f9107bb6723293a2b38e7b21ddac",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.3",
+      "caption": "Рисунок 13.3",
+      "source_pdf_caption_page": 39,
+      "source_pdf_image_page": 38,
+      "source_pdf_pages": [
+        38,
+        39
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        53.37,
+        322.54,
+        62.86
+      ],
+      "source_image_bbox_pt": [
+        163.29,
+        684.94,
+        431.96,
+        786.31
+      ],
+      "source_image_xrefs": [
+        562
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "cross_page_composite",
+      "file": "figures/F13_3.png",
+      "mime_type": "image/png",
+      "width_px": 1131,
+      "height_px": 546,
+      "sha256": "8b3db303e3bdd65ab46a02121a72cbd7cf3be3db3044ca04cc04054040caa43f",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.4",
+      "caption": "Рисунок 13.4",
+      "source_pdf_caption_page": 39,
+      "source_pdf_image_page": 39,
+      "source_pdf_pages": [
+        39
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        651.62,
+        323.44,
+        661.1
+      ],
+      "source_image_bbox_pt": [
+        213.73,
+        533.63,
+        381.52,
+        640.0
+      ],
+      "source_image_xrefs": [
+        575
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F13_4.png",
+      "mime_type": "image/png",
+      "width_px": 729,
+      "height_px": 555,
+      "sha256": "d419266b5bf293deba91315cba56df25b92c679edc4a9e0b433cdd6e961d2231",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_5",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.5",
+      "caption": "Рисунок 13.5",
+      "source_pdf_caption_page": 39,
+      "source_pdf_image_page": 39,
+      "source_pdf_pages": [
+        39
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        771.47,
+        322.54,
+        780.95
+      ],
+      "source_image_bbox_pt": [
+        251.68,
+        680.95,
+        343.57,
+        759.85
+      ],
+      "source_image_xrefs": [
+        577
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F13_5.png",
+      "mime_type": "image/png",
+      "width_px": 425,
+      "height_px": 445,
+      "sha256": "bcf822a512ef8a08df2134994a98cf8b8e0f32442b5a35f66b8be417064cca40",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_6",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.6",
+      "caption": "Рис.13.6",
+      "source_pdf_caption_page": 42,
+      "source_pdf_image_page": 42,
+      "source_pdf_pages": [
+        42
+      ],
+      "source_caption_bbox_pt": [
+        280.9,
+        524.77,
+        314.05,
+        534.26
+      ],
+      "source_image_bbox_pt": [
+        127.34,
+        43.25,
+        466.91,
+        281.45
+      ],
+      "source_image_xrefs": [
+        598
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F13_6.png",
+      "mime_type": "image/png",
+      "width_px": 1415,
+      "height_px": 1092,
+      "sha256": "4dd18aaa49cddea875691365244cb188b87d046e3828e623bf0f200b45ab450c",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_7",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.7",
+      "caption": "Рис.13.7 - Отклонения формы эллиптического днища",
+      "source_pdf_caption_page": 43,
+      "source_pdf_image_page": 42,
+      "source_pdf_pages": [
+        42,
+        43
+      ],
+      "source_caption_bbox_pt": [
+        193.76,
+        53.87,
+        401.19,
+        63.36
+      ],
+      "source_image_bbox_pt": [
+        129.84,
+        690.43,
+        464.41,
+        803.29
+      ],
+      "source_image_xrefs": [
+        600
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "cross_page_composite",
+      "file": "figures/F13_7.png",
+      "mime_type": "image/png",
+      "width_px": 1395,
+      "height_px": 592,
+      "sha256": "8edb0ba661c248273d3ecae21e82518e574db73733178eb34c297edf3ce83cc1",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F13_8",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "13.8",
+      "caption": "Рис.13.8 - Отклонение формы полусферического днища",
+      "source_pdf_caption_page": 43,
+      "source_pdf_image_page": 43,
+      "source_pdf_pages": [
+        43
+      ],
+      "source_caption_bbox_pt": [
+        188.26,
+        306.05,
+        406.68,
+        315.54
+      ],
+      "source_image_bbox_pt": [
+        184.77,
+        167.09,
+        410.48,
+        294.43
+      ],
+      "source_image_xrefs": [
+        607
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F13_8.png",
+      "mime_type": "image/png",
+      "width_px": 959,
+      "height_px": 639,
+      "sha256": "392e8a9713acde0c184a9c5fa17f76f318af13233f71ca8a8eae173fccec89bf",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.1",
+      "caption": "Рисунок 14.1",
+      "source_pdf_caption_page": 47,
+      "source_pdf_image_page": 47,
+      "source_pdf_pages": [
+        47
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        219.66,
+        323.44,
+        229.15
+      ],
+      "source_image_bbox_pt": [
+        246.69,
+        135.63,
+        348.56,
+        208.04
+      ],
+      "source_image_xrefs": [
+        639
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_1.png",
+      "mime_type": "image/png",
+      "width_px": 465,
+      "height_px": 419,
+      "sha256": "77539636f2d57257921a5a313b1e7375da65442cf77bba43f9048b38bd42ba07",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.2",
+      "caption": "Рисунок 14.2",
+      "source_pdf_caption_page": 47,
+      "source_pdf_image_page": 47,
+      "source_pdf_pages": [
+        47
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        338.01,
+        323.44,
+        347.5
+      ],
+      "source_image_bbox_pt": [
+        239.7,
+        248.99,
+        355.55,
+        326.89
+      ],
+      "source_image_xrefs": [
+        641
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_2.png",
+      "mime_type": "image/png",
+      "width_px": 521,
+      "height_px": 440,
+      "sha256": "17549bcd0cf6628fdf7f6c5ab3ce845c70911b1d8b20865a1a0c087e50e8d210",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.3",
+      "caption": "Рисунок 14.3",
+      "source_pdf_caption_page": 47,
+      "source_pdf_image_page": 47,
+      "source_pdf_pages": [
+        47
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        452.37,
+        322.54,
+        461.86
+      ],
+      "source_image_bbox_pt": [
+        243.19,
+        367.34,
+        351.56,
+        441.25
+      ],
+      "source_image_xrefs": [
+        645
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_3.png",
+      "mime_type": "image/png",
+      "width_px": 491,
+      "height_px": 423,
+      "sha256": "cf10dd822e88a414d7eeca04b242f043edc2a24c3da9ade380e0b1250dbde3e0",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.4",
+      "caption": "Рисунок 14.4",
+      "source_pdf_caption_page": 47,
+      "source_pdf_image_page": 47,
+      "source_pdf_pages": [
+        47
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        692.06,
+        323.44,
+        701.55
+      ],
+      "source_image_bbox_pt": [
+        238.2,
+        598.05,
+        356.55,
+        680.45
+      ],
+      "source_image_xrefs": [
+        649
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_4.png",
+      "mime_type": "image/png",
+      "width_px": 531,
+      "height_px": 459,
+      "sha256": "a3efdca49f5f569be675a8c4eb5c4d7ee8d070f5e00ffe3d308949fbea97284d",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_5",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.5",
+      "caption": "Рисунок 14.5",
+      "source_pdf_caption_page": 48,
+      "source_pdf_image_page": 48,
+      "source_pdf_pages": [
+        48
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        144.75,
+        322.54,
+        154.24
+      ],
+      "source_image_bbox_pt": [
+        232.21,
+        43.25,
+        362.54,
+        133.14
+      ],
+      "source_image_xrefs": [
+        656
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_5.png",
+      "mime_type": "image/png",
+      "width_px": 579,
+      "height_px": 488,
+      "sha256": "aa7edd939d17d8cf551a6c5b55949b4543bd1f5f9536baeca5837bb02791b57b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_6",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.6",
+      "caption": "Рисунок 14.6",
+      "source_pdf_caption_page": 48,
+      "source_pdf_image_page": 48,
+      "source_pdf_pages": [
+        48
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        495.81,
+        323.44,
+        505.3
+      ],
+      "source_image_bbox_pt": [
+        258.17,
+        415.28,
+        337.07,
+        484.19
+      ],
+      "source_image_xrefs": [
+        658
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_6.png",
+      "mime_type": "image/png",
+      "width_px": 373,
+      "height_px": 405,
+      "sha256": "51f7cc9a9c9d88895edb4571dc1def7e8a51fac45f59753b4c5b5034133a14c3",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_7",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.7",
+      "caption": "Рисунок 14.7",
+      "source_pdf_caption_page": 48,
+      "source_pdf_image_page": 48,
+      "source_pdf_pages": [
+        48
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        603.68,
+        323.44,
+        613.16
+      ],
+      "source_image_bbox_pt": [
+        257.18,
+        525.14,
+        337.57,
+        592.06
+      ],
+      "source_image_xrefs": [
+        660
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_7.png",
+      "mime_type": "image/png",
+      "width_px": 379,
+      "height_px": 397,
+      "sha256": "6814979dfef02fe7544689c802d4a158150880d430552c7284ef56a97b51a9a5",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_8",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.8",
+      "caption": "Рисунок 14.8",
+      "source_pdf_caption_page": 48,
+      "source_pdf_image_page": 48,
+      "source_pdf_pages": [
+        48
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        703.05,
+        322.54,
+        712.54
+      ],
+      "source_image_bbox_pt": [
+        243.19,
+        633.01,
+        351.56,
+        691.43
+      ],
+      "source_image_xrefs": [
+        662
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_8.png",
+      "mime_type": "image/png",
+      "width_px": 491,
+      "height_px": 363,
+      "sha256": "07d32932959566b6c0b92d66917959e2a75a3fd984b23d6e2541335718ab5d73",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_9",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.9",
+      "caption": "Рисунок 14.9",
+      "source_pdf_caption_page": 49,
+      "source_pdf_image_page": 49,
+      "source_pdf_pages": [
+        49
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        531.27,
+        322.54,
+        540.76
+      ],
+      "source_image_bbox_pt": [
+        166.79,
+        219.03,
+        427.96,
+        400.8
+      ],
+      "source_image_xrefs": [
+        669
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F14_9.png",
+      "mime_type": "image/png",
+      "width_px": 1101,
+      "height_px": 867,
+      "sha256": "68db21a39f9614b9213da2bcf3623fbc267a3f667940d35174da12106ee19d08",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_10",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.10",
+      "caption": "Рисунок 14.10",
+      "source_pdf_caption_page": 50,
+      "source_pdf_image_page": 50,
+      "source_pdf_pages": [
+        50
+      ],
+      "source_caption_bbox_pt": [
+        268.91,
+        365.98,
+        325.69,
+        375.47
+      ],
+      "source_image_bbox_pt": [
+        234.2,
+        222.03,
+        360.55,
+        354.36
+      ],
+      "source_image_xrefs": [
+        682
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_10.png",
+      "mime_type": "image/png",
+      "width_px": 563,
+      "height_px": 658,
+      "sha256": "dad45c1f478f80504475148efd13fa8b51de7fdfbe82ee4393e82eaaad761f45",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_11",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.11",
+      "caption": "Рисунок 14.11",
+      "source_pdf_caption_page": 50,
+      "source_pdf_image_page": 50,
+      "source_pdf_pages": [
+        50
+      ],
+      "source_caption_bbox_pt": [
+        268.91,
+        523.28,
+        325.69,
+        532.77
+      ],
+      "source_image_bbox_pt": [
+        230.71,
+        395.31,
+        364.04,
+        511.66
+      ],
+      "source_image_xrefs": [
+        684
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_11.png",
+      "mime_type": "image/png",
+      "width_px": 591,
+      "height_px": 595,
+      "sha256": "880de78b0e568cdd63cbf15788a46646943ff54b62bfc879c3816b44ea24ce29",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_12",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.12",
+      "caption": "Рисунок 14.12",
+      "source_pdf_caption_page": 50,
+      "source_pdf_image_page": 50,
+      "source_pdf_pages": [
+        50
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        641.13,
+        324.78,
+        650.62
+      ],
+      "source_image_bbox_pt": [
+        202.24,
+        552.61,
+        392.51,
+        629.51
+      ],
+      "source_image_xrefs": [
+        686
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_12.png",
+      "mime_type": "image/png",
+      "width_px": 819,
+      "height_px": 437,
+      "sha256": "0ec809aafafae6cb9354036b8ad0a141f4f915a32734ab73150161f14e79cae5",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_13",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.13",
+      "caption": "Рисунок 14.13",
+      "source_pdf_caption_page": 51,
+      "source_pdf_image_page": 51,
+      "source_pdf_pages": [
+        51
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        269.59,
+        324.78,
+        279.08
+      ],
+      "source_image_bbox_pt": [
+        234.2,
+        114.16,
+        361.04,
+        257.98
+      ],
+      "source_image_xrefs": [
+        693
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_13.png",
+      "mime_type": "image/png",
+      "width_px": 565,
+      "height_px": 705,
+      "sha256": "37b4316d952c69907ae16194ff54b629de28b68801380aeadce1589493311e3e",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_14",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.14",
+      "caption": "Рисунок 14.14",
+      "source_pdf_caption_page": 51,
+      "source_pdf_image_page": 51,
+      "source_pdf_pages": [
+        51
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        440.88,
+        324.78,
+        450.37
+      ],
+      "source_image_bbox_pt": [
+        217.23,
+        330.39,
+        377.52,
+        429.26
+      ],
+      "source_image_xrefs": [
+        695
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_14.png",
+      "mime_type": "image/png",
+      "width_px": 699,
+      "height_px": 525,
+      "sha256": "773a4c25052219e6f9fb3a14beca16519b97fab3d6c591df7e0f15f5a8102e29",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F14_15",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "14.15",
+      "caption": "Рисунок 14.15",
+      "source_pdf_caption_page": 51,
+      "source_pdf_image_page": 51,
+      "source_pdf_pages": [
+        51
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        785.45,
+        324.78,
+        794.93
+      ],
+      "source_image_bbox_pt": [
+        130.84,
+        638.0,
+        463.91,
+        773.83
+      ],
+      "source_image_xrefs": [
+        697
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F14_15.png",
+      "mime_type": "image/png",
+      "width_px": 1389,
+      "height_px": 672,
+      "sha256": "5539fa1866e4704b8e8f53d1a58b38e44238afd6532326d31e41e04644f65227",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "15.1",
+      "caption": "Рисунок 15.1",
+      "source_pdf_caption_page": 52,
+      "source_pdf_image_page": 52,
+      "source_pdf_pages": [
+        52
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        679.58,
+        323.44,
+        689.07
+      ],
+      "source_image_bbox_pt": [
+        238.7,
+        535.13,
+        356.05,
+        668.46
+      ],
+      "source_image_xrefs": [
+        724
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F15_1.png",
+      "mime_type": "image/png",
+      "width_px": 700,
+      "height_px": 661,
+      "sha256": "9bc024b8961d638b66150d3e72e2c8a4f273ea6ea81f981a8925f4ca273bec05",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "15.2",
+      "caption": "Рисунок 15.2",
+      "source_pdf_caption_page": 53,
+      "source_pdf_image_page": 53,
+      "source_pdf_pages": [
+        53
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        193.69,
+        322.54,
+        203.18
+      ],
+      "source_image_bbox_pt": [
+        235.2,
+        43.25,
+        359.55,
+        182.57
+      ],
+      "source_image_xrefs": [
+        733
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F15_2.png",
+      "mime_type": "image/png",
+      "width_px": 700,
+      "height_px": 685,
+      "sha256": "ad611551d8590fad348226a1f7bd1012e25bd49b4f7d4c688a893bbc2555ff3b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "15.3",
+      "caption": "Рисунок 15.3",
+      "source_pdf_caption_page": 55,
+      "source_pdf_image_page": 55,
+      "source_pdf_pages": [
+        55
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        256.11,
+        322.54,
+        265.6
+      ],
+      "source_image_bbox_pt": [
+        238.7,
+        43.25,
+        356.55,
+        174.58
+      ],
+      "source_image_xrefs": [
+        763
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F15_3.png",
+      "mime_type": "image/png",
+      "width_px": 529,
+      "height_px": 666,
+      "sha256": "309f09095fe0bbbe994f0eded7a84d4788b807b07d4bafab74b212b90eab20a8",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F15_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "15.4",
+      "caption": "Рисунок 15.4",
+      "source_pdf_caption_page": 56,
+      "source_pdf_image_page": 56,
+      "source_pdf_pages": [
+        56
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        230.65,
+        322.54,
+        240.13
+      ],
+      "source_image_bbox_pt": [
+        203.24,
+        135.13,
+        391.51,
+        171.09
+      ],
+      "source_image_xrefs": [
+        776
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F15_4.png",
+      "mime_type": "image/png",
+      "width_px": 727,
+      "height_px": 284,
+      "sha256": "2a2a62789691fa260ebc6ab1ca59cca6e5febccc9efb91d682042bf942d5e698",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "17.1",
+      "caption": "Рисунок 17.1",
+      "source_pdf_caption_page": 59,
+      "source_pdf_image_page": 59,
+      "source_pdf_pages": [
+        59
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        245.13,
+        323.44,
+        254.61
+      ],
+      "source_image_bbox_pt": [
+        233.71,
+        124.64,
+        361.54,
+        233.51
+      ],
+      "source_image_xrefs": [
+        793
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F17_1.png",
+      "mime_type": "image/png",
+      "width_px": 569,
+      "height_px": 565,
+      "sha256": "f676dbaaa0e4f2a1723183fc7ca8ad2bc0f1d816a5e3e73534ee125be9f15aec",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "17.2",
+      "caption": "Рисунок 17.2",
+      "source_pdf_caption_page": 59,
+      "source_pdf_image_page": 59,
+      "source_pdf_pages": [
+        59
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        394.44,
+        323.44,
+        403.93
+      ],
+      "source_image_bbox_pt": [
+        227.21,
+        274.46,
+        368.04,
+        382.82
+      ],
+      "source_image_xrefs": [
+        795
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F17_2.png",
+      "mime_type": "image/png",
+      "width_px": 621,
+      "height_px": 563,
+      "sha256": "aa217ace631ff4c0fd7afeb6b7a960f57c99f1758e95c29a4b633fecfd5f837f",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F17_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "17.3",
+      "caption": "Рисунок 17.3",
+      "source_pdf_caption_page": 59,
+      "source_pdf_image_page": 59,
+      "source_pdf_pages": [
+        59
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        533.76,
+        322.54,
+        543.25
+      ],
+      "source_image_bbox_pt": [
+        258.17,
+        423.77,
+        336.58,
+        522.15
+      ],
+      "source_image_xrefs": [
+        797
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F17_3.png",
+      "mime_type": "image/png",
+      "width_px": 371,
+      "height_px": 523,
+      "sha256": "e1066ca35401431820ca8a2add760714091c931f495b9327b2bc2f7035f8d586",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F20_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "20.1",
+      "caption": "Рисунок 20.1",
+      "source_pdf_caption_page": 78,
+      "source_pdf_image_page": 78,
+      "source_pdf_pages": [
+        78
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        640.13,
+        322.54,
+        649.62
+      ],
+      "source_image_bbox_pt": [
+        229.71,
+        536.63,
+        365.04,
+        628.52
+      ],
+      "source_image_xrefs": [
+        936
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F20_1.png",
+      "mime_type": "image/png",
+      "width_px": 599,
+      "height_px": 497,
+      "sha256": "c7aee84dff40f62fac6819ede0881cd77d0196c07e0b52ab85ba04a66e6ff73d",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_1",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.1",
+      "caption": "Рисунок 21.1",
+      "source_pdf_caption_page": 80,
+      "source_pdf_image_page": 80,
+      "source_pdf_pages": [
+        80
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        349.49,
+        322.54,
+        358.98
+      ],
+      "source_image_bbox_pt": [
+        163.29,
+        167.09,
+        431.46,
+        337.88
+      ],
+      "source_image_xrefs": [
+        952
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_1.png",
+      "mime_type": "image/png",
+      "width_px": 1129,
+      "height_px": 812,
+      "sha256": "6f65c3d39f3aaf0b99d3be4a8e02a31cb2405699e0e56190750d754b4f8eac44",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_2",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.2",
+      "caption": "Рисунок 21.2",
+      "source_pdf_caption_page": 81,
+      "source_pdf_image_page": 81,
+      "source_pdf_pages": [
+        81
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        316.04,
+        322.54,
+        325.52
+      ],
+      "source_image_bbox_pt": [
+        133.33,
+        43.25,
+        461.42,
+        207.04
+      ],
+      "source_image_xrefs": [
+        965
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F21_2.png",
+      "mime_type": "image/png",
+      "width_px": 1369,
+      "height_px": 796,
+      "sha256": "2580d50597a0b355dcee567a3cf56f38c30d6791de642a85c4909208b91451dd",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_3",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.3",
+      "caption": "Рисунок 21.3",
+      "source_pdf_caption_page": 82,
+      "source_pdf_image_page": 82,
+      "source_pdf_pages": [
+        82
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        376.46,
+        322.54,
+        385.95
+      ],
+      "source_image_bbox_pt": [
+        147.31,
+        43.25,
+        446.94,
+        223.52
+      ],
+      "source_image_xrefs": [
+        972
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F21_3.png",
+      "mime_type": "image/png",
+      "width_px": 1255,
+      "height_px": 862,
+      "sha256": "45e8f6c1352c285e60c7c6b60fa4cbf293d4afca39dd665f871f3ca3f8e0e5fa",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_4",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.4",
+      "caption": "Рисунок 21.4",
+      "source_pdf_caption_page": 83,
+      "source_pdf_image_page": 83,
+      "source_pdf_pages": [
+        83
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        317.54,
+        323.44,
+        327.02
+      ],
+      "source_image_bbox_pt": [
+        155.3,
+        72.71,
+        439.45,
+        305.92
+      ],
+      "source_image_xrefs": [
+        983
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_4.png",
+      "mime_type": "image/png",
+      "width_px": 1193,
+      "height_px": 1063,
+      "sha256": "18b864228eb900e0e2594d717c621e2089cde5da52d5f7717ae112eaff15c99e",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_5",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.5",
+      "caption": "Рисунок 21.5",
+      "source_pdf_caption_page": 83,
+      "source_pdf_image_page": 83,
+      "source_pdf_pages": [
+        83
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        506.8,
+        322.54,
+        516.29
+      ],
+      "source_image_bbox_pt": [
+        155.8,
+        346.87,
+        438.95,
+        495.18
+      ],
+      "source_image_xrefs": [
+        985
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_5.png",
+      "mime_type": "image/png",
+      "width_px": 1189,
+      "height_px": 723,
+      "sha256": "a023ce98fb22e839c0f200baefe74796faebb38af32e06d019fc1a3a63fedfbc",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_6",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.6",
+      "caption": "Рисунок 21.6",
+      "source_pdf_caption_page": 83,
+      "source_pdf_image_page": 83,
+      "source_pdf_pages": [
+        83
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        725.02,
+        322.54,
+        734.51
+      ],
+      "source_image_bbox_pt": [
+        229.21,
+        620.02,
+        366.04,
+        713.4
+      ],
+      "source_image_xrefs": [
+        987
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_6.png",
+      "mime_type": "image/png",
+      "width_px": 605,
+      "height_px": 503,
+      "sha256": "44b1df7c68477a84d4cee385efd026c286953dccee617466a56b84c694a016d2",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_7",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.7",
+      "caption": "Рисунок 21.7",
+      "source_pdf_caption_page": 84,
+      "source_pdf_image_page": 84,
+      "source_pdf_pages": [
+        84
+      ],
+      "source_caption_bbox_pt": [
+        271.16,
+        376.96,
+        323.44,
+        386.45
+      ],
+      "source_image_bbox_pt": [
+        206.24,
+        261.97,
+        389.01,
+        365.34
+      ],
+      "source_image_xrefs": [
+        994
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_7.png",
+      "mime_type": "image/png",
+      "width_px": 789,
+      "height_px": 543,
+      "sha256": "e31b4a3542ca71d3646fe871195df91f9b7c0747267eff3f34fc21923d1f0fa2",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_8",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.8",
+      "caption": "Рисунок 21.8",
+      "source_pdf_caption_page": 84,
+      "source_pdf_image_page": 84,
+      "source_pdf_pages": [
+        84
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        486.32,
+        322.54,
+        495.81
+      ],
+      "source_image_bbox_pt": [
+        233.21,
+        406.29,
+        362.04,
+        468.71
+      ],
+      "source_image_xrefs": [
+        996
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_8.png",
+      "mime_type": "image/png",
+      "width_px": 573,
+      "height_px": 403,
+      "sha256": "0c86eccf765b0c00fd9b4c1a860e6124f89d6247ee686e578bead3c070055b3f",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_9",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.9",
+      "caption": "Рисунок 21.9",
+      "source_pdf_caption_page": 85,
+      "source_pdf_image_page": 85,
+      "source_pdf_pages": [
+        85
+      ],
+      "source_caption_bbox_pt": [
+        272.41,
+        327.02,
+        322.54,
+        336.51
+      ],
+      "source_image_bbox_pt": [
+        151.81,
+        43.25,
+        443.44,
+        315.41
+      ],
+      "source_image_xrefs": [
+        1003
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_9.png",
+      "mime_type": "image/png",
+      "width_px": 1223,
+      "height_px": 1219,
+      "sha256": "9d09215a5253d80c0dfcb35fb3254e635d807407e5650b4fc16b271d4bbd5680",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_10",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.10",
+      "caption": "Рисунок 21.10",
+      "source_pdf_caption_page": 85,
+      "source_pdf_image_page": 85,
+      "source_pdf_pages": [
+        85
+      ],
+      "source_caption_bbox_pt": [
+        268.91,
+        764.97,
+        325.69,
+        774.46
+      ],
+      "source_image_bbox_pt": [
+        244.19,
+        621.02,
+        351.06,
+        753.35
+      ],
+      "source_image_xrefs": [
+        1009
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_10.png",
+      "mime_type": "image/png",
+      "width_px": 485,
+      "height_px": 658,
+      "sha256": "8c1e852928c7551f2280480f71f97a5c4da69290d6803bd4bd5ebba6dd17feae",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_11",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.11",
+      "caption": "Рисунок 21.11",
+      "source_pdf_caption_page": 86,
+      "source_pdf_image_page": 86,
+      "source_pdf_pages": [
+        86
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        188.69,
+        324.78,
+        198.18
+      ],
+      "source_image_bbox_pt": [
+        190.76,
+        43.25,
+        404.49,
+        177.08
+      ],
+      "source_image_xrefs": [
+        1016
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_11.png",
+      "mime_type": "image/png",
+      "width_px": 911,
+      "height_px": 665,
+      "sha256": "d5c63b7aef5a959656736f7786ea88dc827b89b6b5d63859fec2e3d57f46fe25",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_12",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.12",
+      "caption": "Рисунок 21.12",
+      "source_pdf_caption_page": 86,
+      "source_pdf_image_page": 86,
+      "source_pdf_pages": [
+        86
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        605.66,
+        324.78,
+        615.15
+      ],
+      "source_image_bbox_pt": [
+        202.74,
+        487.69,
+        392.01,
+        594.05
+      ],
+      "source_image_xrefs": [
+        1022
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_12.png",
+      "mime_type": "image/png",
+      "width_px": 815,
+      "height_px": 555,
+      "sha256": "184de7c4b7b254c0609e4c5253c66da28168a8fb9ec0b445db78dbb0cac1433b",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_13",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.13",
+      "caption": "Рисунок 21.13",
+      "source_pdf_caption_page": 87,
+      "source_pdf_image_page": 87,
+      "source_pdf_pages": [
+        87
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        244.13,
+        324.78,
+        253.61
+      ],
+      "source_image_bbox_pt": [
+        168.29,
+        129.14,
+        426.96,
+        232.51
+      ],
+      "source_image_xrefs": [
+        1031
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_13.png",
+      "mime_type": "image/png",
+      "width_px": 1091,
+      "height_px": 543,
+      "sha256": "48d06f331508d8facdfd077f98b5d3b0941f3141f33db1831718cfa7feab1d0a",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_14",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.14",
+      "caption": "Рисунок 21.14",
+      "source_pdf_caption_page": 87,
+      "source_pdf_image_page": 87,
+      "source_pdf_pages": [
+        87
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        536.26,
+        324.78,
+        545.75
+      ],
+      "source_image_bbox_pt": [
+        216.23,
+        378.33,
+        379.02,
+        524.64
+      ],
+      "source_image_xrefs": [
+        1033
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_14.png",
+      "mime_type": "image/png",
+      "width_px": 709,
+      "height_px": 714,
+      "sha256": "f04487db037292c238fbff69b598700ccdcb0adf4beebfac84a4fff3a619c050",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_15",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.15",
+      "caption": "Рисунок 21.15",
+      "source_pdf_caption_page": 88,
+      "source_pdf_image_page": 88,
+      "source_pdf_pages": [
+        88
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        162.23,
+        324.78,
+        171.72
+      ],
+      "source_image_bbox_pt": [
+        169.29,
+        43.25,
+        425.96,
+        150.61
+      ],
+      "source_image_xrefs": [
+        1044
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_15.png",
+      "mime_type": "image/png",
+      "width_px": 1083,
+      "height_px": 559,
+      "sha256": "72898f27813b62002d5e8b4d833901e8d58a8e24eef47ce7e41038c44f56f456",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_16",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.16",
+      "caption": "Рисунок 21.16",
+      "source_pdf_caption_page": 88,
+      "source_pdf_image_page": 88,
+      "source_pdf_pages": [
+        88
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        553.23,
+        324.78,
+        562.72
+      ],
+      "source_image_bbox_pt": [
+        213.73,
+        483.19,
+        381.52,
+        541.62
+      ],
+      "source_image_xrefs": [
+        1054
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "single_page_crop",
+      "file": "figures/F21_16.png",
+      "mime_type": "image/png",
+      "width_px": 729,
+      "height_px": 363,
+      "sha256": "2fdd31c408f323a02b7b52888b7ef10e3a6a0242012ff846096a9ea60ac97602",
+      "status": "extracted_auto_candidate_visual_review_required"
+    },
+    {
+      "id": "STO-CKTI-10.002-2007-F21_17",
+      "document_id": "doc:sto-ckti-10-002-2007",
+      "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+      "type": "figure",
+      "number": "21.17",
+      "caption": "Рисунок 21.17",
+      "source_pdf_caption_page": 89,
+      "source_pdf_image_page": 89,
+      "source_pdf_pages": [
+        89
+      ],
+      "source_caption_bbox_pt": [
+        270.16,
+        586.2,
+        324.78,
+        595.68
+      ],
+      "source_image_bbox_pt": [
+        175.28,
+        43.25,
+        419.97,
+        400.3
+      ],
+      "source_image_xrefs": [
+        1065
+      ],
+      "extraction_method": "PyMuPDF page crop render, 288 dpi; preserves raster and vector overlays",
+      "crop_method": "multi_region_composite",
+      "file": "figures/F21_17.png",
+      "mime_type": "image/png",
+      "width_px": 1035,
+      "height_px": 1568,
+      "sha256": "28f0451988b4ceae7427d5828d4f89fdab982660d02806bd36016a36f6c91f90",
+      "status": "extracted_auto_candidate_visual_review_required"
+    }
+  ],
+  "notes": [
+    "PNG files are page-crop renders, not re-drawn images. Raster image data and page vector overlays are retained.",
+    "Figures 13.3 and 13.7 span a page break: the diagram and caption were combined from adjacent PDF pages.",
+    "The current status is automatic extraction with visual review required; no semantic or engineering validation was performed."
+  ]
+}

@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Просмотрщик формул — СТО ЦКТИ 10.002-2007</title>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},chtml:{scale:1.15},startup:{typeset:false}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+:root{--bg:#f3f5f8;--panel:#fff;--line:#dce2ea;--ink:#17212f;--muted:#667386;--blue:#245ea8;--blue-soft:#eaf2fc;--green:#16784b;--amber:#9a6300;--red:#b33a3a;--shadow:0 6px 24px rgba(22,35,54,.06);--radius:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:flex;flex-direction:column}.topbar{background:#fff;border-bottom:1px solid var(--line);padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5}.brand{display:flex;gap:12px;align-items:center;min-width:250px}.logo{width:38px;height:38px;border-radius:11px;background:#183c67;color:white;display:grid;place-items:center;font-weight:700;font-size:17px}.brand h1{font-size:17px;margin:0;font-weight:700}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 12px;border-radius:9px;font-weight:600}.btn:hover{border-color:#9bb2ce;background:#f8fbff}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.primary:hover{background:#194e91}.btn.subtle{background:#f5f7fa}.btn.danger{color:var(--red)}.btn:disabled{opacity:.45;cursor:not-allowed}.scope{margin:14px 18px 0;border:1px solid #e8d8ae;background:#fff9e9;border-radius:11px;padding:10px 13px;color:#604a1c;display:flex;gap:9px;align-items:flex-start}.scope strong{color:#513d12}.workspace{padding:14px 18px 20px;display:grid;grid-template-columns:310px minmax(0,1fr);gap:14px;flex:1;min-height:0}.sidebar,.main{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}.sidebar{display:flex;flex-direction:column;overflow:hidden;min-height:600px}.side-head{padding:14px;border-bottom:1px solid var(--line)}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:#f1f4f8;border-radius:10px;padding:4px;margin-bottom:11px}.tab{border:0;background:transparent;padding:8px 5px;border-radius:7px;font-weight:600;color:var(--muted)}.tab.active{background:#fff;color:var(--blue);box-shadow:0 1px 3px #00000014}.search{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 10px;outline:none}.search:focus,.field input:focus,.field textarea:focus,.field select:focus{border-color:#79a5d6;box-shadow:0 0 0 3px #2c70bc18}.list-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 2px 0}.items{overflow:auto;padding:7px;flex:1}.item{width:100%;text-align:left;border:1px solid transparent;background:#fff;border-radius:10px;padding:10px;margin:2px 0;display:block;color:var(--ink)}.item:hover{background:#f7faff;border-color:#e1eaf5}.item.active{background:var(--blue-soft);border-color:#b7cde8}.item-title{display:flex;justify-content:space-between;gap:8px;font-weight:700}.item-sub{color:var(--muted);font-size:12px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item-kind{font-size:10px;color:var(--muted);font-weight:600}.main{display:flex;flex-direction:column;overflow:hidden}.main-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}.record-title{min-width:0}.record-title h2{margin:0;font-size:17px}.record-title p{margin:3px 0 0;color:var(--muted);font-size:12px}.head-actions{display:flex;gap:7px;flex-wrap:wrap}.content{padding:16px 18px 22px;overflow:auto}.preview-card{border:1px solid #dfe7f1;border-radius:13px;background:linear-gradient(180deg,#fbfdff,#f7faff);padding:14px 18px;margin-bottom:15px}.preview-label{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}.math-preview{min-height:76px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 4px;font-size:25px;overflow-x:auto}.math-preview mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}.render-fallback{font:15px/1.5 ui-monospace,Consolas,monospace;color:#34445a;white-space:pre-wrap;overflow-wrap:anywhere}.formula-meta{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}.chip{padding:4px 8px;border-radius:20px;background:#f0f3f7;color:#526174;font-size:11px;font-weight:600}.chip.ok{background:#e8f5ee;color:var(--green)}.chip.warn{background:#fff3dc;color:var(--amber)}.section-title{font-size:13px;font-weight:700;margin:18px 0 9px;display:flex;align-items:center;gap:8px}.section-title:after{content:"";height:1px;background:var(--line);flex:1}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 14px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#4f5d70;font-weight:700}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 9px;background:#fff;color:var(--ink);outline:none}.field textarea{resize:vertical;min-height:68px;line-height:1.45}.field textarea.code{font:13px/1.5 ui-monospace,Consolas,monospace;min-height:70px}.hint{font-size:11px;color:var(--muted)}.vars{width:100%;border-collapse:collapse;font-size:12px}.vars th{text-align:left;color:#536176;font-size:11px;padding:7px 6px;border-bottom:1px solid var(--line)}.vars td{padding:5px 4px;border-bottom:1px solid #edf0f4}.vars input{width:100%;min-width:0;border:1px solid var(--line);border-radius:6px;padding:7px}.vars .remove{border:0;background:#fbeeee;color:var(--red);border-radius:6px;padding:5px 8px}.var-actions{margin-top:7px}.condition-row{display:flex;gap:6px;margin-bottom:6px}.condition-row input{flex:1;border:1px solid var(--line);border-radius:7px;padding:7px}.condition-row button{border:0;background:#fbeeee;color:var(--red);border-radius:7px;padding:0 10px}.source-panel{border:1px solid var(--line);border-radius:11px;margin:16px 0 4px;overflow:hidden}.source-panel summary{cursor:pointer;padding:11px 13px;font-weight:700;background:#f8fafc}.source-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;border-top:1px solid var(--line)}.source-tools span{font-size:11px;color:var(--muted);margin-right:auto}.pdf-frame{width:100%;height:520px;border:0;border-top:1px solid var(--line);background:#eef1f5}.empty{padding:35px 20px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--ink);margin-bottom:5px}.footer{padding:9px 18px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}.status{display:flex;align-items:center;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:#aab4c1}.dot.dirty{background:#d38a16}.dot.saved{background:#168452}.modal-backdrop{position:fixed;inset:0;background:#15223666;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modal{width:min(900px,96vw);height:min(80vh,800px);background:#fff;border-radius:14px;display:flex;flex-direction:column;overflow:hidden}.modal-head{padding:12px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modal textarea{flex:1;border:0;resize:none;padding:15px;font:12px/1.5 ui-monospace,Consolas,monospace;outline:none}.hidden{display:none!important}
+@media(max-width:900px){.workspace{grid-template-columns:260px minmax(0,1fr);padding:10px}.topbar{padding:12px}.toolbar .btn{padding:7px 9px}.main-head{align-items:flex-start;flex-direction:column}.content{padding:13px}}
+@media(max-width:680px){.topbar{position:static;align-items:flex-start;flex-direction:column}.toolbar{justify-content:flex-start}.workspace{display:flex;flex-direction:column}.sidebar{min-height:260px;max-height:350px}.main{min-height:650px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.scope{margin:10px}.brand{min-width:0}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="logo">Σ</div><div><h1>Просмотрщик формул НТД</h1><p>СТО ЦКТИ 10.002-2007 · визуальная проверка и редактор JSON</p></div></div>
+  <div class="toolbar">
+    <a class="btn" href="STO_CKTI_10_002_2007_Symbol_Registry.html">Словарь обозначений</a><button class="btn" id="openBtn">Открыть JSON</button>
+    <button class="btn" id="jsonBtn">Просмотр JSON</button>
+    <button class="btn" id="saveAsBtn">Сохранить как…</button>
+    <button class="btn primary" id="saveBtn">Сохранить</button>
+    <input type="file" id="fileInput" accept=".json,application/json" class="hidden">
+  </div>
+</header>
+<div class="scope"><span>ⓘ</span><div><strong>Источник реестра:</strong> загруженный PDF СТО ЦКТИ 10.002-2007, 103 страницы; в колонтитулах указаны изменения № 1–5. В предисловии отмечено, что изменения № 3–5 внесены изготовителем базы данных; изменение № 6 в файле отсутствует. Статус действия документа не проверялся. При редактировании сохраняется исходная структура JSON и неизвестные поля.</div></div>
+<main class="workspace">
+  <aside class="sidebar">
+    <div class="side-head">
+      <div class="tabs"><button class="tab active" data-type="formulas">Формулы <span id="formulaCount"></span></button><button class="tab" data-type="normative_relations">Соотношения <span id="relationCount"></span></button></div>
+      <input class="search" id="searchInput" placeholder="Поиск по номеру, тексту, обозначению…">
+      <div class="list-meta"><span id="listCaption">Записи реестра</span><span id="visibleCount"></span></div>
+    </div>
+    <div class="items" id="itemList"></div>
+  </aside>
+  <section class="main">
+    <div class="main-head">
+      <div class="record-title"><h2 id="currentTitle">Формула</h2><p id="currentSubtitle">Выберите запись из списка</p></div>
+      <div class="head-actions"><button class="btn" id="addBtn">＋ Добавить</button><button class="btn danger" id="deleteBtn">Удалить запись</button></div>
+    </div>
+    <div class="content" id="editorContent"></div>
+    <div class="footer"><div class="status"><span class="dot saved" id="dirtyDot"></span><span id="saveStatus">Исходный JSON загружен в редактор</span></div><span id="mathStatus">Загрузка математического рендерера…</span></div>
+  </section>
+</main>
+</div>
+<div class="modal-backdrop" id="jsonModal"><div class="modal"><div class="modal-head"><strong>Текущий JSON</strong><div><button class="btn" id="applyJsonBtn">Применить JSON</button> <button class="btn" id="closeJsonBtn">Закрыть</button></div></div><textarea id="jsonText" spellcheck="false"></textarea></div></div>
+<script type="application/json" id="embedded-data">{
+  "schema": "ntd.formulas.v1",
+  "schema_version": 1,
+  "document": {
+    "id": "doc:sto-ckti-10-002-2007",
+    "designation": "СТО ЦКТИ 10.002-2007",
+    "title": "Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и коллекторы стационарных котлов. Общие технические требования к изготовлению"
+  },
+  "edition": {
+    "id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "kind": "compiled_text",
+    "label": "Текстовая компиляция СТО с изменениями № 1–5 (загруженный PDF)",
+    "included_changes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validity_status": "not_verified",
+    "source": {
+      "type": "user_uploaded_pdf",
+      "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+      "page_count": 103,
+      "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+      "edition_statement": "В колонтитуле страниц указано «с Изменениями N 1-5». В предисловии указано: переиздан в 2011 году с изменениями N 1 и N 2; изменения N 3, 4, 5 внесены изготовителем базы данных. Статус действия документа отдельно не проверялся."
+    },
+    "scope_warning": "Реестр составлен по загруженному PDF с изменениями № 1–5. Изменение № 6 в этом файле не указано и в реестр не включено. Действие документа на текущую дату не подтверждалось."
+  },
+  "extraction": {
+    "scope": "all_103_pdf_pages",
+    "method": [
+      "Извлечён текстовый слой всех 103 страниц PDF.",
+      "Все страницы отрендерены и визуально просмотрены обзорными листами для поиска математических выражений, включая выражения в рисунках и таблицах.",
+      "Страницы с обнаруженными формулами и основными математическими условиями дополнительно просмотрены при увеличенном разрешении.",
+      "Исходные выражения, знаки, дроби и обозначения перенесены в expression_original; LaTeX-поле предназначено для отображения в просмотрщике."
+    ],
+    "visually_checked_pages": [
+      11,
+      20,
+      21,
+      24,
+      25,
+      26,
+      28,
+      29,
+      54
+    ],
+    "formula_count": 13,
+    "related_relation_count": 13,
+    "verification_status": "visually_checked_against_uploaded_pdf",
+    "limitations": [
+      "Реестр включает самостоятельные расчётные зависимости и значимые нормативные математические соотношения; размерные обозначения на всех чертежах не превращались в отдельные формулы.",
+      "Статус действия СТО и официальность сводного текста изменений № 1–5 не оценивались; в загруженном PDF изменения № 3–5 обозначены как внесённые изготовителем базы данных.",
+      "Формулы рассчитаны на визуальную сверку с PDF; математические обозначения, условия и единицы необходимо окончательно утверждать по первоисточнику."
+    ]
+  },
+  "formulas": [
+    {
+      "id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+      "source_clause": "9.3.2",
+      "printed_page": 20,
+      "pdf_page_index": 19,
+      "kind": "calculation",
+      "purpose": "Расчёт процента раздачи конца трубы.",
+      "expression_original": "α = 100 · (D₂ − D₁) / D₁, %",
+      "expression_latex": "\\alpha=\\frac{D_2-D_1}{D_1}\\cdot100\\%",
+      "variables": [
+        {
+          "symbol": "α",
+          "meaning": "Процент раздачи",
+          "unit": "%"
+        },
+        {
+          "symbol": "D₁",
+          "meaning": "Внутренний диаметр трубы до раздачи",
+          "unit": "мм"
+        },
+        {
+          "symbol": "D₂",
+          "meaning": "Внутренний диаметр трубы после раздачи",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [],
+      "verification_status": "visually_checked",
+      "transcription_note": "Визуально сверено с примечанием к таблице 9.1 на странице 20. В предыдущем реестре ошибочно были добавлены квадраты D₁ и D₂; в загруженном источнике квадратов нет."
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "source_clause": "10.4.1",
+      "printed_page": 24,
+      "pdf_page_index": 23,
+      "kind": "calculation",
+      "purpose": "Расчёт относительной овальности сечения трубы в месте гиба.",
+      "expression_original": "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+      "expression_latex": "\\alpha=2\\cdot\\frac{D_{a\\max}-D_{a\\min}}{D_{a\\max}+D_{a\\min}}\\cdot100\\%",
+      "variables": [
+        {
+          "symbol": "α",
+          "meaning": "Относительная овальность сечения",
+          "unit": "%"
+        },
+        {
+          "symbol": "Dₐmax",
+          "meaning": "Наибольший диаметр трубы в месте гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐmin",
+          "meaning": "Наименьший диаметр трубы в месте гиба",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [],
+      "verification_status": "visually_checked",
+      "transcription_note": "Формула находится в пункте 10.4.1 на странице 24. Обозначение α оставлено в греческом начертании как в источнике."
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт допускаемого утонения стенки соединительных необогреваемых труб.",
+      "expression_original": "b = s / (1 + 2R/Dₐ)",
+      "expression_latex": "b=\\frac{s}{1+2\\frac{R}{D_a}}",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Утонение стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Радиус гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Для соединительных необогреваемых труб при R/Dₐ ≥ 1,5."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых методом наматывания.",
+      "expression_original": "b = s / (1 + 3R/Dₐ)",
+      "expression_latex": "b=\\frac{s}{1+3\\frac{R}{D_a}}",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Утонение стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Радиус гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Для труб поверхностей нагрева, согнутых методом наматывания, при R/Dₐ ≥ 1,7."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых без дорна.",
+      "expression_original": "b = s / (1 + 4R/Dₐ)",
+      "expression_latex": "b=\\frac{s}{1+4\\frac{R}{D_a}}",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Утонение стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Радиус гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Для труб поверхностей нагрева, согнутых без дорна, при 1 ≤ R/Dₐ ≤ 1,7."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых с применением дорна.",
+      "expression_original": "b = s / (4R/Dₐ)",
+      "expression_latex": "b=\\frac{s}{4\\frac{R}{D_a}}",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Утонение стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Радиус гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Для труб поверхностей нагрева, согнутых с применением дорна, при 1 ≤ R/Dₐ ≤ 1,7."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт минимальной толщины стенки трубы на внешней стороне отвода после гибки.",
+      "expression_original": "sₘᵢₙ = s − c₁₁ − b",
+      "expression_latex": "s_{\\min}=s-c_{11}-b",
+      "variables": [
+        {
+          "symbol": "sₘᵢₙ",
+          "meaning": "Минимальная толщина стенки трубы после гибки",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки исходной трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "c₁₁",
+          "meaning": "Прибавка, компенсирующая предельное минусовое отклонение толщины стенки",
+          "unit": "мм"
+        },
+        {
+          "symbol": "b",
+          "meaning": "Утонение стенки трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Применяется для определения минимальной толщины стенки на внешней стороне отвода после гибки."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "Формула приведена на странице 25 непосредственно перед расшифровкой c₁₁."
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Расчёт прибавки, компенсирующей предельное минусовое отклонение толщины стенки исходной трубы.",
+      "expression_original": "c₁₁ = s · Δ(s₋) / 100, мм",
+      "expression_latex": "c_{11}=\\frac{s\\cdot\\Delta(s_-)}{100}",
+      "variables": [
+        {
+          "symbol": "c₁₁",
+          "meaning": "Компенсирующая прибавка",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Номинальная толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Δ(s₋)",
+          "meaning": "Минусовой допуск на толщину стенки трубы",
+          "unit": "%"
+        }
+      ],
+      "conditions": [
+        "Минусовой допуск Δ(s₋) берётся по стандарту или техническим условиям на изготовление труб."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_clause": "10.4.1",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "calculation",
+      "purpose": "Предельное значение относительной овальности труб поверхностей нагрева по таблице 10.4.",
+      "expression_original": "α = 20 / (R/Dₐ), но не более 10 %",
+      "expression_latex": "\\alpha_{\\max}=\\frac{20}{R/D_a},\\qquad \\alpha_{\\max}\\leq10\\%",
+      "variables": [
+        {
+          "symbol": "αmax",
+          "meaning": "Предельная относительная овальность",
+          "unit": "%"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Радиус гиба",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Строка «Поверхности нагрева» таблицы 10.4."
+      ],
+      "verification_status": "visually_checked",
+      "source_table": "10.4",
+      "transcription_note": "Это выражение дано в ячейке таблицы 10.4, а не отдельной строкой текста."
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "pdf_page_index": 27,
+      "kind": "calculation",
+      "purpose": "Расчёт наименьшего внутреннего диаметра трубы с учётом допусков на наружный диаметр и толщину стенки.",
+      "expression_original": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "expression_latex": "D_{\\min}=D_a-\\Delta(D_{a-})-2\\left(s+\\Delta(s_+)\\right)",
+      "variables": [
+        {
+          "symbol": "Dmin",
+          "meaning": "Наименьший внутренний диаметр трубы с учётом допусков",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Δ(Dₐ₋)",
+          "meaning": "Минусовой допуск наружного диаметра",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Δ(s₊)",
+          "meaning": "Положительный допуск толщины стенки",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Используется для определения минимального внутреннего диаметра трубы при выборе диаметра контрольного шара."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "source_clause": "11.1.2, 11.1.3, 11.1.4",
+      "printed_page": 28,
+      "pdf_page_index": 27,
+      "kind": "calculation",
+      "purpose": "Определение диаметра контрольного шара как 80 % минимального внутреннего диаметра трубы.",
+      "expression_original": "Dₛ = 0,8Dₘᵢₙ",
+      "expression_latex": "D_s=0.8D_{\\min}",
+      "variables": [
+        {
+          "symbol": "Dₛ",
+          "meaning": "Диаметр контрольного шара",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dmin",
+          "meaning": "Наименьший внутренний диаметр трубы с учётом допусков",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Применяется в предусмотренных пунктами 11.1.2–11.1.4 случаях, включая контроль предварительно сваренных дуговым способом стыков и гибов, выполненных наматыванием без осевого поджатия."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "Зависимость встречается в нескольких контекстах раздела 11.1; сохранена как одна формула с несколькими ссылками на пункты.",
+      "source_clauses": [
+        "11.1.2",
+        "11.1.3",
+        "11.1.4"
+      ],
+      "printed_pages": [
+        28
+      ],
+      "pdf_page_indices": [
+        27
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "pdf_page_index": 28,
+      "kind": "calculation",
+      "purpose": "Определение диаметра контрольного шара с учётом зазора Z.",
+      "expression_original": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "expression_latex": "D_s=D_a-\\Delta(D_{a-})-2\\left(s+\\Delta(s_+)\\right)-Z",
+      "variables": [
+        {
+          "symbol": "Dₛ",
+          "meaning": "Диаметр контрольного шара",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Dₐ",
+          "meaning": "Наружный диаметр трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Δ(Dₐ₋)",
+          "meaning": "Минусовой допуск наружного диаметра",
+          "unit": "мм"
+        },
+        {
+          "symbol": "s",
+          "meaning": "Толщина стенки трубы",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Δ(s₊)",
+          "meaning": "Положительный допуск толщины стенки",
+          "unit": "мм"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "Зазор между контрольным шаром и стенкой трубы, выбираемый по таблице 11.1",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Зазор Z выбирается по таблице 11.1 в зависимости от наружного диаметра трубы и отношения R/Dₐ."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "Формула визуально сверена на странице 29; та же зависимость приведена в контексте пункта 11.1.3 на странице 28.",
+      "source_clauses": [
+        "11.1.3",
+        "11.1.4"
+      ],
+      "printed_pages": [
+        28,
+        29
+      ],
+      "pdf_page_indices": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "pdf_page_index": 53,
+      "kind": "calculation",
+      "purpose": "Расчёт плотности шипования экрана в процентах.",
+      "expression_original": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "expression_latex": "f_{\\text{ш}}=0.785\\cdot\\frac{n d_{\\text{ш}}^2}{t_{\\text{э}}t_{\\text{ш}}}\\cdot100\\%",
+      "variables": [
+        {
+          "symbol": "fш",
+          "meaning": "Плотность шипования экрана",
+          "unit": "%"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Количество продольных рядов шипов на трубе",
+          "unit": "шт."
+        },
+        {
+          "symbol": "dш",
+          "meaning": "Диаметр шипа",
+          "unit": "мм"
+        },
+        {
+          "symbol": "tэ",
+          "meaning": "Шаг труб в гладком или мембранном экране",
+          "unit": "мм"
+        },
+        {
+          "symbol": "tш",
+          "meaning": "Продольный шаг шипов",
+          "unit": "мм"
+        }
+      ],
+      "conditions": [
+        "Плотность шипования экрана определяется по суммарному торцовому сечению шипов на 1 м плоскости зашипованного экрана."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "Формула сверена по верхней части страницы 54; обозначения и расшифровка переменных приведены ниже формулы."
+    }
+  ],
+  "normative_relations": [
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+      "source_clause": "5.2.3.1",
+      "printed_page": 11,
+      "pdf_page_index": 10,
+      "kind": "minimum_distance",
+      "expression_original": "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+      "expression_latex": "l_R\\geq1.4\\cdot\\frac{d_1+d_2}{2}",
+      "meaning": "Минимальное расстояние между центрами соседних отверстий при разных расчётных диаметрах отверстий.",
+      "conditions": [
+        "При разных диаметрах отверстий; формула показана на рисунке 5.1."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "Текст пункта задаёт 1,4 расчётного диаметра или 1,4 полусуммы расчётных диаметров; математическая запись сверена по подписи под рисунком 5.1."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "pdf_page_index": 10,
+      "kind": "inequality",
+      "expression_original": "R/Dₐ ≥ 2,0",
+      "expression_latex": "\\frac{R}{D_a}\\geq2.0",
+      "meaning": "Рекомендуемое относительное значение радиуса гиба для криволинейных участков труб наружным диаметром более 60 мм.",
+      "conditions": [
+        "Dₐ > 60 мм."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "pdf_page_index": 10,
+      "kind": "inequality",
+      "expression_original": "R/Dₐ ≥ 1,7",
+      "expression_latex": "\\frac{R}{D_a}\\geq1.7",
+      "meaning": "Рекомендуемое относительное значение радиуса гиба при холодной гибке труб наружным диаметром 60 мм и менее.",
+      "conditions": [
+        "Dₐ ≤ 60 мм; холодная гибка."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "pdf_page_index": 10,
+      "kind": "range",
+      "expression_original": "1,7 ≥ R/Dₐ ≥ 1,0",
+      "expression_latex": "1.0\\leq\\frac{R}{D_a}\\leq1.7",
+      "meaning": "Рекомендуемый диапазон относительного радиуса гиба.",
+      "conditions": [
+        "Dₐ ≤ 60 мм; холодная гибка с осевым поджатием или горячая гибка с осевым поджатием (ТВЧ)."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "В оригинале пределы записаны в обратном порядке: «1,7 ≥ R/Dₐ ≥ 1,0». В LaTeX диапазон приведён в возрастающем порядке без изменения смысла."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "pdf_page_index": 10,
+      "kind": "range",
+      "expression_original": "0,8 ≥ R/Dₐ ≥ 0,5",
+      "expression_latex": "0.5\\leq\\frac{R}{D_a}\\leq0.8",
+      "meaning": "Рекомендуемый диапазон относительного радиуса гиба.",
+      "conditions": [
+        "Dₐ ≤ 60 мм; горячая подгибка предварительно согнутых колен."
+      ],
+      "verification_status": "visually_checked",
+      "transcription_note": "В оригинале пределы записаны в обратном порядке: «0,8 ≥ R/Dₐ ≥ 0,5». В LaTeX диапазон приведён в возрастающем порядке."
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "pdf_page_index": 20,
+      "kind": "minimum_ratio",
+      "expression_original": "s ≥ 0,1Dₐ",
+      "expression_latex": "s\\geq0.1D_a",
+      "meaning": "Минимальное отношение номинальной толщины стенки к наружному диаметру трубы для указанного способа холодной бездорновой гибки с осевым поджатием.",
+      "conditions": [
+        "Трубы поверхностей нагрева наружным диаметром до 60 мм включительно."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "pdf_page_index": 20,
+      "kind": "range",
+      "expression_original": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "expression_latex": "1.0\\leq\\frac{R}{D_a}\\leq1.7",
+      "meaning": "Диапазон относительного радиуса гиба для указанного способа холодной бездорновой гибки с осевым поджатием.",
+      "conditions": [
+        "Трубы поверхностей нагрева наружным диаметром до 60 мм включительно; радиусы принимаются согласно таблице 10.1."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-1-03",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "pdf_page_index": 20,
+      "kind": "minimum_length",
+      "expression_original": "L ≥ 2Dₐ",
+      "expression_latex": "L\\geq2D_a",
+      "meaning": "Минимальная длина прямого участка между гибами.",
+      "conditions": [
+        "Для труб, указанных в пункте 10.3.1."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "source_clause": "10.3.2",
+      "printed_page": 21,
+      "pdf_page_index": 20,
+      "kind": "inequality",
+      "expression_original": "R/Dₐ ≥ 1,7",
+      "expression_latex": "\\frac{R}{D_a}\\geq1.7",
+      "meaning": "Условие, при котором радиусы гибов труб поверхностей нагрева и труб в пределах котла приведены в таблице 10.2.",
+      "conditions": [],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-4-4-01",
+      "source_clause": "10.4.4",
+      "printed_page": 25,
+      "pdf_page_index": 24,
+      "kind": "inequality",
+      "expression_original": "t ≥ 3h",
+      "expression_latex": "t\\geq3h",
+      "meaning": "Минимальный шаг волнистости гиба не должен быть менее трёхкратной величины h.",
+      "conditions": [
+        "Для оценки волнистости гиба; см. рисунок 10.3."
+      ],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_clause": "10.4.1",
+      "printed_page": 26,
+      "pdf_page_index": 25,
+      "kind": "piecewise_limit",
+      "expression_original": "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ > 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+      "expression_latex": "\\alpha_{\\max}=\\begin{cases}6\\%,&s/D_a>0.08\\ \\land\\ R/D_a\\geq3.5\\\\8\\%,&\\text{в остальных случаях}\\end{cases}",
+      "meaning": "Предельное значение относительной овальности соединительных труб и трубопроводов в пределах котла по таблице 10.4.",
+      "conditions": [],
+      "verification_status": "visually_checked",
+      "source_table": "10.4"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-1-2-01",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "pdf_page_index": 27,
+      "kind": "minimum_threshold",
+      "expression_original": "Dₛ ≥ 0,9Dₘᵢₙ",
+      "expression_latex": "D_s\\geq0.9D_{\\min}",
+      "meaning": "Диаметр шара для контроля сужения сварного шва на прямых трубах не должен быть менее 0,9 Dₘᵢₙ.",
+      "conditions": [],
+      "verification_status": "visually_checked"
+    },
+    {
+      "id": "relation:sto-ckti-10-002-2007:11-2-1-01",
+      "source_clause": "11.2.1",
+      "printed_page": 29,
+      "pdf_page_index": 28,
+      "kind": "tolerance_rule",
+      "expression_original": "± IT14/2 и ± IT16/2",
+      "expression_latex": "\\pm\\frac{IT14}{2}\\quad\\text{и}\\quad\\pm\\frac{IT16}{2}",
+      "meaning": "Степени точности для неуказанных предельных отклонений размеров; их применение регламентируется конструктором в технических требованиях чертежей.",
+      "conditions": [],
+      "verification_status": "visually_checked",
+      "transcription_note": "Сохранено в разделе соотношений как математическая запись допусков, а не как расчётная формула."
+    }
+  ]
+}
+</script>
+<script>
+(() => {
+'use strict';
+const $ = s => document.querySelector(s);
+const embedded = JSON.parse($('#embedded-data').textContent);
+let data = structuredClone(embedded);
+let currentType = 'formulas';
+let currentIndex = 0;
+let fileHandle = null;
+let dirty = false;
+let fileName = 'STO_CKTI_10_002_2007_formulas_changes_1_5.json';
+let pdfBaseUrl = null;
+let pdfObjectUrl = null;
+let renderTimer = null;
+const types = {formulas:'Формула', normative_relations:'Соотношение'};
+const collection = () => Array.isArray(data[currentType]) ? data[currentType] : (data[currentType] = []);
+const current = () => collection()[currentIndex] || null;
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arrText = v => Array.isArray(v) ? v.join(', ') : (v ?? '');
+const pageText = o => arrText(o.printed_pages ?? (o.printed_page != null ? [o.printed_page] : []));
+const pdfPageNumbers = o => arrText((o.pdf_page_indices ?? (o.pdf_page_index!=null?[o.pdf_page_index]:[])).map(n=>Number(n)+1));
+const currentPdfPage = () => {const o=current();if(!o)return null;const p=o.pdf_page_indices?.[0] ?? o.pdf_page_index;return Number.isFinite(Number(p)) && p!==null && p!==undefined ? Number(p)+1 : null;};
+const clauseText = o => arrText(o.source_clauses ?? (o.source_clause ? [o.source_clause] : []));
+const typeLabel = t => t === 'formulas' ? 'Формулы' : 'Нормативные соотношения';
+function markDirty(){dirty=true;$('#dirtyDot').className='dot dirty';$('#saveStatus').textContent='Есть несохранённые изменения';}
+function markSaved(msg='Изменения сохранены'){dirty=false;$('#dirtyDot').className='dot saved';$('#saveStatus').textContent=msg;}
+function getTitle(o){return o.purpose || o.meaning || o.expression_original || o.id || 'Без названия';}
+function getClause(o){return clauseText(o) || (o.source_table ? 'Таблица '+o.source_table : 'Без номера пункта');}
+function updateCounts(){ $('#formulaCount').textContent=`(${(data.formulas||[]).length})`; $('#relationCount').textContent=`(${(data.normative_relations||[]).length})`; }
+function renderList(){
+  updateCounts();
+  const q=$('#searchInput').value.trim().toLowerCase();
+  const arr=collection();
+  const filtered=arr.map((o,i)=>({o,i})).filter(({o})=>!q || [o.id,o.source_clause,o.source_clauses,o.source_table,o.purpose,o.meaning,o.expression_original,o.expression_latex, ...(o.variables||[]).flatMap(v=>[v.symbol,v.meaning,v.unit]), ...(o.conditions||[])].join(' ').toLowerCase().includes(q));
+  $('#visibleCount').textContent=`${filtered.length} / ${arr.length}`;
+  $('#itemList').innerHTML=filtered.length ? filtered.map(({o,i})=>`<button class="item ${i===currentIndex?'active':''}" data-index="${i}"><span class="item-title"><span>${esc(getClause(o))}</span><span class="item-kind">${esc(o.kind||'')}</span></span><div class="item-sub">${esc(getTitle(o))}</div></button>`).join('') : '<div class="empty">Записей не найдено</div>';
+}
+function setField(name,value){const el=document.querySelector(`[data-field="${name}"]`);if(el) el.value=value??'';}
+function field(label,name,value,opts={}){
+ const full=opts.full?' full':''; const tag=opts.textarea?'textarea':'input';
+ const extra=opts.textarea?`rows="${opts.rows||2}"`: `type="${opts.type||'text'}" value="${esc(value)}"`;
+ const cls=opts.code?'code':'';
+ return `<div class="field${full}"><label>${esc(label)}</label><${tag} data-field="${name}" ${extra} class="${cls}" ${opts.readonly?'readonly':''} ${opts.placeholder?`placeholder="${esc(opts.placeholder)}"`:''}>${opts.textarea?esc(value):''}</${tag}>${opts.hint?`<span class="hint">${esc(opts.hint)}</span>`:''}</div>`;
+}
+function sourceFields(o){
+ const clauses=clauseText(o), pages=pageText(o);
+ return `<div class="form-grid">
+ ${field('Пункт / пункты источника','source_clause_edit',clauses,{placeholder:'Например: 10.4.2',hint:'Несколько пунктов разделяйте запятой.'})}
+ ${field('Печатная страница / страницы','printed_page_edit',pages,{placeholder:'Например: 25, 26'})}
+ ${field('Страница / страницы PDF','pdf_page_edit',pdfPageNumbers(o),{placeholder:'Номер страницы как в просмотрщике PDF',hint:'Нумерация начинается с 1. Несколько страниц разделяйте запятой.'})}
+ ${field('Связанная таблица','source_table',o.source_table||'')}
+ </div>`;
+}
+function renderVariables(vars){
+ const rows=(vars||[]).map((v,i)=>`<tr><td><input data-var="${i}" data-vfield="symbol" value="${esc(v.symbol)}" aria-label="Обозначение"></td><td><input data-var="${i}" data-vfield="meaning" value="${esc(v.meaning)}" aria-label="Значение"></td><td><input data-var="${i}" data-vfield="unit" value="${esc(v.unit)}" aria-label="Единица"></td><td><button class="remove" data-remove-var="${i}" title="Удалить обозначение">×</button></td></tr>`).join('');
+ return `<div class="section-title">Обозначения и переменные</div><div style="overflow-x:auto"><table class="vars"><thead><tr><th style="width:22%">Символ</th><th>Расшифровка</th><th style="width:15%">Единица</th><th style="width:36px"></th></tr></thead><tbody id="variablesBody">${rows}</tbody></table></div><div class="var-actions"><button class="btn subtle" id="addVariableBtn">＋ Добавить обозначение</button></div>`;
+}
+function renderConditions(conditions){
+ const rows=(conditions||[]).map((v,i)=>`<div class="condition-row"><input data-condition="${i}" value="${esc(v)}"><button data-remove-condition="${i}" title="Удалить условие">×</button></div>`).join('');
+ return `<div class="section-title">Условия применения</div><div id="conditionsBox">${rows}</div><button class="btn subtle" id="addConditionBtn">＋ Добавить условие</button>`;
+}
+function updatePdfPage(){
+ const label=$('#pdfPageLabel');const frame=$('#pdfFrame');if(!label||!frame)return;const pg=currentPdfPage();
+ label.textContent=pg?`Показана страница PDF: ${pg}`:'Для этой записи номер страницы PDF не указан';
+ if(pdfBaseUrl){const target=pdfBaseUrl+(pg?'#page='+pg:'');if(frame.src!==target)frame.src=target;}
+}
+function renderEditor(){
+ const o=current();
+ if(!o){$('#currentTitle').textContent='Нет записей';$('#currentSubtitle').textContent='Добавьте новую запись или откройте JSON';$('#editorContent').innerHTML='<div class="empty"><strong>Реестр пуст</strong>Добавьте запись или загрузите другой JSON-файл.</div>';$('#deleteBtn').disabled=true;renderList();return;}
+ $('#deleteBtn').disabled=false;
+ $('#currentTitle').textContent=`${types[currentType]} · ${getClause(o)}`;
+ $('#currentSubtitle').textContent=`${o.id||'Без ID'} · стр. ${pageText(o)||'не указана'}`;
+ const latex=o.expression_latex||'';
+ const preview=latex.trim()?`\\[${latex}\\]`:(o.expression_original||'Формула не задана');
+ const status=o.verification_status||'not_checked';
+ const statusClass=status.includes('checked')?'ok':'warn';
+ const variableHtml=renderVariables(o.variables||[]);
+ const conditionHtml=currentType==='formulas'?renderConditions(o.conditions||''):'';
+ const purposeLabel=currentType==='formulas'?'Назначение':'Смысл / пояснение';
+ const purposeVal=currentType==='formulas'?(o.purpose||''):(o.meaning||'');
+ const purposeKey=currentType==='formulas'?'purpose':'meaning';
+ $('#editorContent').innerHTML=`
+ <div class="preview-card"><div class="preview-label"><span>Математическое отображение</span><span id="previewState">${latex?'LaTeX':'Исходная запись'}</span></div><div id="mathPreview" class="math-preview">${latex?esc(preview):`<span class="render-fallback">${esc(o.expression_original||'Формула не задана')}</span>`}</div></div>
+ <details class="source-panel" id="pdfDetails"><summary>Страница первоисточника (PDF) — визуальная сверка</summary><div class="source-tools"><button class="btn" id="choosePdfBtn">Выбрать PDF с компьютера</button><button class="btn" id="sourcePdfBtn" disabled title="Для этого локального источника URI не задан">PDF по ссылке не задан</button><button class="btn" id="openPdfTabBtn">Открыть в отдельной вкладке</button><span id="pdfPageLabel">Страница PDF не загружена</span><input type="file" id="pdfInput" accept="application/pdf,.pdf" class="hidden"></div><iframe class="pdf-frame" id="pdfFrame" title="Страница исходного PDF" src="about:blank"></iframe></details>
+ <div class="formula-meta"><span class="chip">${esc(o.kind||'не указан тип')}</span><span class="chip ${statusClass}">${esc(status)}</span><span class="chip">${esc(getClause(o))}</span><span class="chip">Печатная стр. ${esc(pageText(o)||'—')}</span></div>
+ <div class="section-title">Основные данные</div>
+ <div class="form-grid">
+ ${field('Идентификатор (не менять без необходимости)','id',o.id||'')}
+ ${field('Тип записи','kind',o.kind||'')}
+ ${field(purposeLabel,purposeKey,purposeVal,{full:true,textarea:true,rows:2})}
+ ${field('Исходная запись из документа','expression_original',o.expression_original||'',{full:true,textarea:true,code:true,rows:2})}
+ ${field('Математическая запись LaTeX','expression_latex',latex,{full:true,textarea:true,code:true,rows:3,hint:'Используется для математического отображения. Можно исправить синтаксис и сразу проверить результат выше.'})}
+ ${field('Статус проверки','verification_status',status)}
+ ${field('Примечание транскрипции','transcription_note',o.transcription_note||'',{textarea:true,rows:2})}
+ </div>
+ ${sourceFields(o)}
+ ${variableHtml}
+ ${conditionHtml}
+ <div class="section-title">Контроль источника</div>
+ <div class="form-grid">
+ </div>`;
+  bindEditor();
+  renderMath();
+  updatePdfPage();
+  renderList();
+}
+function setArrayOrScalar(o,singular,plural,value,number=false,offset=0){
+ const vals=String(value??'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>number?Number(x)+offset:x);
+ if(Object.prototype.hasOwnProperty.call(o,plural)){o[plural]=vals; if(Object.prototype.hasOwnProperty.call(o,singular))delete o[singular];}
+ else if(vals.length>1){o[plural]=vals;delete o[singular];}
+ else {o[singular]=vals.length?vals[0]:null;delete o[plural];}
+}
+function readForm(){
+ const o=current();if(!o)return;
+ document.querySelectorAll('#editorContent [data-field]').forEach(el=>{
+   const k=el.dataset.field,v=el.value;
+   if(k==='source_clause_edit')setArrayOrScalar(o,'source_clause','source_clauses',v,false);
+   else if(k==='printed_page_edit')setArrayOrScalar(o,'printed_page','printed_pages',v,true);
+   else if(k==='pdf_page_edit')setArrayOrScalar(o,'pdf_page_index','pdf_page_indices',v,true,-1);
+   else o[k]=v;
+ });
+ const vars=[...document.querySelectorAll('#variablesBody tr')].map(tr=>({symbol:tr.querySelector('[data-vfield="symbol"]').value,meaning:tr.querySelector('[data-vfield="meaning"]').value,unit:tr.querySelector('[data-vfield="unit"]').value})).filter(v=>v.symbol||v.meaning||v.unit);
+ o.variables=vars;
+ if(currentType==='formulas')o.conditions=[...document.querySelectorAll('[data-condition]')].map(el=>el.value.trim()).filter(Boolean);
+ markDirty();
+}
+function bindEditor(){
+ $('#editorContent').querySelectorAll('[data-field]').forEach(el=>el.addEventListener('input',()=>{readForm();updateLivePreview();updatePdfPage();$('#currentTitle').textContent=`${types[currentType]} · ${getClause(current())}`;$('#currentSubtitle').textContent=`${current().id||'Без ID'} · стр. ${pageText(current())||'не указана'}`;renderList();}));
+ $('#addVariableBtn')?.addEventListener('click',()=>{readForm();current().variables.push({symbol:'',meaning:'',unit:''});renderEditor();});
+ $('#variablesBody')?.addEventListener('click',e=>{const b=e.target.closest('[data-remove-var]');if(!b)return;readForm();current().variables.splice(Number(b.dataset.removeVar),1);markDirty();renderEditor();});
+ $('#addConditionBtn')?.addEventListener('click',()=>{readForm();current().conditions.push('');renderEditor();});
+ $('#conditionsBox')?.addEventListener('click',e=>{const b=e.target.closest('[data-remove-condition]');if(!b)return;readForm();current().conditions.splice(Number(b.dataset.removeCondition),1);markDirty();renderEditor();});
+ $('#editorContent').querySelectorAll('[data-condition]').forEach(el=>el.addEventListener('input',()=>{readForm();}));
+ $('#variablesBody')?.addEventListener('input',()=>{readForm();});
+ $('#choosePdfBtn')?.addEventListener('click',()=>$('#pdfInput').click());
+ $('#pdfInput')?.addEventListener('change',e=>{const f=e.target.files?.[0];if(!f)return;if(pdfObjectUrl)URL.revokeObjectURL(pdfObjectUrl);pdfObjectUrl=URL.createObjectURL(f);pdfBaseUrl=pdfObjectUrl;$('#pdfDetails').open=true;updatePdfPage();e.target.value='';});
+ $('#sourcePdfBtn')?.addEventListener('click',()=>{const uri=data.edition?.source?.uri;if(!uri){alert('В метаданных редакции нет ссылки на исходный PDF.');return;}pdfBaseUrl=uri;$('#pdfDetails').open=true;updatePdfPage();});
+ $('#openPdfTabBtn')?.addEventListener('click',()=>{if(!pdfBaseUrl){const uri=data.edition?.source?.uri;if(uri)pdfBaseUrl=uri;}if(!pdfBaseUrl){alert('Сначала выберите PDF или откройте ссылку на PDF.');return;}const pg=currentPdfPage();window.open(pdfBaseUrl+(pg?'#page='+pg:''),'_blank','noopener');});
+}
+function updateLivePreview(){
+ const o=current();if(!o)return;const box=$('#mathPreview');if(!box)return;
+ const latex=o.expression_latex||'';
+ if(latex.trim()){box.textContent=`\\[${latex}\\]`;$('#previewState').textContent='LaTeX';renderMath();}
+ else {box.innerHTML=`<span class="render-fallback">${esc(o.expression_original||'Формула не задана')}</span>`;$('#previewState').textContent='Исходная запись';}
+}
+function renderMath(){
+ const box=$('#mathPreview');if(!box)return;
+ const latex=current()?.expression_latex||'';
+ if(!latex.trim()){$('#mathStatus').textContent='Показана исходная запись';return;}
+ if(window.MathJax?.typesetPromise){try{window.MathJax.typesetClear?.([box]);window.MathJax.typesetPromise([box]).then(()=>{$('#mathStatus').textContent='Математическое отображение готово';}).catch(()=>{$('#mathStatus').textContent='Не удалось разобрать LaTeX';});}catch(e){$('#mathStatus').textContent='Ошибка математического отображения';}}
+ else {box.innerHTML=`<span class="render-fallback">LaTeX: ${esc(latex)}</span>`;$('#mathStatus').textContent='MathJax не загружен: формула показана в текстовом виде';}
+}
+function addRecord(){
+ const arr=collection();const isF=currentType==='formulas';const n=arr.length+1;
+ const record=isF?{id:`formula:new:${Date.now()}`,source_clause:'',printed_page:null,kind:'calculation',purpose:'Новая формула',expression_original:'',expression_latex:'',variables:[],conditions:[],verification_status:'not_checked'}:{id:`relation:new:${Date.now()}`,source_clause:'',printed_page:null,kind:'inequality',expression_original:'',expression_latex:'',meaning:'Новое нормативное соотношение',verification_status:'not_checked'};
+ arr.push(record);currentIndex=arr.length-1;markDirty();renderEditor();
+}
+function deleteRecord(){if(!current())return;if(!confirm(`Удалить запись «${getClause(current())} — ${getTitle(current())}»?`))return;collection().splice(currentIndex,1);currentIndex=Math.max(0,currentIndex-1);markDirty();renderEditor();}
+function validate(){
+ if(!data||typeof data!=='object'||!Array.isArray(data.formulas)||!Array.isArray(data.normative_relations))throw new Error('JSON должен содержать массивы formulas и normative_relations.');
+ const ids=[];for(const k of ['formulas','normative_relations'])for(const x of data[k]){if(!x.id)throw new Error('У каждой записи должен быть ID.');ids.push(x.id);if(x.variables&&!Array.isArray(x.variables))throw new Error(`Поле variables должно быть массивом: ${x.id}`);}
+ const dup=ids.find((x,i)=>ids.indexOf(x)!==i);if(dup)throw new Error(`Обнаружен повторяющийся ID: ${dup}`);
+ return true;
+}
+function makeJson(){readForm();validate();return JSON.stringify(data,null,2)+'\n';}
+function downloadJson(name){const text=makeJson();const blob=new Blob([text],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200);markSaved('JSON выгружен в файл: '+name);}
+async function save(){
+ try{const text=makeJson();if(fileHandle){const writable=await fileHandle.createWritable();await writable.write(text);await writable.close();markSaved('Сохранено в исходный JSON: '+fileName);}else{downloadJson(fileName.replace(/\.json$/i,'_edited.json'));}}catch(e){alert('Не удалось сохранить JSON: '+e.message);}
+}
+async function saveAs(){
+ try{const text=makeJson();if(window.showSaveFilePicker){const h=await window.showSaveFilePicker({suggestedName:fileName.replace(/\.json$/i,'_edited.json'),types:[{description:'JSON',accept:{'application/json':['.json']}}]});const w=await h.createWritable();await w.write(text);await w.close();fileHandle=h;fileName=h.name||fileName;markSaved('Сохранено как '+fileName);}else{downloadJson(fileName.replace(/\.json$/i,'_edited.json'));}}catch(e){if(e.name!=='AbortError')alert('Не удалось сохранить файл: '+e.message);}
+}
+async function openFile(){
+ try{if(window.showOpenFilePicker){const [h]=await window.showOpenFilePicker({multiple:false,types:[{description:'JSON',accept:{'application/json':['.json']}}]});if(!h)return;const f=await h.getFile();const parsed=JSON.parse(await f.text());if(!Array.isArray(parsed.formulas)||!Array.isArray(parsed.normative_relations))throw new Error('В выбранном файле не найдены массивы formulas и normative_relations.');data=parsed;fileHandle=h;fileName=f.name;currentType='formulas';currentIndex=0;markSaved('Открыт файл: '+fileName);renderTabs();renderEditor();}else{$('#fileInput').click();}}catch(e){if(e.name!=='AbortError')alert('Не удалось открыть JSON: '+e.message);}
+}
+function renderTabs(){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.type===currentType));$('#listCaption').textContent=typeLabel(currentType);}
+$('#openBtn').addEventListener('click',openFile);
+$('#fileInput').addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{const parsed=JSON.parse(await f.text());if(!Array.isArray(parsed.formulas)||!Array.isArray(parsed.normative_relations))throw new Error('В JSON должны быть массивы formulas и normative_relations.');data=parsed;fileHandle=null;fileName=f.name;currentType='formulas';currentIndex=0;markSaved('Открыт файл: '+fileName+' (сохранение — через скачивание копии)');renderTabs();renderEditor();}catch(err){alert('Не удалось загрузить JSON: '+err.message);}e.target.value='';});
+$('#saveBtn').addEventListener('click',save);$('#saveAsBtn').addEventListener('click',saveAs);$('#addBtn').addEventListener('click',addRecord);$('#deleteBtn').addEventListener('click',deleteRecord);
+$('#searchInput').addEventListener('input',renderList);
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{if(currentType!==t.dataset.type){readForm();currentType=t.dataset.type;currentIndex=0;renderTabs();renderEditor();}}));
+$('#itemList').addEventListener('click',e=>{const b=e.target.closest('[data-index]');if(!b)return;readForm();currentIndex=Number(b.dataset.index);renderEditor();});
+$('#jsonBtn').addEventListener('click',()=>{try{$('#jsonText').value=makeJson();$('#jsonModal').style.display='flex';}catch(e){alert(e.message);}});
+$('#closeJsonBtn').addEventListener('click',()=>$('#jsonModal').style.display='none');
+$('#applyJsonBtn').addEventListener('click',()=>{try{const next=JSON.parse($('#jsonText').value);if(!Array.isArray(next.formulas)||!Array.isArray(next.normative_relations))throw new Error('Не найдены массивы formulas и normative_relations.');const old=data;data=next;try{validate();}catch(e){data=old;throw e;}currentIndex=0;currentType='formulas';$('#jsonModal').style.display='none';markDirty();renderTabs();renderEditor();}catch(e){alert('JSON не применён: '+e.message);}});
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+if(window.MathJax){window.addEventListener('load',()=>{const check=()=>{if(window.MathJax?.typesetPromise){renderMath();}else setTimeout(check,400);};check();});}
+renderTabs();renderEditor();
+if(window.MathJax?.startup?.promise){window.MathJax.startup.promise.then(()=>renderMath()).catch(()=>{});}else{setTimeout(()=>{if(!window.MathJax?.typesetPromise)$('#mathStatus').textContent='MathJax не загрузился. Для красивого отображения нужен доступ к интернету; редактор и сохранение работают локально.';},2500);}
+})();
+</script>
+</body>
+</html>

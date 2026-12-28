@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TKA — редактор нормативных таблиц</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f8;--panel:#fff;--line:#d5dbe2;--text:#202833;--muted:#647181;--accent:#1769aa;--accent-soft:#e9f3fb;--warn:#fff6df;--good:#eaf7ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "Segoe UI",Arial,sans-serif}
+header{background:#173b5b;color:#fff;padding:15px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}header h1{font-size:19px;margin:0;font-weight:650}header span{opacity:.8;font-size:12px}
+main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 8px #172b3b0a;overflow:hidden}.panel-head{padding:12px 15px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.panel-head h2{font-size:15px;margin:0}.panel-body{padding:14px}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(130px,1fr));gap:10px}.field{display:flex;flex-direction:column;gap:4px}.field.wide{grid-column:span 2}.field label{font-size:11px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea,.side-input{font:inherit;border:1px solid var(--line);border-radius:6px;padding:8px 9px;background:#fff;color:var(--text);min-width:0}.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid #9dc8e8;border-color:var(--accent)}
+.toolbar{display:flex;flex-wrap:wrap;gap:5px;padding:10px 12px;border-bottom:1px solid var(--line);background:#fafbfd}.btn{border:1px solid #cbd4dd;background:#fff;color:#243444;border-radius:6px;padding:7px 10px;font:inherit;cursor:pointer;line-height:1.2}.btn:hover{background:#f0f6fb;border-color:#94b7d2}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.btn.primary:hover{background:#105789}.btn.danger{color:#a32b2b}.btn.small{padding:5px 8px;font-size:12px}.btn.active{background:var(--accent-soft);border-color:#6aa6d2;color:#124c78}.btn:disabled{opacity:.4;cursor:not-allowed}.toolbar .sep{width:1px;background:var(--line);margin:0 4px}
+.symbols{display:flex;flex-wrap:wrap;gap:4px;padding:9px 12px;background:#fbfcfd;border-bottom:1px solid var(--line)}.symbols .btn{min-width:34px;padding:5px 7px;font-family:"Cambria Math","Times New Roman",serif;font-size:15px}.symbols .hint{align-self:center;color:var(--muted);font-size:11px;margin-right:6px}
+.table-wrap{overflow:auto;padding:14px;min-height:240px}.edit-table{border-collapse:collapse;min-width:640px;width:100%;table-layout:auto}.edit-table td,.edit-table th{border:1px solid #8794a2;padding:8px 9px;min-width:76px;vertical-align:middle;white-space:pre-wrap;overflow-wrap:anywhere}.edit-table td{background:#fff}.edit-table th{background:#eaf0f5;font-weight:650;text-align:center}.edit-table td[contenteditable="true"],.edit-table th[contenteditable="true"]{outline:none;cursor:text}.edit-table td:focus,.edit-table th:focus{box-shadow:inset 0 0 0 2px #4c98ca;background:#fffef5}.edit-table .selected-cell{box-shadow:inset 0 0 0 2px var(--accent);background:#f0f8ff}.edit-table td[rowspan],.edit-table th[rowspan],.edit-table td[colspan],.edit-table th[colspan]{background-image:linear-gradient(135deg,#f8fbff 0%,#fff 100%)}dialog{border:1px solid var(--line);border-radius:12px;padding:0;width:min(420px,calc(100vw - 28px));box-shadow:0 18px 60px #10203040}dialog::backdrop{background:#10203066}.dialog-head{padding:14px 16px;border-bottom:1px solid var(--line);font-weight:700}.dialog-body{padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.dialog-foot{padding:12px 16px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px}.dialog-error{grid-column:1/-1;color:#9a2929;font-size:12px}.edit-table sub,.edit-table sup{font-size:.75em;line-height:0}
+.table-foot{padding:9px 13px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px}.side{display:flex;flex-direction:column;gap:14px}.side .panel-body{display:flex;flex-direction:column;gap:9px}.side p{margin:0;color:var(--muted);font-size:12px}.side .btn{width:100%;text-align:left}.side textarea{width:100%;min-height:86px;resize:vertical;border:1px solid var(--line);border-radius:6px;padding:8px;font:inherit}.status{border-radius:6px;padding:8px 10px;font-size:12px;background:#eef3f7;color:#415466}.status.good{background:var(--good);color:#205c36}.status.warn{background:var(--warn);color:#76551b}.file-info{border:1px solid var(--line);border-radius:7px;background:#f8fafc;padding:9px 10px;display:flex;flex-direction:column;gap:3px;min-width:0}.file-info strong{font-size:11px;color:var(--muted);font-weight:650}.file-info span{overflow-wrap:anywhere}.file-info .file-hint{font-size:11px;color:var(--muted)}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.mini-grid .btn{text-align:center}.row-controls{display:flex;gap:5px;flex-wrap:wrap}
+.footer-note{max-width:1500px;margin:0 auto 24px;padding:0 16px;color:var(--muted);font-size:12px}.footer-note code{background:#e9edf1;padding:2px 4px;border-radius:4px}
+@media(max-width:980px){main{grid-template-columns:1fr}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.meta{grid-template-columns:repeat(2,minmax(130px,1fr))}}
+@media(max-width:600px){header{padding:12px 15px}.side{display:flex}.meta{grid-template-columns:1fr 1fr}.field.wide{grid-column:span 2}.panel-body{padding:11px}.table-wrap{padding:8px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>TKA · Редактор нормативных таблиц</h1>
+  <span>Локальная веб-страница · данные остаются на вашем компьютере</span>
+</header>
+<main>
+  <section class="panel">
+    <div class="panel-head"><h2>Паспорт таблицы</h2><span id="dirtyFlag" class="status">Изменений нет</span></div>
+    <div class="panel-body">
+      <div class="meta">
+        <div class="field"><label for="docId">Обозначение документа</label><input id="docId" value="СТО ЦКТИ 10.002-2007"></div>
+        <div class="field"><label for="tableNo">Номер таблицы</label><input id="tableNo" value="11.1"></div>
+        <div class="field wide"><label for="tableTitle">Наименование таблицы</label><input id="tableTitle" value="Расчётные зазоры между шаром и стенкой трубы"></div>
+        <div class="field"><label for="sectionNo">Раздел</label><input id="sectionNo" value="11"></div>
+        <div class="field"><label for="sourceClause">Пункт-источник</label><input id="sourceClause" value="11.1.4"></div>
+        <div class="field"><label for="qualityStatus">Статус проверки</label><select id="qualityStatus"><option value="not_reviewed">Не проверена</option><option value="structure_verified">Структура проверена</option><option value="values_verified">Значения проверены</option><option value="source_verified">Сверена с оригиналом</option></select></div>
+        <div class="field"><label for="headerCount">Строк заголовка</label><input id="headerCount" type="number" min="0" max="10" value="1"></div>
+      </div>
+    </div>
+    <div class="panel-head"><h2>Содержимое таблицы</h2><span id="dimensions" class="status">5 строк × 4 столбца</span></div>
+    <div class="toolbar" aria-label="Форматирование ячейки">
+      <button class="btn small" data-cmd="bold" title="Полужирный"><b>B</b></button>
+      <button class="btn small" data-cmd="italic" title="Курсив"><i>I</i></button>
+      <span class="sep"></span>
+      <button class="btn small" data-cmd="subscript" title="Нижний индекс">x<sub>₂</sub></button>
+      <button class="btn small" data-cmd="superscript" title="Верхний индекс">x<sup>2</sup></button>
+      <span class="sep"></span>
+      <button class="btn small" id="headerToggle" title="Переключить все ячейки выбранной строки между заголовком и данными">Тип строки</button>
+      <button class="btn small primary" id="cellTypeToggle" title="Изменить тип выбранной ячейки или выделенного диапазона">Сделать: Заголовок</button>
+      <button class="btn small primary" id="mergeCells" title="Объединить выделенный прямоугольный диапазон">Объединить ячейки</button>
+      <button class="btn small" id="splitCell" title="Снять объединение или разделить обычную ячейку на сетку">Разделить ячейку</button>
+      <button class="btn small" id="clearFormat" title="Убрать форматирование выделенного фрагмента">Очистить формат</button>
+      <span class="sep"></span>
+      <button class="btn small" id="undoBtn" title="Отменить последнее действие">↶ Отменить</button>
+    </div>
+    <div class="symbols" aria-label="Палитра символов">
+  <span class="hint">Греческие строчные:</span>
+  <button class="btn" data-symbol="α">α</button>
+  <button class="btn" data-symbol="β">β</button>
+  <button class="btn" data-symbol="γ">γ</button>
+  <button class="btn" data-symbol="δ">δ</button>
+  <button class="btn" data-symbol="ε">ε</button>
+  <button class="btn" data-symbol="ζ">ζ</button>
+  <button class="btn" data-symbol="η">η</button>
+  <button class="btn" data-symbol="θ">θ</button>
+  <button class="btn" data-symbol="ι">ι</button>
+  <button class="btn" data-symbol="κ">κ</button>
+  <button class="btn" data-symbol="λ">λ</button>
+  <button class="btn" data-symbol="μ">μ</button>
+  <button class="btn" data-symbol="ν">ν</button>
+  <button class="btn" data-symbol="ξ">ξ</button>
+  <button class="btn" data-symbol="ο">ο</button>
+  <button class="btn" data-symbol="π">π</button>
+  <button class="btn" data-symbol="ρ">ρ</button>
+  <button class="btn" data-symbol="σ">σ</button>
+  <button class="btn" data-symbol="τ">τ</button>
+  <button class="btn" data-symbol="υ">υ</button>
+  <button class="btn" data-symbol="φ">φ</button>
+  <button class="btn" data-symbol="χ">χ</button>
+  <button class="btn" data-symbol="ψ">ψ</button>
+  <button class="btn" data-symbol="ω">ω</button>
+
+  <span class="hint">Греческие прописные:</span>
+  <button class="btn" data-symbol="Α">Α</button>
+  <button class="btn" data-symbol="Β">Β</button>
+  <button class="btn" data-symbol="Γ">Γ</button>
+  <button class="btn" data-symbol="Δ">Δ</button>
+  <button class="btn" data-symbol="Ε">Ε</button>
+  <button class="btn" data-symbol="Ζ">Ζ</button>
+  <button class="btn" data-symbol="Η">Η</button>
+  <button class="btn" data-symbol="Θ">Θ</button>
+  <button class="btn" data-symbol="Ι">Ι</button>
+  <button class="btn" data-symbol="Κ">Κ</button>
+  <button class="btn" data-symbol="Λ">Λ</button>
+  <button class="btn" data-symbol="Μ">Μ</button>
+  <button class="btn" data-symbol="Ν">Ν</button>
+  <button class="btn" data-symbol="Ξ">Ξ</button>
+  <button class="btn" data-symbol="Ο">Ο</button>
+  <button class="btn" data-symbol="Π">Π</button>
+  <button class="btn" data-symbol="Ρ">Ρ</button>
+  <button class="btn" data-symbol="Σ">Σ</button>
+  <button class="btn" data-symbol="Τ">Τ</button>
+  <button class="btn" data-symbol="Υ">Υ</button>
+  <button class="btn" data-symbol="Φ">Φ</button>
+  <button class="btn" data-symbol="Χ">Χ</button>
+  <button class="btn" data-symbol="Ψ">Ψ</button>
+  <button class="btn" data-symbol="Ω">Ω</button>
+
+  <span class="hint">Математические варианты:</span>
+  <button class="btn" data-symbol="ϑ">ϑ</button>
+  <button class="btn" data-symbol="ϕ">ϕ</button>
+  <button class="btn" data-symbol="ϖ">ϖ</button>
+  <button class="btn" data-symbol="ς">ς</button>
+  <button class="btn" data-symbol="ϵ">ϵ</button>
+
+  <span class="hint">Другие символы:</span>
+  <button class="btn" data-symbol="±">±</button>
+  <button class="btn" data-symbol="≤">≤</button>
+  <button class="btn" data-symbol="≥">≥</button>
+  <button class="btn" data-symbol="×">×</button>
+  <button class="btn" data-symbol="·">·</button>
+  <button class="btn" data-symbol="°">°</button>
+  <button class="btn" data-symbol="Ø">Ø</button>
+  <button class="btn" data-symbol="∇">∇</button>
+  <button class="btn" data-symbol="∞">∞</button>
+  <button class="btn" data-symbol="≈">≈</button>
+  <button class="btn" data-symbol="≠">≠</button>
+  <button class="btn" data-symbol="—">—</button>
+</div>
+    <div class="table-wrap" id="tableWrap">
+      <table class="edit-table" id="editTable" aria-label="Редактируемая таблица"><tbody></tbody></table>
+    </div>
+    <div class="table-foot">
+      <div class="row-controls">
+        <button class="btn small" id="addRow">＋ Строка</button><button class="btn small danger" id="deleteRow">− Строка</button>
+        <button class="btn small" id="addCol">＋ Столбец</button><button class="btn small danger" id="deleteCol">− Столбец</button>
+      </div>
+      <span>Одна ячейка: щелчок. Диапазон: щелчок по первой, затем Shift+щелчок по последней. Ctrl+щелчок — добавить/убрать ячейку.</span>
+    </div>
+  </section>
+  <aside class="side">
+    <section class="panel">
+      <div class="panel-head"><h2>Файлы JSON</h2></div>
+      <div class="panel-body">
+        <div class="file-info" id="currentFileInfo">
+          <strong>ТЕКУЩИЙ JSON-ФАЙЛ</strong>
+          <span id="currentFileName">Новая таблица — файл ещё не выбран</span>
+          <span class="file-hint" id="currentFileHint">Ctrl+S откроет сохранение JSON-файла.</span>
+        </div>
+        <div class="file-info" id="workingFolderInfo">
+          <strong>РАБОЧАЯ ПАПКА JSON</strong>
+          <span id="workingFolderName">Не выбрана — используется последняя папка диалога открытия</span>
+          <span class="file-hint">Выберите папку один раз. Родительскую папку отдельного файла браузер не раскрывает редактору автоматически.</span>
+        </div>
+        <button class="btn" id="chooseFolder">📁 Выбрать / запомнить рабочую папку</button>
+        <button class="btn" id="clearFolder">Сбросить рабочую папку</button>
+        <button class="btn primary" id="saveFile">💾 Сохранить изменения <span style="opacity:.8">(Ctrl+S)</span></button>
+        <button class="btn" id="exportJson">↓ Экспортировать JSON-копию</button>
+        <button class="btn" id="copyJson">Копировать JSON в буфер</button>
+        <button class="btn" id="importBtn">↑ Загрузить JSON для редактирования</button>
+        <input type="file" id="importFile" accept=".json,application/json" hidden>
+        <button class="btn" id="newTable">＋ Новая пустая таблица</button>
+        <div id="ioStatus" class="status">Формат: TKA table schema v3 (импорт v1/v2 поддерживается)</div>
+        <p>Чтобы открывать таблицы из одной и той же папки, нажмите «Выбрать / запомнить рабочую папку» один раз. Папка сохраняется в хранилище браузера. Ctrl+S перезаписывает открытый файл, если браузер дал прямой доступ.</p>
+        <p>JSON сохраняет тип каждой ячейки (Заголовок/Данные), форматирование фрагментов и объединения через <code>rowspan</code> и <code>colspan</code>. Импорт v1/v2 поддерживается.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><h2>Примечания</h2></div>
+      <div class="panel-body">
+        <label for="notes" style="font-size:11px;color:var(--muted);font-weight:650">Примечания к таблице и условия применения</label>
+        <textarea id="notes" placeholder="Например: значения применяются при R/Dн от 0,5 до 1,0..."></textarea>
+        <p>Примечания экспортируются отдельно от строк и ячеек, чтобы их можно было индексировать и искать независимо.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><h2>Как вводить индексы</h2></div>
+      <div class="panel-body">
+        <p><b>Нижний индекс:</b> поставьте курсор после символа или выделите фрагмент и нажмите <b>x₂</b>. Введите индекс, например <i>вн</i>.</p>
+        <p><b>Верхний индекс:</b> выделите фрагмент или установите курсор и нажмите <b>x²</b>. Подходит для степеней, например <i>d²</i>.</p>
+        <p><b>Переменные:</b> используйте курсив для <i>D</i>, <i>R</i>, <i>s</i>, <i>ρ</i>. Символы Δ, ±, ≤, ≥ и другие вставляются кнопками выше.</p>
+        <p><b>Тип ячейки:</b> выберите одну ячейку и нажмите «Сделать: Заголовок» или «Сделать: Данные». Для выделенного диапазона кнопка назначает выбранный тип всем ячейкам. Тип сохраняется отдельно для каждой ячейки как HTML <code>&lt;th&gt;</code> или <code>&lt;td&gt;</code> и в JSON-поле <code>kind</code>.</p>
+        <p><b>Объединение:</b> щёлкните по первой ячейке, затем Shift+щелчок по последней ячейке прямоугольного диапазона. Нажмите «Объединить ячейки». При разъединении индивидуальные типы исходных ячеек восстанавливаются.</p>
+        <p><b>Разделение:</b> для объединённой ячейки кнопка восстановит исходные ячейки (если объединение было выполнено в редакторе). Для обычной ячейки задайте число строк и столбцов нового фрагмента.</p>
+        <div class="status warn">Рекомендация: для нормативной базы сохраняйте формулы как исходные текстовые фрагменты с разметкой индексов. Не заменяйте их изображениями.</div>
+      </div>
+    </section>
+  </aside>
+</main>
+<div class="footer-note">Автономный редактор. Поддерживаются типы отдельных ячеек th/td, объединение прямоугольных диапазонов, снятие объединения и разделение обычной ячейки на несколько строк и столбцов. Добавление и удаление строк/столбцов учитывает существующие объединения. Структура сохраняется в JSON v3: тип каждой ячейки, rowspan и colspan; импорт JSON v1/v2 поддерживается.</div>
+<dialog id="splitDialog">
+  <div class="dialog-head">Разделить ячейку</div>
+  <div class="dialog-body">
+    <div class="field"><label for="splitRows">На сколько строк</label><input id="splitRows" type="number" min="1" max="20" value="2"></div>
+    <div class="field"><label for="splitCols">На сколько столбцов</label><input id="splitCols" type="number" min="1" max="20" value="2"></div>
+    <div id="splitError" class="dialog-error"></div>
+  </div>
+  <div class="dialog-foot"><button type="button" class="btn" id="splitCancel">Отмена</button><button type="button" class="btn primary" id="splitApply">Разделить</button></div>
+</dialog>
+<script>
+(() => {
+  'use strict';
+  const DEFAULT_DOC_DESIGNATION = 'СТО ЦКТИ 10.002-2007';
+  // Separate picker IDs: the save dialog must not overwrite the folder remembered by the open dialog.
+  const OPEN_PICKER_ID = 'tka-json-open';
+  const SAVE_PICKER_ID = 'tka-json-save';
+  const DIRECTORY_PICKER_ID = 'tka-json-working-directory';
+  const DIRECTORY_DB_NAME = 'tka-table-editor-settings';
+  const DIRECTORY_STORE = 'handles';
+  const DIRECTORY_KEY = 'workingDirectory';
+  const $ = id => document.getElementById(id);
+  const table = $('editTable');
+  const tbody = table.querySelector('tbody');
+  let selectedCell = null;
+  let selectedCells = new Set();
+  let anchorCell = null;
+  let selectedRowIndex = null;
+  let selectedColIndex = null;
+  let savedRange = null;
+  let dirty = false;
+  let currentFileHandle = null;
+  let currentFileName = '';
+  let currentDirectoryHandle = null;
+  let savingFile = false;
+
+  const SAMPLE = [
+    {kind:'header',cells:[
+      {text:'Наружный диаметр трубы, мм',rowspan:2,colspan:1},
+      {text:'Зазор Δ, мм при отношении R/Dн',rowspan:1,colspan:3}
+    ]},
+    {kind:'header',cells:['0,5–1,0','1,0–1,5','1,5–2,0']},
+    {kind:'data',cells:['20–29','6','5,5','4']},
+    {kind:'data',cells:['30–39','7','6,5','5']},
+    {kind:'data',cells:['40–49','8','7,5','6']},
+    {kind:'data',cells:['50–60','9','8,5','7']}
+  ];
+
+  function setDirty(v=true){
+    dirty=v;
+    $('dirtyFlag').textContent=v?'Есть несохранённые изменения':'Изменений нет';
+    $('dirtyFlag').className='status '+(v?'warn':'');
+  }
+  function setCurrentFile(name='',handle=null){
+    currentFileHandle=handle||null;
+    currentFileName=name||'';
+    $('currentFileName').textContent=currentFileName||'Новая таблица — файл ещё не выбран';
+    $('currentFileHint').textContent=currentFileHandle
+      ? 'Файл открыт с доступом на запись. Ctrl+S сохранит изменения в этом же файле.'
+      : currentFileName
+        ? 'Файл загружен через обычный выбор. Ctrl+S предложит сохранить обновлённую копию.'
+        : 'Ctrl+S откроет диалог сохранения JSON-файла.';
+  }
+  function showIoStatus(message,kind=''){
+    $('ioStatus').textContent=message;
+    $('ioStatus').className='status'+(kind?' '+kind:'');
+  }
+  function openDirectoryDb(){
+    return new Promise((resolve,reject)=>{
+      if(!('indexedDB' in window)){reject(new Error('IndexedDB недоступна в этом режиме браузера'));return;}
+      const request=indexedDB.open(DIRECTORY_DB_NAME,1);
+      request.onupgradeneeded=()=>{const db=request.result;if(!db.objectStoreNames.contains(DIRECTORY_STORE))db.createObjectStore(DIRECTORY_STORE);};
+      request.onsuccess=()=>resolve(request.result);
+      request.onerror=()=>reject(request.error||new Error('Не удалось открыть хранилище настроек'));
+    });
+  }
+  async function storeWorkingDirectory(handle){
+    const db=await openDirectoryDb();
+    try{await new Promise((resolve,reject)=>{const tx=db.transaction(DIRECTORY_STORE,'readwrite');tx.objectStore(DIRECTORY_STORE).put(handle,DIRECTORY_KEY);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('Запись отменена'));});}
+    finally{db.close();}
+  }
+  async function readWorkingDirectory(){
+    const db=await openDirectoryDb();
+    try{return await new Promise((resolve,reject)=>{const tx=db.transaction(DIRECTORY_STORE,'readonly');const req=tx.objectStore(DIRECTORY_STORE).get(DIRECTORY_KEY);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>reject(req.error);});}
+    finally{db.close();}
+  }
+  async function removeWorkingDirectory(){
+    const db=await openDirectoryDb();
+    try{await new Promise((resolve,reject)=>{const tx=db.transaction(DIRECTORY_STORE,'readwrite');tx.objectStore(DIRECTORY_STORE).delete(DIRECTORY_KEY);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}
+    finally{db.close();}
+  }
+  function showWorkingDirectory(){
+    $('workingFolderName').textContent=currentDirectoryHandle?currentDirectoryHandle.name:'Не выбрана — используется последняя папка диалога открытия';
+  }
+  async function getWorkingDirectoryForPicker(){
+    if(!currentDirectoryHandle){
+      try{currentDirectoryHandle=await readWorkingDirectory();showWorkingDirectory();}
+      catch(err){showIoStatus('Не удалось восстановить рабочую папку: '+(err.message||err),'warn');return null;}
+    }
+    const handle=currentDirectoryHandle;if(!handle)return null;
+    try{
+      let permission=typeof handle.queryPermission==='function'?await handle.queryPermission({mode:'read'}):'granted';
+      if(permission!=='granted'&&typeof handle.requestPermission==='function')permission=await handle.requestPermission({mode:'read'});
+      if(permission==='granted')return handle;
+      showIoStatus('Доступ к запомненной папке не подтверждён. Нажмите «Выбрать / запомнить рабочую папку» и выберите её повторно.','warn');
+    }catch(err){showIoStatus('Не удалось проверить доступ к рабочей папке: '+(err.message||err),'warn');}
+    return null;
+  }
+  async function chooseWorkingDirectory(){
+    if(typeof window.showDirectoryPicker!=='function'){
+      showIoStatus('Этот браузер не поддерживает выбор и запоминание рабочей папки. Используйте отдельные диалоги файлов; их история зависит от браузера.','warn');return;
+    }
+    try{
+      const handle=await window.showDirectoryPicker({id:DIRECTORY_PICKER_ID,mode:'readwrite'});
+      // Keep the handle in memory immediately. If IndexedDB is blocked for file:// pages,
+      // the selected folder still works for the remainder of this editor session.
+      currentDirectoryHandle=handle;showWorkingDirectory();
+      try{
+        await storeWorkingDirectory(handle);
+        showIoStatus(`Рабочая папка запомнена: ${handle.name}. Диалоги открытия и сохранения будут начинаться в ней; выбор сохранён в браузере.`,'good');
+      }catch(storageError){
+        showIoStatus(`Папка ${handle.name} доступна в этой сессии, но браузер не разрешил сохранить её между запусками. Не закрывайте редактор; после перезапуска папку потребуется выбрать снова.`,'warn');
+      }
+    }catch(err){if(err?.name==='AbortError')return;showIoStatus('Не удалось выбрать папку: '+(err.message||err),'warn');}
+  }
+  async function forgetWorkingDirectory(){
+    try{await removeWorkingDirectory();currentDirectoryHandle=null;showWorkingDirectory();showIoStatus('Рабочая папка сброшена.','good');}
+    catch(err){showIoStatus('Не удалось сбросить рабочую папку: '+(err.message||err),'warn');}
+  }
+  function marksFromElement(node,marks){
+    const tag=node.tagName?.toLowerCase(); const next={...marks};
+    if(tag==='sub')next.sub=true; if(tag==='sup')next.sup=true;
+    if(tag==='i'||tag==='em')next.italic=true; if(tag==='b'||tag==='strong')next.bold=true;
+    return next;
+  }
+  function mergeSegments(parts){
+    const out=[];
+    for(const p of parts){const prev=out[out.length-1];if(prev&&JSON.stringify(prev.marks)===JSON.stringify(p.marks))prev.text+=p.text;else out.push({text:p.text,marks:p.marks||{}});}
+    return out;
+  }
+  function collectSegments(root){
+    const out=[];
+    function walk(node,marks={}){
+      if(node.nodeType===Node.TEXT_NODE){if(node.nodeValue)out.push({text:node.nodeValue,marks:{...marks}});return;}
+      if(node.nodeType!==Node.ELEMENT_NODE)return;
+      const tag=node.tagName.toLowerCase(); if(tag==='br'){out.push({text:'\n',marks:{...marks}});return;}
+      const next=marksFromElement(node,marks);node.childNodes.forEach(n=>walk(n,next));
+    }
+    root.childNodes.forEach(n=>walk(n,{}));return mergeSegments(out);
+  }
+  function renderSegments(cell,segments){
+    cell.innerHTML='';
+    (segments||[]).forEach(seg=>{
+      let node=document.createTextNode(seg.text??'');const m=seg.marks||{};
+      if(m.italic){const e=document.createElement('i');e.appendChild(node);node=e;}
+      if(m.bold){const e=document.createElement('strong');e.appendChild(node);node=e;}
+      if(m.sub){const e=document.createElement('sub');e.appendChild(node);node=e;}
+      if(m.sup){const e=document.createElement('sup');e.appendChild(node);node=e;}
+      cell.appendChild(node);
+    });
+  }
+  function makeCell(content='',isHeader=false,span={}){
+    const cell=document.createElement(isHeader?'th':'td');
+    cell.contentEditable='true';cell.spellcheck=false;cell.setAttribute('role','textbox');cell.setAttribute('aria-label','Содержимое ячейки');
+    if(typeof content==='string')cell.textContent=content;else renderSegments(cell,content||[]);
+    const rs=Math.max(1,Number(span.rowspan||span.rowSpan||1));const cs=Math.max(1,Number(span.colspan||span.colSpan||1));
+    if(rs>1)cell.rowSpan=rs;if(cs>1)cell.colSpan=cs;
+    if(span.merge_backup)cell.dataset.mergeBackup=JSON.stringify(span.merge_backup);
+    return cell;
+  }
+  function makeRow(cols,kind='data'){
+    const tr=document.createElement('tr');if(kind==='header')tr.classList.add('header-row');
+    for(let i=0;i<cols;i++)tr.appendChild(makeCell('',kind==='header'));
+    return tr;
+  }
+  function setCellType(cell,kind){
+    if(!cell)return cell;
+    const tag=kind==='header'?'TH':'TD';
+    if(cell.tagName===tag)return cell;
+    const replacement=document.createElement(tag.toLowerCase());
+    [...cell.attributes].forEach(attr=>replacement.setAttribute(attr.name,attr.value));
+    replacement.innerHTML=cell.innerHTML;
+    cell.replaceWith(replacement);
+    if(selectedCell===cell)selectedCell=replacement;
+    if(anchorCell===cell)anchorCell=replacement;
+    if(selectedCells.has(cell)){selectedCells.delete(cell);selectedCells.add(replacement);}
+    if(replacement.classList.contains('selected-cell'))replacement.classList.add('selected-cell');
+    return replacement;
+  }
+  function updateCellTypeButton(){
+    const btn=$('cellTypeToggle');if(!btn)return;
+    if(!selectedCell){btn.textContent='Сделать: Заголовок';btn.disabled=true;return;}
+    btn.disabled=false;
+    const target=selectedCell.tagName==='TH'?'Данные':'Заголовок';
+    btn.textContent=`Сделать: ${target}`;
+    btn.title=`Назначить тип «${target}» всем выбранным ячейкам (${selectedCells.size||1})`;
+  }
+  function toggleSelectedCellType(){
+    if(!selectedCell||!selectedCell.isConnected){alert('Сначала выберите ячейку.');return;}
+    const target=selectedCell.tagName==='TH'?'data':'header';
+    const cells=[...selectedCells].filter(c=>c?.isConnected);
+    if(!cells.length)cells.push(selectedCell);
+    const replacements=cells.map(cell=>setCellType(cell,target));
+    selectedCells=new Set(replacements);
+    selectedCell=replacements[0]||selectedCell;
+    anchorCell=selectedCell;
+    paintSelection();
+    updateCellTypeButton();
+    // Keep an editable caret after the type change.
+    if(selectedCells.size===1){const cell=[...selectedCells][0];cell.focus();const range=document.createRange();range.selectNodeContents(cell);range.collapse(false);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);savedRange=range.cloneRange();}
+    setDirty();
+  }
+
+  // Builds the logical grid. A merged DOM cell is referenced from every grid slot it covers.
+  function buildGrid(){
+    const rowCount=tbody.rows.length;const grid=Array.from({length:rowCount},()=>[]);const rects=new Map();let width=0;
+    for(let r=0;r<rowCount;r++){
+      let c=0;
+      for(const cell of [...tbody.rows[r].cells]){
+        while(grid[r][c])c++;
+        const rs=Math.max(1,Math.min(Number(cell.rowSpan)||1,rowCount-r));
+        const cs=Math.max(1,Number(cell.colSpan)||1);
+        const rect={r,c,rs,cs};rects.set(cell,rect);
+        for(let rr=r;rr<r+rs;rr++)for(let cc=c;cc<c+cs;cc++){
+          if(grid[rr][cc]&&grid[rr][cc]!==cell)throw new Error('В таблице обнаружено пересечение объединённых ячеек.');
+          grid[rr][cc]=cell;
+        }
+        c+=cs;width=Math.max(width,c);
+      }
+      width=Math.max(width,grid[r].length);
+    }
+    return {grid,rects,rowCount,colCount:width};
+  }
+  function updateDimensions(){
+    try{const g=buildGrid();$('dimensions').textContent=`${g.rowCount} строк × ${g.colCount} столбцов`;}catch(e){$('dimensions').textContent='Ошибка структуры';}
+  }
+  function validateGrid(){
+    const g=buildGrid();
+    for(let r=0;r<g.rowCount;r++)for(let c=0;c<g.colCount;c++)if(!g.grid[r][c])throw new Error(`В таблице есть незаполненная позиция: строка ${r+1}, столбец ${c+1}.`);
+    return g;
+  }
+  function getCellRect(cell,gridInfo=buildGrid()){return gridInfo.rects.get(cell)||null;}
+  function normalizeLegacyRows(rows){
+    const normalized=rows.map(row=>{
+      const rowKind=row.kind==='header'?'header':'data';
+      return {kind:rowKind,cells:(row.cells||[]).map(c=>{
+        if(typeof c==='string')return {content:c,kind:rowKind,span:{}};
+        if(Array.isArray(c))return {content:c,kind:rowKind,span:{}};
+        return {content:Array.isArray(c?.segments)?c.segments:(c?.text??''),kind:c?.kind==='header'?'header':c?.kind==='data'?'data':rowKind,span:{rowspan:c?.rowspan??c?.rowSpan??1,colspan:c?.colspan??c?.colSpan??1,merge_backup:c?.merge_backup}};
+      })};
+    });
+    const hasSpans=normalized.some(r=>r.cells.some(c=>Number(c.span.rowspan)>1||Number(c.span.colspan)>1));
+    if(!hasSpans){const max=Math.max(...normalized.map(r=>r.cells.length));normalized.forEach(r=>{while(r.cells.length<max)r.cells.push({content:'',span:{}});});}
+    return normalized;
+  }
+  function renderTable(rows){
+    tbody.innerHTML='';
+    const normalized=normalizeLegacyRows(rows);
+    normalized.forEach(row=>{
+      const tr=document.createElement('tr');if(row.kind==='header')tr.classList.add('header-row');
+      row.cells.forEach(item=>tr.appendChild(makeCell(item.content,item.kind==='header',item.span)));
+      tbody.appendChild(tr);
+    });
+    if(!tbody.rows.length)tbody.appendChild(makeRow(3,'data'));
+    selectedCell=null;selectedCells.clear();anchorCell=null;updateDimensions();updateCellTypeButton();
+    try{validateGrid();}catch(e){$('ioStatus').textContent='Предупреждение структуры: '+e.message;$('ioStatus').className='status warn';}
+    setDirty(false);
+  }
+  function cellData(cell){
+    const segments=collectSegments(cell);const result={kind:cell.tagName==='TH'?'header':'data',text:segments.map(x=>x.text).join(''),segments};
+    if(cell.rowSpan>1)result.rowspan=cell.rowSpan;if(cell.colSpan>1)result.colspan=cell.colSpan;
+    if(cell.dataset.mergeBackup){try{result.merge_backup=JSON.parse(cell.dataset.mergeBackup);}catch(e){}}
+    return result;
+  }
+  function makeJson(){
+    const rows=[...tbody.rows].map(tr=>({kind:tr.classList.contains('header-row')?'header':'data',cells:[...tr.cells].map(cellData)}));
+    const g=validateGrid();
+    let headerRows=0;for(const tr of [...tbody.rows]){if(tr.classList.contains('header-row'))headerRows++;else break;}
+    return {
+      schema:'tka.table.v3',schema_version:3,
+      document:{designation:$('docId').value.trim()},
+      table:{
+        id:`${$('docId').value.trim().replace(/[^\p{L}\p{N}]+/gu,'-')}-T${$('tableNo').value.trim()}`,
+        number:$('tableNo').value.trim(),title:$('tableTitle').value.trim(),section:$('sectionNo').value.trim(),source_clause:$('sourceClause').value.trim(),
+        row_count:g.rowCount,column_count:g.colCount,header_row_count:headerRows,rows,notes:$('notes').value,
+        review:{status:$('qualityStatus').value,structure_verified:['structure_verified','values_verified','source_verified'].includes($('qualityStatus').value),values_verified:['values_verified','source_verified'].includes($('qualityStatus').value),source_crosscheck:$('qualityStatus').value==='source_verified'}
+      },
+      provenance:{representation:'manually_editable_table',cell_text_preserved:true,formatting:['italic','bold','subscript','superscript'],cell_semantics:'per_cell_th_td',merged_cells:{encoding:'rowspan_colspan',merge_reversible:true}}
+    };
+  }
+  function importJson(obj,source={}){
+    const rows=obj?.table?.rows;if(!Array.isArray(rows))throw new Error('В JSON не найден массив table.rows. Поддерживаются схемы tka.table.v1, v2 и v3.');
+    renderTable(rows);const d=obj.document||{};const t=obj.table||{};
+    $('docId').value=d.designation||DEFAULT_DOC_DESIGNATION;$('tableNo').value=t.number||'';$('tableTitle').value=t.title||'';$('sectionNo').value=t.section||'';$('sourceClause').value=t.source_clause||'';
+    $('qualityStatus').value=t.review?.status||'not_reviewed';$('notes').value=t.notes||'';
+    let headerCount=0;for(const row of rows){if(row.kind==='header')headerCount++;else break;}$('headerCount').value=headerCount;
+    validateGrid();setDirty(false);setCurrentFile(source.name||'Импортированный JSON',source.handle||null);showIoStatus(`JSON успешно загружен (${obj.schema||'старый формат'})`,'good');
+    const first=tbody.rows[0]?.cells[0];if(first)selectCell(first);updateCellTypeButton();
+  }
+  function download(filename,text){const blob=new Blob(['\ufeff',text],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function filename(){const no=$('tableNo').value.trim().replace(/[^\p{L}\p{N}._-]+/gu,'_')||'new';return `table_${no}.json`;}
+
+  function rememberSelection(){const sel=window.getSelection();if(sel&&sel.rangeCount){const r=sel.getRangeAt(0);if(table.contains(r.commonAncestorContainer))savedRange=r.cloneRange();}}
+  function restoreSelection(){if(!savedRange)return;const sel=window.getSelection();sel.removeAllRanges();sel.addRange(savedRange);}
+  function clearSelected(){table.querySelectorAll('.selected-cell').forEach(x=>x.classList.remove('selected-cell'));}
+  function paintSelection(){clearSelected();selectedCells.forEach(c=>c.classList.add('selected-cell'));}
+  function selectCell(cell,event=null){
+    const g=buildGrid();
+    if(event?.shiftKey&&anchorCell&&anchorCell.isConnected){
+      const a=getCellRect(anchorCell,g),b=getCellRect(cell,g);
+      if(a&&b){const r0=Math.min(a.r,b.r),c0=Math.min(a.c,b.c),r1=Math.max(a.r+a.rs-1,b.r+b.rs-1),c1=Math.max(a.c+a.cs-1,b.c+b.cs-1);const set=new Set();
+        for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){const x=g.grid[r]?.[c];if(!x)continue;const xr=getCellRect(x,g);if(xr.r<r0||xr.c<c0||xr.r+xr.rs-1>r1||xr.c+xr.cs-1>c1){$('ioStatus').textContent='Диапазон частично пересекает уже объединённую ячейку. Выберите весь её прямоугольник.';$('ioStatus').className='status warn';return;}set.add(x);}
+        selectedCells=set;
+      }
+    }else if(event?.ctrlKey||event?.metaKey){
+      if(selectedCells.has(cell))selectedCells.delete(cell);else selectedCells.add(cell);anchorCell=cell;
+    }else{selectedCells=new Set([cell]);anchorCell=cell;}
+    selectedCell=cell;const chosenRect=getCellRect(cell,g);if(chosenRect){selectedRowIndex=chosenRect.r;selectedColIndex=chosenRect.c;}paintSelection();rememberSelection();updateCellTypeButton();
+  }
+  function insertCellAtLogicalColumn(rowIndex,colIndex,cell){
+    const g=buildGrid();const tr=tbody.rows[rowIndex];if(!tr)throw new Error('Невозможно вставить ячейку за пределами таблицы.');
+    let before=null;
+    for(const candidate of [...tr.cells]){const rect=g.rects.get(candidate);if(rect&&rect.c>=colIndex){before=candidate;break;}}
+    tr.insertBefore(cell,before);return cell;
+  }
+  function hasMergedCells(){return [...tbody.rows].some(tr=>[...tr.cells].some(c=>c.rowSpan>1||c.colSpan>1));}
+  function mergeSelectedCells(){
+    if(selectedCells.size<2){alert('Выделите прямоугольный диапазон из двух или более ячеек. Используйте Shift+щелчок по первой и последней ячейке диапазона.');return;}
+    const g=validateGrid();const rects=[...selectedCells].map(c=>g.rects.get(c));if(rects.some(x=>!x)){alert('Не удалось определить координаты выбранных ячеек.');return;}
+    const r0=Math.min(...rects.map(x=>x.r)),c0=Math.min(...rects.map(x=>x.c));
+    const r1=Math.max(...rects.map(x=>x.r+x.rs-1)),c1=Math.max(...rects.map(x=>x.c+x.cs-1));
+    const actual=new Set();
+    for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){const x=g.grid[r]?.[c];if(!x||!selectedCells.has(x)){alert('Объединить можно только полностью выделенный прямоугольный диапазон без пропусков.');return;}actual.add(x);}
+    for(const x of actual){const q=g.rects.get(x);if(q.r<r0||q.c<c0||q.r+q.rs-1>r1||q.c+q.cs-1>c1){alert('Выбранный диапазон частично пересекает объединённую ячейку.');return;}}
+    const anchor=g.grid[r0][c0];if(!actual.has(anchor)){alert('Верхняя левая ячейка диапазона не выбрана.');return;}
+    const backup={version:1,rows:r1-r0+1,cols:c1-c0+1,cells:[...actual].map(x=>{const q=g.rects.get(x);return {r:q.r-r0,c:q.c-c0,rowspan:q.rs,colspan:q.cs,...cellData(x)};})};
+    for(const x of actual){if(x===anchor)continue;const seg=collectSegments(x);if(seg.map(s=>s.text).join('').trim()){
+        anchor.appendChild(document.createElement('br'));while(x.firstChild)anchor.appendChild(x.firstChild);
+      }}
+    for(const x of actual)if(x!==anchor)x.remove();
+    anchor.rowSpan=r1-r0+1;anchor.colSpan=c1-c0+1;anchor.dataset.mergeBackup=JSON.stringify(backup);
+    selectedCells=new Set([anchor]);selectedCell=anchor;anchorCell=anchor;selectedRowIndex=r0;selectedColIndex=c0;paintSelection();updateDimensions();setDirty();
+  }
+  function restoreMergedCell(cell,g){
+    const rect=g.rects.get(cell);if(!rect)return;
+    let backup=null;try{backup=cell.dataset.mergeBackup?JSON.parse(cell.dataset.mergeBackup):null;}catch(e){}
+    cell.rowSpan=1;cell.colSpan=1;delete cell.dataset.mergeBackup;
+    let restoredAnchor=cell;
+    if(backup&&Array.isArray(backup.cells)){
+      const entries=[...backup.cells].sort((a,b)=>a.r-b.r||a.c-b.c);
+      for(const entry of entries){
+        const targetRow=rect.r+Number(entry.r||0),targetCol=rect.c+Number(entry.c||0);
+        if(targetRow>=tbody.rows.length)continue;
+        let target;
+        if(targetRow===rect.r&&targetCol===rect.c){
+          target=setCellType(restoredAnchor,entry.kind||(tbody.rows[targetRow].classList.contains('header-row')?'header':'data'));
+          restoredAnchor=target;
+          renderSegments(target,entry.segments||[{text:entry.text||'',marks:{}}]);
+          if(entry.rowspan>1)target.rowSpan=entry.rowspan;if(entry.colspan>1)target.colSpan=entry.colspan;if(entry.merge_backup)target.dataset.mergeBackup=JSON.stringify(entry.merge_backup);
+        }else{
+          target=makeCell(Array.isArray(entry.segments)?entry.segments:(entry.text??''),entry.kind==='header'||(!entry.kind&&tbody.rows[targetRow].classList.contains('header-row')),{rowspan:entry.rowspan||1,colspan:entry.colspan||1,merge_backup:entry.merge_backup});
+          insertCellAtLogicalColumn(targetRow,targetCol,target);
+        }
+      }
+    }else{
+      for(let r=rect.r;r<rect.r+rect.rs;r++)for(let c=rect.c;c<rect.c+rect.cs;c++){
+        if(r===rect.r&&c===rect.c)continue;
+        const now=buildGrid();if(!now.grid[r]?.[c])insertCellAtLogicalColumn(r,c,makeCell('',tbody.rows[r].classList.contains('header-row')));
+      }
+    }
+    selectedCells=new Set([restoredAnchor]);selectedCell=restoredAnchor;anchorCell=restoredAnchor;selectedRowIndex=rect.r;selectedColIndex=rect.c;paintSelection();updateDimensions();updateCellTypeButton();setDirty();
+  }
+  function openSplit(){
+    if(selectedCells.size!==1||!selectedCell){alert('Для разделения выберите одну ячейку.');return;}
+    if(!selectedCell.isConnected)return;
+    const g=buildGrid();const rect=g.rects.get(selectedCell);if(!rect)return;
+    if(rect.rs>1||rect.cs>1){restoreMergedCell(selectedCell,g);$('ioStatus').textContent='Объединение снято; исходные ячейки восстановлены.';$('ioStatus').className='status good';return;}
+    $('splitRows').value='2';$('splitCols').value='2';$('splitError').textContent='';$('splitDialog').showModal();
+  }
+  function splitSimpleCell(rowParts,colParts){
+    if(!selectedCell||selectedCells.size!==1)throw new Error('Выберите одну ячейку.');
+    const cell=selectedCell;const g=validateGrid();const rect=g.rects.get(cell);if(!rect)throw new Error('Ячейка не найдена.');
+    if(rect.rs>1||rect.cs>1)throw new Error('Сначала снимите существующее объединение.');
+    const r0=rect.r,c0=rect.c;rowParts=Math.max(1,Math.min(20,Number(rowParts)||1));colParts=Math.max(1,Math.min(20,Number(colParts)||1));
+    if(rowParts===1&&colParts===1)throw new Error('Укажите более одной строки или столбца.');
+    if(rowParts*colParts>100)throw new Error('Слишком большое разделение: максимум 100 новых ячеек в одной операции.');
+    const header=cell.tagName==='TH';
+
+    // Horizontal division: in all other rows, widen the cell occupying this column
+    // so that the table remains a complete rectangular logical grid.
+    if(colParts>1){
+      const before=buildGrid();const affected=new Set();
+      for(let r=0;r<before.rowCount;r++)if(r!==r0){const adjacent=before.grid[r]?.[c0];if(!adjacent)throw new Error(`Не найдена соседняя ячейка в строке ${r+1}.`);affected.add(adjacent);}
+      // A rowspan cell can appear in several logical rows; widen it only once.
+      for(const adjacent of affected)adjacent.colSpan=(adjacent.colSpan||1)+(colParts-1);
+      for(let j=1;j<colParts;j++)insertCellAtLogicalColumn(r0,c0+j,makeCell('',header));
+    }
+
+    // Vertical division: all non-target cells occupying the selected row span
+    // through the newly inserted rows; the new cells are inserted in the target band.
+    if(rowParts>1){
+      const afterCols=buildGrid();const targetBand=new Set(afterCols.grid[r0].slice(c0,c0+colParts));
+      for(const other of new Set(afterCols.grid[r0]))if(other&&!targetBand.has(other))other.rowSpan=(other.rowSpan||1)+(rowParts-1);
+      for(let i=1;i<rowParts;i++){
+        const tr=makeRow(0,header?'header':'data');const before=tbody.rows[r0+i]||null;tbody.insertBefore(tr,before);
+        for(let j=0;j<colParts;j++)insertCellAtLogicalColumn(r0+i,c0+j,makeCell('',header));
+      }
+    }
+    selectedCells=new Set([cell]);selectedCell=cell;anchorCell=cell;selectedRowIndex=r0;selectedColIndex=c0;paintSelection();validateGrid();updateDimensions();setDirty();
+  }
+  function insertTextAtSelection(text){
+    let sel=window.getSelection();if(savedRange){sel.removeAllRanges();sel.addRange(savedRange);}
+    if(!sel||!sel.rangeCount){if(!selectedCell){alert('Сначала выберите ячейку таблицы.');return;}selectedCell.focus();sel=window.getSelection();}
+    let range=sel.getRangeAt(0);if(!table.contains(range.commonAncestorContainer)){if(!selectedCell)return;range=document.createRange();range.selectNodeContents(selectedCell);range.collapse(false);}
+    range.deleteContents();const node=document.createTextNode(text);range.insertNode(node);range.setStartAfter(node);range.collapse(true);sel.removeAllRanges();sel.addRange(range);savedRange=range.cloneRange();if(selectedCell)selectedCell.focus();setDirty();
+  }
+  function format(cmd){if(!selectedCell){alert('Сначала выберите ячейку таблицы.');return;}selectedCell.focus();restoreSelection();document.execCommand(cmd,false,null);rememberSelection();setDirty();}
+  function clearFormat(){if(!selectedCell)return;selectedCell.focus();restoreSelection();document.execCommand('removeFormat',false,null);document.execCommand('unlink',false,null);rememberSelection();setDirty();}
+  function markHeader(){
+    if(!selectedCell)return;
+    const row=selectedCell.parentElement;const cells=[...row.cells];
+    const allHeader=cells.length>0&&cells.every(c=>c.tagName==='TH');
+    const next=allHeader?'data':'header';
+    const replacements=cells.map(c=>setCellType(c,next));
+    row.classList.toggle('header-row',next==='header');
+    selectedCells=new Set(replacements);selectedCell=replacements[0]||null;anchorCell=selectedCell;paintSelection();updateCellTypeButton();setDirty();
+  }
+
+  function fillGridHoles(){
+    let guard=0;
+    while(guard++<500){
+      const g=buildGrid();let hole=null;
+      for(let r=0;r<g.rowCount&&!hole;r++)for(let c=0;c<g.colCount;c++)if(!g.grid[r]?.[c]){hole={r,c};break;}
+      if(!hole)break;
+      insertCellAtLogicalColumn(hole.r,hole.c,makeCell('',tbody.rows[hole.r].classList.contains('header-row')));
+    }
+    validateGrid();
+  }
+  function addRow(){
+    const g=validateGrid();const idx=selectedRowIndex??(selectedCell?getCellRect(selectedCell,g).r:tbody.rows.length-1);const newIndex=idx+1;
+    // Extend only cells which cross the insertion boundary. Cells ending at it stay above the new row.
+    const crossing=new Set();
+    for(const cell of new Set(g.grid[idx]||[])){const q=g.rects.get(cell);if(q&&q.r+q.rs>newIndex)crossing.add(cell);}
+    for(const cell of crossing)cell.rowSpan=(cell.rowSpan||1)+1;
+    const rowKind=tbody.rows[idx].classList.contains('header-row')?'header':'data';const tr=makeRow(0,rowKind);tbody.insertBefore(tr,tbody.rows[newIndex]||null);fillGridHoles();
+    const now=buildGrid();const first=tbody.rows[newIndex]?.cells[0]||[...new Set(now.grid[newIndex]||[])].find(c=>c);if(first)selectCell(first);updateCellTypeButton();selectedRowIndex=newIndex;updateDimensions();setDirty();
+  }
+  function deleteRow(){
+    if(tbody.rows.length<=1)return;const g=validateGrid();const idx=selectedRowIndex??(selectedCell?getCellRect(selectedCell,g).r:tbody.rows.length-1);
+    const promotions=[];for(const cell of [...tbody.rows[idx].cells]){const q=g.rects.get(cell);if(q&&q.rs>1)promotions.push({cell,col:q.c,rowspan:q.rs-1});}
+    const shrink=new Set();for(const cell of new Set(g.grid[idx]||[])){const q=g.rects.get(cell);if(q&&q.r<idx&&q.r+q.rs>idx)shrink.add(cell);}
+    for(const cell of shrink)cell.rowSpan=Math.max(1,(cell.rowSpan||1)-1);
+    tbody.deleteRow(idx);
+    if(tbody.rows.length){for(const item of promotions){item.cell.rowSpan=Math.max(1,item.rowspan);insertCellAtLogicalColumn(Math.min(idx,tbody.rows.length-1),item.col,item.cell);}fillGridHoles();}
+    selectedCell=null;selectedCells.clear();anchorCell=null;selectedRowIndex=null;selectedColIndex=null;updateDimensions();setDirty();
+  }
+  function addCol(){
+    const g=validateGrid();const base=selectedColIndex??(selectedCell?getCellRect(selectedCell,g).c:g.colCount-1);const boundary=base+1;const crossing=new Set();
+    for(let r=0;r<g.rowCount;r++){const cell=g.grid[r]?.[base];const q=cell&&g.rects.get(cell);if(q&&q.c+q.cs>boundary)crossing.add(cell);}
+    for(const cell of crossing)cell.colSpan=(cell.colSpan||1)+1;
+    for(let r=0;r<g.rowCount;r++){
+      const baseCell=g.grid[r]?.[base];
+      if(!crossing.has(baseCell))insertCellAtLogicalColumn(r,boundary,makeCell('',tbody.rows[r].classList.contains('header-row')));
+    }
+    const after=buildGrid();const target=after.grid[selectedRowIndex??(selectedCell?getCellRect(selectedCell,after).r:0)]?.[boundary];if(target)selectCell(target);selectedColIndex=boundary;updateDimensions();setDirty();
+  }
+  function deleteCol(){
+    const g=validateGrid();if(g.colCount<=1)return;const idx=selectedColIndex??(selectedCell?getCellRect(selectedCell,g).c:g.colCount-1);const affected=new Set();
+    for(let r=0;r<g.rowCount;r++){const cell=g.grid[r]?.[idx];if(cell)affected.add(cell);}
+    for(const cell of affected){if(cell.colSpan>1)cell.colSpan=cell.colSpan-1;else cell.remove();}
+    fillGridHoles();selectedCell=null;selectedCells.clear();anchorCell=null;selectedRowIndex=null;selectedColIndex=null;updateDimensions();setDirty();
+  }
+  function setHeaderCount(){
+    const n=Math.max(0,Math.min(tbody.rows.length,parseInt($('headerCount').value||'0',10)));
+    [...tbody.rows].forEach((tr,i)=>{const kind=i<n?'header':'data';tr.classList.toggle('header-row',kind==='header');[...tr.cells].forEach(cell=>setCellType(cell,kind));});
+    selectedCells=new Set([...selectedCells].map(c=>c.isConnected?c:null).filter(Boolean));if(selectedCell&&!selectedCell.isConnected)selectedCell=null;
+    paintSelection();updateCellTypeButton();setDirty();
+  }
+
+  table.addEventListener('click',e=>{const c=e.target.closest('td,th');if(!c)return;if(e.shiftKey||e.ctrlKey||e.metaKey)e.preventDefault();selectCell(c,e);});
+  table.addEventListener('input',e=>{if(e.target.matches('td,th')){selectedCell=e.target;if(!selectedCells.has(e.target))selectedCells=new Set([e.target]);rememberSelection();setDirty();}});
+  document.addEventListener('selectionchange',rememberSelection);
+  document.querySelectorAll('[data-cmd]').forEach(btn=>{btn.addEventListener('mousedown',e=>e.preventDefault());btn.addEventListener('click',()=>format(btn.dataset.cmd));});
+  document.querySelectorAll('[data-symbol]').forEach(btn=>{btn.addEventListener('mousedown',e=>e.preventDefault());btn.addEventListener('click',()=>insertTextAtSelection(btn.dataset.symbol));});
+
+  $('headerToggle').addEventListener('click',markHeader);$('cellTypeToggle').addEventListener('mousedown',e=>e.preventDefault());$('cellTypeToggle').addEventListener('click',toggleSelectedCellType);$('clearFormat').addEventListener('click',clearFormat);$('undoBtn').addEventListener('click',()=>{document.execCommand('undo');setDirty();});
+  $('mergeCells').addEventListener('click',mergeSelectedCells);$('splitCell').addEventListener('click',openSplit);
+  $('splitCancel').addEventListener('click',()=>$('splitDialog').close());
+  $('splitApply').addEventListener('click',e=>{e.preventDefault();try{splitSimpleCell($('splitRows').value,$('splitCols').value);$('splitDialog').close();$('ioStatus').textContent='Ячейка разделена';$('ioStatus').className='status good';}catch(err){$('splitError').textContent=err.message;}});
+  $('addRow').addEventListener('click',addRow);$('deleteRow').addEventListener('click',deleteRow);$('addCol').addEventListener('click',addCol);$('deleteCol').addEventListener('click',deleteCol);$('headerCount').addEventListener('change',setHeaderCount);
+  ['docId','tableNo','tableTitle','sectionNo','sourceClause','qualityStatus','notes'].forEach(id=>$(id).addEventListener('input',()=>setDirty()));
+  async function writeJsonToHandle(handle,json){
+    const writable=await handle.createWritable();
+    try{await writable.write('\ufeff'+json);await writable.close();}
+    catch(err){try{await writable.abort();}catch(_){}throw err;}
+  }
+  async function saveCurrentFile(){
+    if(savingFile)return;
+    savingFile=true;$('saveFile').disabled=true;
+    try{
+      const json=JSON.stringify(makeJson(),null,2);
+      if(currentFileHandle){
+        let permission='granted';
+        if(typeof currentFileHandle.queryPermission==='function')permission=await currentFileHandle.queryPermission({mode:'readwrite'});
+        if(permission!=='granted'&&typeof currentFileHandle.requestPermission==='function')permission=await currentFileHandle.requestPermission({mode:'readwrite'});
+        if(permission==='granted'){
+          await writeJsonToHandle(currentFileHandle,json);
+          setDirty(false);showIoStatus(`Изменения сохранены в исходный файл: ${currentFileName}`,'good');
+          $('currentFileHint').textContent='Файл обновлён на диске. Следующее сохранение — Ctrl+S.';
+          return;
+        }
+        showIoStatus('Браузер не разрешил перезапись исходного файла. Будет сформирована копия для скачивания.','warn');
+      }
+      if(!currentFileHandle&&typeof window.showSaveFilePicker==='function'){
+        try{
+          const startIn=await getWorkingDirectoryForPicker();
+          const options={
+            id:SAVE_PICKER_ID,
+            suggestedName:currentFileName||filename(),
+            types:[{description:'JSON таблица TKA',accept:{'application/json':['.json']}}]
+          };
+          if(startIn)options.startIn=startIn;
+          const handle=await window.showSaveFilePicker(options);
+          await writeJsonToHandle(handle,json);setCurrentFile(handle.name,handle);setDirty(false);
+          showIoStatus(`JSON сохранён: ${handle.name}`,'good');return;
+        }catch(err){if(err?.name==='AbortError')return;throw err;}
+      }
+      const outName=currentFileName||filename();download(outName,json);
+      setDirty(false);
+      $('currentFileHint').textContent='Скачана обновлённая копия. При необходимости замените ею исходный файл.';
+      showIoStatus(`Скачана обновлённая копия ${outName}. Браузер не может автоматически перезаписать ранее выбранный файл.`,'warn');
+    }catch(err){showIoStatus('Ошибка сохранения: '+(err?.message||err),'warn');}
+    finally{savingFile=false;$('saveFile').disabled=false;}
+  }
+  async function openJsonWithPicker(){
+    if(typeof window.showOpenFilePicker==='function'){
+      try{
+        const startIn=await getWorkingDirectoryForPicker();
+        const options={id:OPEN_PICKER_ID,multiple:false,types:[{description:'JSON таблица TKA',accept:{'application/json':['.json']}}]};
+        if(startIn)options.startIn=startIn;
+        const [handle]=await window.showOpenFilePicker(options);
+        if(!handle)return;
+        const file=await handle.getFile();const obj=JSON.parse(await file.text());importJson(obj,{name:handle.name,handle});return;
+      }catch(err){
+        if(err?.name==='AbortError')return;
+        // If the File System Access API is unavailable in this context, use the standard file input.
+        showIoStatus('Не удалось открыть файл с прямым доступом. Используйте обычную загрузку; Ctrl+S сохранит копию.','warn');
+      }
+    }
+    if(typeof window.showOpenFilePicker!=='function'){
+      showIoStatus('В этом браузере нет прямого диалога открытия файлов. Откроется стандартный выбор файла; его начальную папку задаёт сам браузер. Для запоминания папки требуется поддержка системных файловых диалогов.','warn');
+    }
+    $('importFile').click();
+  }
+  $('saveFile').addEventListener('click',saveCurrentFile);
+  $('exportJson').addEventListener('click',()=>{try{const json=JSON.stringify(makeJson(),null,2);const outName=currentFileName||filename();download(outName,json);showIoStatus(`Экспортирована JSON-копия: ${outName}`,'good');}catch(err){showIoStatus('Невозможно экспортировать: '+err.message,'warn');}});
+  $('copyJson').addEventListener('click',async()=>{try{const json=JSON.stringify(makeJson(),null,2);await navigator.clipboard.writeText(json);showIoStatus('JSON скопирован в буфер обмена','good');}catch(e){showIoStatus('Буфер недоступен. Используйте «Сохранить изменения (Ctrl+S)».','warn');}});
+  $('importBtn').addEventListener('click',openJsonWithPicker);
+  $('chooseFolder').addEventListener('click',chooseWorkingDirectory);
+  $('clearFolder').addEventListener('click',forgetWorkingDirectory);
+  $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const obj=JSON.parse(await file.text());importJson(obj,{name:file.name,handle:null});}catch(err){showIoStatus('Ошибка импорта: '+err.message,'warn');}e.target.value='';});
+  window.addEventListener('keydown',e=>{
+    if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==='s'){
+      e.preventDefault();e.stopPropagation();saveCurrentFile();
+    }
+  },true);
+  $('newTable').addEventListener('click',()=>{if(dirty&&!confirm('Есть несохранённые изменения. Создать новую таблицу и потерять их?'))return;setCurrentFile('',null);$('docId').value=DEFAULT_DOC_DESIGNATION;$('tableNo').value='';$('tableTitle').value='';$('sectionNo').value='';$('sourceClause').value='';$('notes').value='';$('qualityStatus').value='not_reviewed';$('headerCount').value='1';renderTable([{kind:'header',cells:['Заголовок 1','Заголовок 2','Заголовок 3']},{kind:'data',cells:['','','']},{kind:'data',cells:['','','']}]);showIoStatus('Создана новая таблица. Ctrl+S откроет диалог сохранения.');});
+
+  readWorkingDirectory().then(handle=>{currentDirectoryHandle=handle||null;showWorkingDirectory();}).catch(()=>{currentDirectoryHandle=null;showWorkingDirectory();});
+  setCurrentFile('',null);renderTable(SAMPLE);selectCell(tbody.rows[0].cells[0]);updateCellTypeButton();
+})();
+
+</script>
+</body>
+</html>

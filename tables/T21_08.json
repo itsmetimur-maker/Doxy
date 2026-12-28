@@ -1,0 +1,226 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T21.8",
+    "number": "21.8",
+    "title": "Предельные отклонения размеров экранов котлов с давлением менее 4 МПа",
+    "section": "21",
+    "source_clause": "21.2.11",
+    "row_count": 7,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения",
+            "segments": [
+              {
+                "text": "Предельные отклонения",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между коллекторами L: \nдо 8 м включительно; \nсвыше 8 м",
+            "segments": [
+              {
+                "text": "Расстояние между коллекторами ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ": \nдо 8 м включительно; \nсвыше 8 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n±8; \n±12",
+            "segments": [
+              {
+                "text": "\n±8; \n±12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Ширина экрана между осями крайних труб Б",
+            "segments": [
+              {
+                "text": "Ширина экрана между осями крайних труб Б",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5",
+            "segments": [
+              {
+                "text": "±5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние от приварной детали до оси коллектора L₁: \nдо 8 м включительно; \nсвыше 8 м",
+            "segments": [
+              {
+                "text": "Расстояние от приварной детали до оси коллектора L₁: \nдо 8 м включительно; \nсвыше 8 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n±8; \n±12",
+            "segments": [
+              {
+                "text": "\n±8; \n±12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг экранных труб",
+            "segments": [
+              {
+                "text": "Шаг экранных труб",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3",
+            "segments": [
+              {
+                "text": "±3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Разность диагоналей d₁ − d₂",
+            "segments": [
+              {
+                "text": "Разность диагоналей d₁ − d₂",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не более 10",
+            "segments": [
+              {
+                "text": "не более 10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Выход трубы из плоскости ряда: \nв области гибов; \nна длине блока",
+            "segments": [
+              {
+                "text": "Выход трубы из плоскости ряда: \nв области гибов; \nна длине блока",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n±10; \n±5",
+            "segments": [
+              {
+                "text": "\n±10; \n±5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "Допускается выход трубы из плоскости ряда для котлов с экранами сложной формы до ±15 мм (рисунок 21.13).",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

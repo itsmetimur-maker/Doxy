@@ -1,0 +1,142 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T15.5",
+    "number": "15.5",
+    "title": "Предельные отклонения размеров по длине ошипованной трубы",
+    "section": "15",
+    "source_clause": "15.4.2",
+    "row_count": 3,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между осями крайних шипов L, L1",
+            "segments": [
+              {
+                "text": "Расстояние между осями крайних шипов",
+                "marks": {}
+              },
+              {
+                "text": " L, L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±10",
+            "segments": [
+              {
+                "text": "±10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние от конца трубы до крайнего шипа L2",
+            "segments": [
+              {
+                "text": "Расстояние от конца трубы до крайнего шипа ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±10",
+            "segments": [
+              {
+                "text": "±10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

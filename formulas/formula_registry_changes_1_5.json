@@ -1,0 +1,1076 @@
+﻿{
+    "schema":  "ntd.formulas.v1",
+    "schema_version":  1,
+    "document":  {
+                     "id":  "doc:sto-ckti-10-002-2007",
+                     "designation":  "СТО ЦКТИ 10.002-2007",
+                     "title":  "Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и коллекторы стационарных котлов. Общие технические требования к изготовлению"
+                 },
+    "edition":  {
+                    "id":  "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+                    "kind":  "compiled_text",
+                    "label":  "Текстовая компиляция СТО с изменениями № 1–5 (загруженный PDF)",
+                    "included_changes":  [
+                                             1,
+                                             2,
+                                             3,
+                                             4,
+                                             5
+                                         ],
+                    "validity_status":  "not_verified",
+                    "source":  {
+                                   "type":  "user_uploaded_pdf",
+                                   "file_name":  "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+                                   "page_count":  103,
+                                   "sha256":  "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+                                   "edition_statement":  "В колонтитуле страниц указано «с Изменениями N 1-5». В предисловии указано: переиздан в 2011 году с изменениями N 1 и N 2; изменения N 3, 4, 5 внесены изготовителем базы данных. Статус действия документа отдельно не проверялся."
+                               },
+                    "scope_warning":  "Реестр составлен по загруженному PDF с изменениями № 1–5. Изменение № 6 в этом файле не указано и в реестр не включено. Действие документа на текущую дату не подтверждалось."
+                },
+    "extraction":  {
+                       "scope":  "all_103_pdf_pages",
+                       "method":  [
+                                      "Извлечён текстовый слой всех 103 страниц PDF.",
+                                      "Все страницы отрендерены и визуально просмотрены обзорными листами для поиска математических выражений, включая выражения в рисунках и таблицах.",
+                                      "Страницы с обнаруженными формулами и основными математическими условиями дополнительно просмотрены при увеличенном разрешении.",
+                                      "Исходные выражения, знаки, дроби и обозначения перенесены в expression_original; LaTeX-поле предназначено для отображения в просмотрщике."
+                                  ],
+                       "visually_checked_pages":  [
+                                                      11,
+                                                      13,
+                                                      14,
+                                                      20,
+                                                      21,
+                                                      24,
+                                                      25,
+                                                      26,
+                                                      28,
+                                                      29,
+                                                      31,
+                                                      33,
+                                                      38,
+                                                      54,
+                                                      79,
+                                                      88,
+                                                      89
+                                                  ],
+                       "formula_count":  13,
+                       "related_relation_count":  35,
+                       "verification_status":  "visually_checked_against_uploaded_pdf",
+                       "limitations":  [
+                                           "Реестр включает самостоятельные расчётные зависимости и значимые нормативные математические соотношения; размерные обозначения на всех чертежах не превращались в отдельные формулы.",
+                                           "Статус действия СТО и официальность сводного текста изменений № 1–5 не оценивались; в загруженном PDF изменения № 3–5 обозначены как внесённые изготовителем базы данных.",
+                                           "Формулы рассчитаны на визуальную сверку с PDF; математические обозначения, условия и единицы необходимо окончательно утверждать по первоисточнику."
+                                       ]
+                   },
+    "formulas":  [
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:9-3-2-01",
+                         "source_clause":  "9.3.2",
+                         "printed_page":  20,
+                         "pdf_page_index":  19,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт процента раздачи конца трубы.",
+                         "expression_original":  "α = 100 · (D₂ − D₁) / D₁, %",
+                         "expression_latex":  "\\alpha=\\frac{D_2-D_1}{D_1}\\cdot100\\%",
+                         "variables":  [
+                                           {
+                                               "symbol":  "α",
+                                               "meaning":  "Процент раздачи",
+                                               "unit":  "%"
+                                           },
+                                           {
+                                               "symbol":  "D₁",
+                                               "meaning":  "Внутренний диаметр трубы до раздачи",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "D₂",
+                                               "meaning":  "Внутренний диаметр трубы после раздачи",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Визуально сверено с примечанием к таблице 9.1 на странице 20. В предыдущем реестре ошибочно были добавлены квадраты D₁ и D₂; в загруженном источнике квадратов нет."
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-1-01",
+                         "source_clause":  "10.4.1",
+                         "printed_page":  24,
+                         "pdf_page_index":  23,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт относительной овальности сечения трубы в месте гиба.",
+                         "expression_original":  "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+                         "expression_latex":  "\\alpha=2\\cdot\\frac{D_{a\\max}-D_{a\\min}}{D_{a\\max}+D_{a\\min}}\\cdot100\\%",
+                         "variables":  [
+                                           {
+                                               "symbol":  "α",
+                                               "meaning":  "Относительная овальность сечения",
+                                               "unit":  "%"
+                                           },
+                                           {
+                                               "symbol":  "Dₐmax",
+                                               "meaning":  "Наибольший диаметр трубы в месте гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐmin",
+                                               "meaning":  "Наименьший диаметр трубы в месте гиба",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Формула находится в пункте 10.4.1 на странице 24. Обозначение α оставлено в греческом начертании как в источнике."
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-01",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт допускаемого утонения стенки соединительных необогреваемых труб.",
+                         "expression_original":  "b = s / (1 + 2R/Dₐ)",
+                         "expression_latex":  "b=\\frac{s}{1+2\\frac{R}{D_a}}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "b",
+                                               "meaning":  "Утонение стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "R",
+                                               "meaning":  "Радиус гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Для соединительных необогреваемых труб при R/Dₐ ≥ 1,5."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-02",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых методом наматывания.",
+                         "expression_original":  "b = s / (1 + 3R/Dₐ)",
+                         "expression_latex":  "b=\\frac{s}{1+3\\frac{R}{D_a}}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "b",
+                                               "meaning":  "Утонение стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "R",
+                                               "meaning":  "Радиус гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Для труб поверхностей нагрева, согнутых методом наматывания, при R/Dₐ ≥ 1,7."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-03",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых без дорна.",
+                         "expression_original":  "b = s / (1 + 4R/Dₐ)",
+                         "expression_latex":  "b=\\frac{s}{1+4\\frac{R}{D_a}}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "b",
+                                               "meaning":  "Утонение стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "R",
+                                               "meaning":  "Радиус гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Для труб поверхностей нагрева, согнутых без дорна, при 1 ≤ R/Dₐ ≤ 1,7."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-04",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт допускаемого утонения стенки труб поверхностей нагрева, согнутых с применением дорна.",
+                         "expression_original":  "b = s / (4R/Dₐ)",
+                         "expression_latex":  "b=\\frac{s}{4\\frac{R}{D_a}}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "b",
+                                               "meaning":  "Утонение стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "R",
+                                               "meaning":  "Радиус гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Для труб поверхностей нагрева, согнутых с применением дорна, при 1 ≤ R/Dₐ ≤ 1,7."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-05",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт минимальной толщины стенки трубы на внешней стороне отвода после гибки.",
+                         "expression_original":  "sₘᵢₙ = s − c₁₁ − b",
+                         "expression_latex":  "s_{\\min}=s-c_{11}-b",
+                         "variables":  [
+                                           {
+                                               "symbol":  "sₘᵢₙ",
+                                               "meaning":  "Минимальная толщина стенки трубы после гибки",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки исходной трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "c₁₁",
+                                               "meaning":  "Прибавка, компенсирующая предельное минусовое отклонение толщины стенки",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "b",
+                                               "meaning":  "Утонение стенки трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Применяется для определения минимальной толщины стенки на внешней стороне отвода после гибки."
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Формула приведена на странице 25 непосредственно перед расшифровкой c₁₁."
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-2-06",
+                         "source_clause":  "10.4.2",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт прибавки, компенсирующей предельное минусовое отклонение толщины стенки исходной трубы.",
+                         "expression_original":  "c₁₁ = s · Δ(s₋) / 100, мм",
+                         "expression_latex":  "c_{11}=\\frac{s\\cdot\\Delta(s_-)}{100}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "c₁₁",
+                                               "meaning":  "Компенсирующая прибавка",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Номинальная толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Δ(s₋)",
+                                               "meaning":  "Минусовой допуск на толщину стенки трубы",
+                                               "unit":  "%"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Минусовой допуск Δ(s₋) берётся по стандарту или техническим условиям на изготовление труб."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+                         "source_clause":  "10.4.1",
+                         "printed_page":  25,
+                         "pdf_page_index":  24,
+                         "kind":  "calculation",
+                         "purpose":  "Предельное значение относительной овальности труб поверхностей нагрева по таблице 10.4.",
+                         "expression_original":  "α = 20 / (R/Dₐ), но не более 10 %",
+                         "expression_latex":  "\\alpha_{\\max}=\\frac{20}{R/D_a},\\qquad \\alpha_{\\max}\\leq10\\%",
+                         "variables":  [
+                                           {
+                                               "symbol":  "αmax",
+                                               "meaning":  "Предельная относительная овальность",
+                                               "unit":  "%"
+                                           },
+                                           {
+                                               "symbol":  "R",
+                                               "meaning":  "Радиус гиба",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Строка «Поверхности нагрева» таблицы 10.4."
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "source_table":  "10.4",
+                         "transcription_note":  "Это выражение дано в ячейке таблицы 10.4, а не отдельной строкой текста."
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:11-1-2-01",
+                         "source_clause":  "11.1.2",
+                         "printed_page":  28,
+                         "pdf_page_index":  27,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт наименьшего внутреннего диаметра трубы с учётом допусков на наружный диаметр и толщину стенки.",
+                         "expression_original":  "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+                         "expression_latex":  "D_{\\min}=D_a-\\Delta(D_{a-})-2\\left(s+\\Delta(s_+)\\right)",
+                         "variables":  [
+                                           {
+                                               "symbol":  "Dmin",
+                                               "meaning":  "Наименьший внутренний диаметр трубы с учётом допусков",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Δ(Dₐ₋)",
+                                               "meaning":  "Минусовой допуск наружного диаметра",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Δ(s₊)",
+                                               "meaning":  "Положительный допуск толщины стенки",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Используется для определения минимального внутреннего диаметра трубы при выборе диаметра контрольного шара."
+                                        ],
+                         "verification_status":  "visually_checked"
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:11-1-2-02",
+                         "source_clause":  "11.1.2, 11.1.3, 11.1.4",
+                         "printed_page":  28,
+                         "pdf_page_index":  27,
+                         "kind":  "calculation",
+                         "purpose":  "Определение диаметра контрольного шара как 80 % минимального внутреннего диаметра трубы.",
+                         "expression_original":  "Dₛ = 0,8Dₘᵢₙ",
+                         "expression_latex":  "D_s=0.8D_{\\min}",
+                         "variables":  [
+                                           {
+                                               "symbol":  "Dₛ",
+                                               "meaning":  "Диаметр контрольного шара",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dmin",
+                                               "meaning":  "Наименьший внутренний диаметр трубы с учётом допусков",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Применяется в предусмотренных пунктами 11.1.2–11.1.4 случаях, включая контроль предварительно сваренных дуговым способом стыков и гибов, выполненных наматыванием без осевого поджатия."
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Зависимость встречается в нескольких контекстах раздела 11.1; сохранена как одна формула с несколькими ссылками на пункты.",
+                         "source_clauses":  [
+                                                "11.1.2",
+                                                "11.1.3",
+                                                "11.1.4"
+                                            ],
+                         "printed_pages":  [
+                                               28
+                                           ],
+                         "pdf_page_indices":  [
+                                                  27
+                                              ]
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:11-1-3-01",
+                         "source_clause":  "11.1.3, 11.1.4",
+                         "printed_page":  29,
+                         "pdf_page_index":  28,
+                         "kind":  "calculation",
+                         "purpose":  "Определение диаметра контрольного шара с учётом зазора Z.",
+                         "expression_original":  "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+                         "expression_latex":  "D_s=D_a-\\Delta(D_{a-})-2\\left(s+\\Delta(s_+)\\right)-Z",
+                         "variables":  [
+                                           {
+                                               "symbol":  "Dₛ",
+                                               "meaning":  "Диаметр контрольного шара",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Dₐ",
+                                               "meaning":  "Наружный диаметр трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Δ(Dₐ₋)",
+                                               "meaning":  "Минусовой допуск наружного диаметра",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "s",
+                                               "meaning":  "Толщина стенки трубы",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Δ(s₊)",
+                                               "meaning":  "Положительный допуск толщины стенки",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "Z",
+                                               "meaning":  "Зазор между контрольным шаром и стенкой трубы, выбираемый по таблице 11.1",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Зазор Z выбирается по таблице 11.1 в зависимости от наружного диаметра трубы и отношения R/Dₐ."
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Формула визуально сверена на странице 29; та же зависимость приведена в контексте пункта 11.1.3 на странице 28.",
+                         "source_clauses":  [
+                                                "11.1.3",
+                                                "11.1.4"
+                                            ],
+                         "printed_pages":  [
+                                               28,
+                                               29
+                                           ],
+                         "pdf_page_indices":  [
+                                                  27,
+                                                  28
+                                              ]
+                     },
+                     {
+                         "id":  "formula:sto-ckti-10-002-2007:15-3-1-01",
+                         "source_clause":  "15.3.1",
+                         "printed_page":  54,
+                         "pdf_page_index":  53,
+                         "kind":  "calculation",
+                         "purpose":  "Расчёт плотности шипования экрана в процентах.",
+                         "expression_original":  "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+                         "expression_latex":  "f_{\\text{ш}}=0.785\\cdot\\frac{n d_{\\text{ш}}^2}{t_{\\text{э}}t_{\\text{ш}}}\\cdot100\\%",
+                         "variables":  [
+                                           {
+                                               "symbol":  "fш",
+                                               "meaning":  "Плотность шипования экрана",
+                                               "unit":  "%"
+                                           },
+                                           {
+                                               "symbol":  "n",
+                                               "meaning":  "Количество продольных рядов шипов на трубе",
+                                               "unit":  "шт."
+                                           },
+                                           {
+                                               "symbol":  "dш",
+                                               "meaning":  "Диаметр шипа",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "tэ",
+                                               "meaning":  "Шаг труб в гладком или мембранном экране",
+                                               "unit":  "мм"
+                                           },
+                                           {
+                                               "symbol":  "tш",
+                                               "meaning":  "Продольный шаг шипов",
+                                               "unit":  "мм"
+                                           }
+                                       ],
+                         "conditions":  [
+                                            "Плотность шипования экрана определяется по суммарному торцовому сечению шипов на 1 м плоскости зашипованного экрана."
+                                        ],
+                         "verification_status":  "visually_checked",
+                         "transcription_note":  "Формула сверена по верхней части страницы 54; обозначения и расшифровка переменных приведены ниже формулы."
+                     }
+                 ],
+    "normative_relations":  [
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+                                    "source_clause":  "5.2.3.1",
+                                    "printed_page":  11,
+                                    "pdf_page_index":  10,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+                                    "expression_latex":  "l_R\\geq1.4\\cdot\\frac{d_1+d_2}{2}",
+                                    "meaning":  "Минимальное расстояние между центрами соседних отверстий при разных расчётных диаметрах отверстий.",
+                                    "conditions":  [
+                                                       "При разных диаметрах отверстий; формула показана на рисунке 5.1."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Текст пункта задаёт 1,4 расчётного диаметра или 1,4 полусуммы расчётных диаметров; математическая запись сверена по подписи под рисунком 5.1."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+                                    "source_clause":  "5.2.4.1",
+                                    "printed_page":  11,
+                                    "pdf_page_index":  10,
+                                    "kind":  "inequality",
+                                    "expression_original":  "R/Dₐ ≥ 2,0",
+                                    "expression_latex":  "\\frac{R}{D_a}\\geq2.0",
+                                    "meaning":  "Рекомендуемое относительное значение радиуса гиба для криволинейных участков труб наружным диаметром более 60 мм.",
+                                    "conditions":  [
+                                                       "Dₐ \u003e 60 мм."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+                                    "source_clause":  "5.2.4.1",
+                                    "printed_page":  11,
+                                    "pdf_page_index":  10,
+                                    "kind":  "inequality",
+                                    "expression_original":  "R/Dₐ ≥ 1,7",
+                                    "expression_latex":  "\\frac{R}{D_a}\\geq1.7",
+                                    "meaning":  "Рекомендуемое относительное значение радиуса гиба при холодной гибке труб наружным диаметром 60 мм и менее.",
+                                    "conditions":  [
+                                                       "Dₐ ≤ 60 мм; холодная гибка."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+                                    "source_clause":  "5.2.4.1",
+                                    "printed_page":  11,
+                                    "pdf_page_index":  10,
+                                    "kind":  "range",
+                                    "expression_original":  "1,7 ≥ R/Dₐ ≥ 1,0",
+                                    "expression_latex":  "1.0\\leq\\frac{R}{D_a}\\leq1.7",
+                                    "meaning":  "Рекомендуемый диапазон относительного радиуса гиба.",
+                                    "conditions":  [
+                                                       "Dₐ ≤ 60 мм; холодная гибка с осевым поджатием или горячая гибка с осевым поджатием (ТВЧ)."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "В оригинале пределы записаны в обратном порядке: «1,7 ≥ R/Dₐ ≥ 1,0». В LaTeX диапазон приведён в возрастающем порядке без изменения смысла."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+                                    "source_clause":  "5.2.4.1",
+                                    "printed_page":  11,
+                                    "pdf_page_index":  10,
+                                    "kind":  "range",
+                                    "expression_original":  "0,8 ≥ R/Dₐ ≥ 0,5",
+                                    "expression_latex":  "0.5\\leq\\frac{R}{D_a}\\leq0.8",
+                                    "meaning":  "Рекомендуемый диапазон относительного радиуса гиба.",
+                                    "conditions":  [
+                                                       "Dₐ ≤ 60 мм; горячая подгибка предварительно согнутых колен."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "В оригинале пределы записаны в обратном порядке: «0,8 ≥ R/Dₐ ≥ 0,5». В LaTeX диапазон приведён в возрастающем порядке."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-3-1-01",
+                                    "source_clause":  "10.3.1",
+                                    "printed_page":  21,
+                                    "pdf_page_index":  20,
+                                    "kind":  "minimum_ratio",
+                                    "expression_original":  "s ≥ 0,1Dₐ",
+                                    "expression_latex":  "s\\geq0.1D_a",
+                                    "meaning":  "Минимальное отношение номинальной толщины стенки к наружному диаметру трубы для указанного способа холодной бездорновой гибки с осевым поджатием.",
+                                    "conditions":  [
+                                                       "Трубы поверхностей нагрева наружным диаметром до 60 мм включительно."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-3-1-02",
+                                    "source_clause":  "10.3.1",
+                                    "printed_page":  21,
+                                    "pdf_page_index":  20,
+                                    "kind":  "range",
+                                    "expression_original":  "1,0 ≤ R/Dₐ ≤ 1,7",
+                                    "expression_latex":  "1.0\\leq\\frac{R}{D_a}\\leq1.7",
+                                    "meaning":  "Диапазон относительного радиуса гиба для указанного способа холодной бездорновой гибки с осевым поджатием.",
+                                    "conditions":  [
+                                                       "Трубы поверхностей нагрева наружным диаметром до 60 мм включительно; радиусы принимаются согласно таблице 10.1."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-3-1-03",
+                                    "source_clause":  "10.3.1",
+                                    "printed_page":  21,
+                                    "pdf_page_index":  20,
+                                    "kind":  "minimum_length",
+                                    "expression_original":  "L ≥ 2Dₐ",
+                                    "expression_latex":  "L\\geq2D_a",
+                                    "meaning":  "Минимальная длина прямого участка между гибами.",
+                                    "conditions":  [
+                                                       "Для труб, указанных в пункте 10.3.1."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-3-2-01",
+                                    "source_clause":  "10.3.2",
+                                    "printed_page":  21,
+                                    "pdf_page_index":  20,
+                                    "kind":  "inequality",
+                                    "expression_original":  "R/Dₐ ≥ 1,7",
+                                    "expression_latex":  "\\frac{R}{D_a}\\geq1.7",
+                                    "meaning":  "Условие, при котором радиусы гибов труб поверхностей нагрева и труб в пределах котла приведены в таблице 10.2.",
+                                    "conditions":  [
+
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-4-4-01",
+                                    "source_clause":  "10.4.4",
+                                    "printed_page":  25,
+                                    "pdf_page_index":  24,
+                                    "kind":  "inequality",
+                                    "expression_original":  "t ≥ 3h",
+                                    "expression_latex":  "t\\geq3h",
+                                    "meaning":  "Минимальный шаг волнистости гиба не должен быть менее трёхкратной величины h.",
+                                    "conditions":  [
+                                                       "Для оценки волнистости гиба; см. рисунок 10.3."
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+                                    "source_clause":  "10.4.1",
+                                    "printed_page":  26,
+                                    "pdf_page_index":  25,
+                                    "kind":  "piecewise_limit",
+                                    "expression_original":  "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ \u003e 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+                                    "expression_latex":  "\\alpha_{\\max}=\\begin{cases}6\\%,\u0026s/D_a\u003e0.08\\ \\land\\ R/D_a\\geq3.5\\\\8\\%,\u0026\\text{в остальных случаях}\\end{cases}",
+                                    "meaning":  "Предельное значение относительной овальности соединительных труб и трубопроводов в пределах котла по таблице 10.4.",
+                                    "conditions":  [
+
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "source_table":  "10.4"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-1-2-01",
+                                    "source_clause":  "11.1.2",
+                                    "printed_page":  28,
+                                    "pdf_page_index":  27,
+                                    "kind":  "minimum_threshold",
+                                    "expression_original":  "Dₛ ≥ 0,9Dₘᵢₙ",
+                                    "expression_latex":  "D_s\\geq0.9D_{\\min}",
+                                    "meaning":  "Диаметр шара для контроля сужения сварного шва на прямых трубах не должен быть менее 0,9 Dₘᵢₙ.",
+                                    "conditions":  [
+
+                                                   ],
+                                    "verification_status":  "visually_checked"
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-1-01",
+                                    "source_clause":  "11.2.1",
+                                    "printed_page":  29,
+                                    "pdf_page_index":  28,
+                                    "kind":  "tolerance_rule",
+                                    "expression_original":  "± IT14/2 и ± IT16/2",
+                                    "expression_latex":  "\\pm\\frac{IT14}{2}\\quad\\text{и}\\quad\\pm\\frac{IT16}{2}",
+                                    "meaning":  "Степени точности для неуказанных предельных отклонений размеров; их применение регламентируется конструктором в технических требованиях чертежей.",
+                                    "conditions":  [
+
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сохранено в разделе соотношений как математическая запись допусков, а не как расчётная формула."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-4-01",
+                                    "source_clause":  "5.2.7.4",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "L₁ ≥ s; при s \u003e 8 мм: L₁ ≥ 100 мм; при s ≤ 8 мм: L₁ ≥ 50 мм",
+                                    "expression_latex":  "L_1\\geq s;\\quad L_1\\geq\\begin{cases}100\\,\\mathrm{mm},\u0026s\u003e8\\,\\mathrm{mm}\\\\50\\,\\mathrm{mm},\u0026s\\leq8\\,\\mathrm{mm}\\end{cases}",
+                                    "meaning":  "Минимальное расстояние между осями соседних несопрягаемых стыковых сварных соединений.",
+                                    "conditions":  [
+                                                       "Расстояние не менее номинальной толщины свариваемых деталей; при s \u003e 8 мм — не менее 100 мм, при s ≤ 8 мм — не менее 50 мм."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Визуально сверено с исходным PDF, стр. 13 и рисунком 5.3."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-4-02",
+                                    "source_clause":  "5.2.7.4",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "L₂, L₃, L₄ ≥ Dₐ при Dₐ ≤ 100 мм, но не менее 50 мм; при Dₐ \u003e 100 мм: L₂, L₃, L₄ ≥ √(Dₐ·s), но не менее 100 мм",
+                                    "expression_latex":  "L_2,L_3,L_4\\geq\\begin{cases}\\max(D_a,50\\,\\mathrm{mm}),\u0026D_a\\leq100\\,\\mathrm{mm}\\\\\\max(\\sqrt{D_as},100\\,\\mathrm{mm}),\u0026D_a\u003e100\\,\\mathrm{mm}\\end{cases}",
+                                    "meaning":  "Минимальные расстояния от начала гиба или наружной поверхности элемента до оси поперечного шва либо начала гиба.",
+                                    "conditions":  [
+                                                       "Для L₂ учесть исключение для приварки крутоизогнутых отводов типа 2 и штампованных отводов."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Обозначения L₂, L₃ и L₄ и условия проверены по странице 13 и рисунку 5.3."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-4-03",
+                                    "source_clause":  "5.2.7.4",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "L₅ ≥ 50 мм; в отдельных случаях, при выполнении условий пункта, L₅ ≥ 20 мм",
+                                    "expression_latex":  "L_5\\geq50\\,\\mathrm{mm};\\quad\\text{в отдельных случаях }L_5\\geq20\\,\\mathrm{mm}",
+                                    "meaning":  "Минимальное расстояние от кромки стойки, опоры или подвески до края сварного стыка.",
+                                    "conditions":  [
+                                                       "Исключение допускается, если это разрешено конструкцией и условиями теплового расширения; расположение стоек должно обеспечивать осмотр стыков с внешней стороны."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Условие проверено по тексту пункта 5.2.7.4 и обозначению L₅ на рисунке 5.3, стр. 13."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-5-01",
+                                    "source_clause":  "5.2.7.5",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "l₁ ≥ 0,9·d",
+                                    "expression_latex":  "l_1\\geq0.9d",
+                                    "meaning":  "Минимальное расстояние от края стыкового сварного шва до центра ближайшего отверстия.",
+                                    "conditions":  [
+                                                       "Применяется при одновременном соблюдении требований пункта 5.2.7.7."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "В пункте и на рисунке 5.4 используется строчная латинская l₁."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-5-02",
+                                    "source_clause":  "5.2.7.5",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "inspection_zone",
+                                    "expression_original":  "Длина участка контроля у отверстия: не менее √(Dₘ·s), но не менее 100 мм в каждую сторону сварного шва",
+                                    "expression_latex":  "\\sqrt{D_m s},\\quad\\text{но не менее }100\\,\\mathrm{mm}\\text{ в каждую сторону сварного шва}",
+                                    "meaning":  "Минимальная протяжённость зоны радиографического или ультразвукового контроля до расточки отверстия.",
+                                    "conditions":  [
+                                                       "Сварное соединение контролируется до расточки отверстия; контрольная зона распространяется в каждую сторону сварного шва."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с подпунктом а) пункта 5.2.7.5, стр. 13; обозначение и числовой минимум сохранены по источнику."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-5-03",
+                                    "source_clause":  "5.2.7.5",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_edge_distance",
+                                    "expression_original":  "Для отверстий в продольном шве: расстояние между кромками ≥ 2√(Dₘ·s)",
+                                    "expression_latex":  "\\text{расстояние между кромками}\\geq2\\sqrt{D_m s}",
+                                    "meaning":  "Минимальное расстояние между кромками отверстий, расположенных в продольном сварном шве.",
+                                    "conditions":  [
+                                                       "Относится к отверстиям, расположенным в продольном шве."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с подпунктом б) пункта 5.2.7.5, стр. 13."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-5-04",
+                                    "source_clause":  "5.2.7.5",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_edge_distance",
+                                    "expression_original":  "Для отверстий в кольцевом (поперечном) шве: расстояние между кромками ≥ √(Dₘ·s)",
+                                    "expression_latex":  "\\text{расстояние между кромками}\\geq\\sqrt{D_m s}",
+                                    "meaning":  "Минимальное расстояние между кромками отверстий, расположенных в кольцевом (поперечном) сварном шве.",
+                                    "conditions":  [
+                                                       "Относится к отверстиям, расположенным в кольцевом (поперечном) шве."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с подпунктом б) пункта 5.2.7.5, стр. 13."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:5-2-7-7-01",
+                                    "source_clause":  "5.2.7.7",
+                                    "printed_page":  13,
+                                    "pdf_page_index":  12,
+                                    "kind":  "minimum_distance",
+                                    "expression_original":  "l₃ ≥ max(3·k₂; 3·sₛ₂)",
+                                    "expression_latex":  "l_3\\geq\\max(3k_2,3s_{s2})",
+                                    "meaning":  "Минимальное расстояние между краем углового сварного шва приварки штуцера или трубы и краем ближайшего стыкового сварного шва.",
+                                    "conditions":  [
+                                                       "Рисунок 5.4 конкретизирует условие как l₃ ≥ max(3·k₂; 3·sₛ₂) при (s₂ \u003e s₁; k₂ \u003e k₁)."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с текстом пункта 5.2.7.7 на стр. 13 и увеличенным изображением рисунка 5.4 на стр. 14. Прежняя запись l₃ ≥ 3·S была недостаточно точной. Экспертное утверждение не выполнялось."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-6-1-01",
+                                    "source_clause":  "11.2.6.1",
+                                    "printed_page":  31,
+                                    "pdf_page_index":  30,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "δ, δ₁: ±5 мм при B₁ ≤ 500 мм; ±0,01·B₁ при B₁ \u003e 500 мм, но не более 20 мм.",
+                                    "expression_latex":  "|\\delta|,|\\delta_1|\\leq\\begin{cases}5\\,\\mathrm{mm},\u0026B_1\\leq500\\,\\mathrm{mm}\\\\\\min(0.01B_1,20\\,\\mathrm{mm}),\u0026B_1\u003e500\\,\\mathrm{mm}\\end{cases}",
+                                    "meaning":  "Допуски отклонения осей труб от номинального расположения в плоскости плаза и от плоскости плаза для труб с одним гибом.",
+                                    "conditions":  [
+                                                       "Для труб с одним гибом; B₁ — размер, сравниваемый с порогом 500 мм согласно пункту 11.2.6.1."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 11.2.6.1 и рисунком 11.7, стр. 31."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-6-2-01",
+                                    "source_clause":  "11.2.6.2",
+                                    "printed_page":  31,
+                                    "pdf_page_index":  30,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "δ: ±5 мм при B₁ ≤ 500 мм; ±0,01 при B₁ \u003e 500 мм, но не более 20 мм.",
+                                    "expression_latex":  "\\delta:\\quad\\pm5\\,\\mathrm{mm}\\ (B_1\\leq500\\,\\mathrm{mm});\\quad\\pm0.01\\ (B_1\u003e500\\,\\mathrm{mm}),\\quad\\text{но не более }20\\,\\mathrm{mm}",
+                                    "meaning":  "Допуск отклонения осей труб от номинального расположения в плоскости плаза для труб с двумя гибами в одной плоскости.",
+                                    "conditions":  [
+                                                       "Для труб с двумя гибами, лежащими в одной плоскости."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "В источнике после ±0,01 множитель и единица измерения не указаны. Запись сохранена буквально; предполагаемый множитель B₁ не добавлялся. Требуется отдельное выяснение возможной редакционной ошибки первоисточника."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-6-2-02",
+                                    "source_clause":  "11.2.6.2",
+                                    "printed_page":  31,
+                                    "pdf_page_index":  30,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "δ₁ ≤ ±0,02(B₁ + R).",
+                                    "expression_latex":  "|\\delta_1|\\leq0.02(B_1+R)",
+                                    "meaning":  "Допуск отклонения плоскости гиба от плоскости плаза для труб с двумя гибами в одной плоскости.",
+                                    "conditions":  [
+                                                       "Для труб с двумя гибами, лежащими в одной плоскости."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 11.2.6.2, стр. 31."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-6-3-01",
+                                    "source_clause":  "11.2.6.3",
+                                    "printed_page":  31,
+                                    "pdf_page_index":  30,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "δ: ±5 мм при m ≤ 500 мм; ±0,01·m при m \u003e 500 мм, но не более 20 мм.",
+                                    "expression_latex":  "|\\delta|\\leq\\begin{cases}5\\,\\mathrm{mm},\u0026m\\leq500\\,\\mathrm{mm}\\\\\\min(0.01m,20\\,\\mathrm{mm}),\u0026m\u003e500\\,\\mathrm{mm}\\end{cases}",
+                                    "meaning":  "Допуск отклонения оси трубы на прямом участке между гибами, плоскости которых развернуты на 90°.",
+                                    "conditions":  [
+                                                       "Для труб с двумя гибами, плоскости которых развернуты на угол 90°."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 11.2.6.3, стр. 31."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-2-6-3-02",
+                                    "source_clause":  "11.2.6.3",
+                                    "printed_page":  31,
+                                    "pdf_page_index":  30,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "δ₂ ≤ ±0,02(B₁ + R).",
+                                    "expression_latex":  "|\\delta_2|\\leq0.02(B_1+R)",
+                                    "meaning":  "Допуск отклонения от перпендикулярности к плоскости плаза конца короткого участка трубы.",
+                                    "conditions":  [
+                                                       "Измерение выполняется на длине 100 мм от торца трубы."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 11.2.6.3, стр. 31."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:11-3-2-2-01",
+                                    "source_clause":  "11.3.2.2",
+                                    "printed_page":  33,
+                                    "pdf_page_index":  32,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "Отклонение высоты пакета: ±4,5·n мм.",
+                                    "expression_latex":  "\\pm4.5n\\,\\mathrm{mm}",
+                                    "meaning":  "Допуск отклонения высоты пакета, собранного из спиральных змеевиков.",
+                                    "conditions":  [
+                                                       "n — число змеевиков в пакете."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 11.3.2.2, стр. 33; печатная запись — ±4,5n мм."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:13-3-4-01",
+                                    "source_clause":  "13.3.4",
+                                    "printed_page":  38,
+                                    "pdf_page_index":  37,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "IT16/2",
+                                    "expression_latex":  "\\frac{IT16}{2}",
+                                    "meaning":  "Предельное отклонение длины коллектора по квалитету IT16, делённое на два.",
+                                    "conditions":  [
+                                                       "Применяется для неуказанных в чертежах предельных отклонений длины коллектора."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 13.3.4, стр. 38."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:20-6-4-01",
+                                    "source_clause":  "20.6.4",
+                                    "printed_page":  79,
+                                    "pdf_page_index":  78,
+                                    "kind":  "weld_acceptance_limit",
+                                    "expression_original":  "0,1·s.",
+                                    "expression_latex":  "0.1s",
+                                    "meaning":  "Допускаемая величина непровара по толщине ребер при автоматической дуговой сварке.",
+                                    "conditions":  [
+                                                       "Продольные стыковые швы, выполненные по вершинам ребер с двух сторон; автоматическая дуговая сварка; s — толщина ребер."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с первым подпунктом пункта 20.6.4, стр. 79."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:20-6-4-02",
+                                    "source_clause":  "20.6.4",
+                                    "printed_page":  79,
+                                    "pdf_page_index":  78,
+                                    "kind":  "weld_acceptance_limit",
+                                    "expression_original":  "0,3·s.",
+                                    "expression_latex":  "0.3s",
+                                    "meaning":  "Допускаемая величина непровара по толщине ребер при ручной дуговой сварке.",
+                                    "conditions":  [
+                                                       "Продольные стыковые швы, выполненные по вершинам ребер с двух сторон; ручная дуговая сварка; s — толщина ребер."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено со вторым подпунктом пункта 20.6.4, стр. 79."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:21-3-1-01",
+                                    "source_clause":  "21.3.1",
+                                    "printed_page":  88,
+                                    "pdf_page_index":  87,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "Отклонение оси участка A ≤ 0,005·A, но не более 30 мм.",
+                                    "expression_latex":  "\\text{отклонение оси участка }A\\leq\\min(0.005A,30\\,\\mathrm{mm})",
+                                    "meaning":  "Допуск отклонения оси участка A блока от оси контрольного чертежа на плазе внутри блока.",
+                                    "conditions":  [
+                                                       "Применяется к блокам труб конфигурации по рисунку 21.16."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 21.3.1 и рисунком 21.16, стр. 88. В тексте пункта отдельные символы δ_A, δ_b и δ_c не введены; запись не приписывает их первоисточнику."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:21-3-1-02",
+                                    "source_clause":  "21.3.1",
+                                    "printed_page":  88,
+                                    "pdf_page_index":  87,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "Отклонение оси участка b ≤ 0,015·b.",
+                                    "expression_latex":  "\\text{отклонение оси участка }b\\leq0.015b",
+                                    "meaning":  "Допуск отклонения оси участка b блока.",
+                                    "conditions":  [
+                                                       "b — расстояние от начала гиба до торца согласно пункту 21.3.1."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 21.3.1 и рисунком 21.16, стр. 88. В тексте пункта отдельные символы δ_A, δ_b и δ_c не введены; запись не приписывает их первоисточнику."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:21-3-1-03",
+                                    "source_clause":  "21.3.1",
+                                    "printed_page":  88,
+                                    "pdf_page_index":  87,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "Отклонение оси участка c ≤ 0,015·c.",
+                                    "expression_latex":  "\\text{отклонение оси участка }c\\leq0.015c",
+                                    "meaning":  "Допуск отклонения оси участка c блока.",
+                                    "conditions":  [
+                                                       "c — расстояние от начала гиба до торца согласно пункту 21.3.1."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 21.3.1 и рисунком 21.16, стр. 88. В тексте пункта отдельные символы δ_A, δ_b и δ_c не введены; запись не приписывает их первоисточнику."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:21-3-2-01",
+                                    "source_clause":  "21.3.2",
+                                    "printed_page":  88,
+                                    "pdf_page_index":  87,
+                                    "kind":  "dimensional_tolerance",
+                                    "expression_original":  "Отклонение осей ≤ 0,01·a для участка a; ≤ 0,01·a₁ для участка a₁.",
+                                    "expression_latex":  "\\text{отклонение на участке }a\\leq0.01a;\\quad\\text{на участке }a_1\\leq0.01a_1",
+                                    "meaning":  "Допуск отклонения осей от проектного положения и выхода из плоскости на торцах блока для каждого прямого участка a и a₁.",
+                                    "conditions":  [
+                                                       "Применяется к прямым участкам a и a₁, прилегающим к гнутому участку или привариваемым к гибу; для труб b и c действует ссылка на пункт 11.2.6.2."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 21.3.2, стр. 88. В тексте отдельные символы отклонений δ_a и δ_a₁ не введены; запись не приписывает их первоисточнику."
+                                },
+                                {
+                                    "id":  "relation:sto-ckti-10-002-2007:21-3-3-01",
+                                    "source_clause":  "21.3.3",
+                                    "printed_page":  89,
+                                    "pdf_page_index":  88,
+                                    "kind":  "angular_tolerance",
+                                    "expression_original":  "β \u003c 30′ для гибов, повернутых в одну сторону; β \u003c 1° для гибов, развернутых в разные стороны.",
+                                    "expression_latex":  "\\beta\u003c30^{\\prime}\\quad\\text{или}\\quad\\beta\u003c1^{\\circ}",
+                                    "meaning":  "Предельный угол выхода из плоскости блока.",
+                                    "conditions":  [
+                                                       "β \u003c 30′ для гибов, повернутых в одну сторону; β \u003c 1° для гибов, развернутых в разные стороны."
+                                                   ],
+                                    "verification_status":  "visually_checked",
+                                    "transcription_note":  "Сверено с пунктом 21.3.3 и рисунком 21.17, стр. 89."
+                                }
+                            ]
+}

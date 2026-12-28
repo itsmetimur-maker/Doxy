@@ -1,0 +1,227 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T13.1",
+    "number": "13.1",
+    "title": "Отклонение от прямолинейности коллектора",
+    "section": "13.3",
+    "source_clause": "13.3.2",
+    "row_count": 4,
+    "column_count": 3,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Толщина стенки s, мм",
+            "segments": [
+              {
+                "text": "Толщина стенки ",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Отклонение от прямолинейности оси на длине 1 м",
+            "segments": [
+              {
+                "text": "Отклонение от прямолинейности оси на длине 1 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Отклонение от прямолинейности оси f",
+            "segments": [
+              {
+                "text": "Отклонение от прямолинейности оси ",
+                "marks": {}
+              },
+              {
+                "text": "f",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "До 20",
+            "segments": [
+              {
+                "text": "До 20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "≤15\n",
+            "segments": [
+              {
+                "text": "≤15\n",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "15",
+                  "segments": [
+                    {
+                      "text": "15",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "15",
+                  "segments": [
+                    {
+                      "text": "15",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 2,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "15",
+                  "segments": [
+                    {
+                      "text": "15",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Свыше 20 до 30",
+            "segments": [
+              {
+                "text": "Свыше 20 до 30",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Свыше 30",
+            "segments": [
+              {
+                "text": "Свыше 30",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "6",
+            "segments": [
+              {
+                "text": "6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

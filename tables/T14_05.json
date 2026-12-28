@@ -1,0 +1,1299 @@
+{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T14.5",
+    "number": "14.5",
+    "title": "Основные размеры пакетов конвективных поверхностей нагрева (рекомендуемые)",
+    "section": "14",
+    "source_clause": "14.6.2",
+    "row_count": 9,
+    "column_count": 16,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Наименование поверхности",
+            "segments": [
+              {
+                "text": "Наименование поверхности",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Da",
+            "segments": [
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "a",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "t1",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "R1",
+            "segments": [
+              {
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "R2",
+            "segments": [
+              {
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "b1",
+            "segments": [
+              {
+                "text": "b",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "b2",
+            "segments": [
+              {
+                "text": "b",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "B",
+            "segments": [
+              {
+                "text": "B",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "ΔB",
+            "segments": [
+              {
+                "text": "Δ",
+                "marks": {}
+              },
+              {
+                "text": "B",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "C",
+            "segments": [
+              {
+                "text": "C",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "ΔC",
+            "segments": [
+              {
+                "text": "Δ",
+                "marks": {}
+              },
+              {
+                "text": "C",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "t3",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Δt",
+            "segments": [
+              {
+                "text": "Δ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "L",
+            "segments": [
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "ΔL",
+            "segments": [
+              {
+                "text": "Δ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "оребренные\nтрубы",
+            "segments": [
+              {
+                "text": "оребренные\nтрубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "t1 = t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " = ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28",
+            "segments": [
+              {
+                "text": "28",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "90",
+            "segments": [
+              {
+                "text": "90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45",
+            "segments": [
+              {
+                "text": "45",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2–3",
+            "segments": [
+              {
+                "text": "2–3",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "2–3",
+            "segments": [
+              {
+                "text": "2–3",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "90",
+            "segments": [
+              {
+                "text": "90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+0,2\n−0,8",
+            "segments": [
+              {
+                "text": "+0,2\n−0,8",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "±2",
+            "segments": [
+              {
+                "text": "±2",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "10\n20",
+            "segments": [
+              {
+                "text": "10\n20",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "±2",
+            "segments": [
+              {
+                "text": "±2",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "175",
+            "segments": [
+              {
+                "text": "175",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+2,0\n−1,0",
+            "segments": [
+              {
+                "text": "+2,0\n−1,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 ≠ t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " ≠ ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "90",
+            "segments": [
+              {
+                "text": "90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45",
+            "segments": [
+              {
+                "text": "45",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "135",
+            "segments": [
+              {
+                "text": "135",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "66",
+            "segments": [
+              {
+                "text": "66",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "140",
+            "segments": [
+              {
+                "text": "140",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "—",
+                  "segments": [
+                    {
+                      "text": "—",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 2,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "—",
+                  "segments": [
+                    {
+                      "text": "—",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 = t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " = ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "94",
+            "segments": [
+              {
+                "text": "94",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "47",
+            "segments": [
+              {
+                "text": "47",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "94",
+            "segments": [
+              {
+                "text": "94",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "183",
+            "segments": [
+              {
+                "text": "183",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 ≠ t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " ≠ ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "94",
+            "segments": [
+              {
+                "text": "94",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "47",
+            "segments": [
+              {
+                "text": "47",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "141",
+            "segments": [
+              {
+                "text": "141",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "144",
+            "segments": [
+              {
+                "text": "144",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "гладкие\nтрубы",
+            "segments": [
+              {
+                "text": "гладкие\nтрубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "t1 = t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " = ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28",
+            "segments": [
+              {
+                "text": "28",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "90",
+            "segments": [
+              {
+                "text": "90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45",
+            "segments": [
+              {
+                "text": "45",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "42",
+            "segments": [
+              {
+                "text": "42",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "±2",
+            "segments": [
+              {
+                "text": "±2",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "10\n20",
+            "segments": [
+              {
+                "text": "10\n20",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "±2",
+            "segments": [
+              {
+                "text": "±2",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "data",
+            "text": "175",
+            "segments": [
+              {
+                "text": "175",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+2,0\n−1,0",
+            "segments": [
+              {
+                "text": "+2,0\n−1,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 ≠ t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " ≠ ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "90",
+            "segments": [
+              {
+                "text": "90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45",
+            "segments": [
+              {
+                "text": "45",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "135",
+            "segments": [
+              {
+                "text": "135",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "140",
+            "segments": [
+              {
+                "text": "140",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "—",
+                  "segments": [
+                    {
+                      "text": "—",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 2,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "—",
+                  "segments": [
+                    {
+                      "text": "—",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 = t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " = ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "94",
+            "segments": [
+              {
+                "text": "94",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "47",
+            "segments": [
+              {
+                "text": "47",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "183",
+            "segments": [
+              {
+                "text": "183",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "t1 ≠ t2",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " ≠ ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "94",
+            "segments": [
+              {
+                "text": "94",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "47",
+            "segments": [
+              {
+                "text": "47",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "141",
+            "segments": [
+              {
+                "text": "141",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "144",
+            "segments": [
+              {
+                "text": "144",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "В миллиметрах. (Измененная редакция, Изм. № 1)",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

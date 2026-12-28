@@ -1,0 +1,633 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T12.1",
+    "number": "12.1",
+    "title": "Максимально допустимое смещение кромок в стыковых соединениях",
+    "section": "12",
+    "source_clause": "12.6.1",
+    "row_count": 10,
+    "column_count": 4,
+    "header_row_count": 3,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Номинальная толщина стенки соединяемых элементов (деталей) s, мм",
+            "segments": [
+              {
+                "text": "Номинальная толщина стенки соединяемых элементов (деталей) ",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "header",
+            "text": "Максимально допустимое смещение (несовпадение) кромок в\nстыковых соединениях, мм",
+            "segments": [
+              {
+                "text": "Максимально допустимое смещение (несовпадение) кромок в\nстыковых соединениях, мм",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "продольных, меридиональных, хордовых и круговых на всех элементах, а также кольцевых приварки днищ",
+            "segments": [
+              {
+                "text": "продольных, меридиональных, хордовых и круговых на всех элементах, а также кольцевых приварки днищ",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "поперечных кольцевых",
+            "segments": [
+              {
+                "text": "поперечных кольцевых",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "на трубных и конических элементах",
+            "segments": [
+              {
+                "text": "на трубных и конических элементах",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "на цилиндрических элементах из листа или поковок",
+            "segments": [
+              {
+                "text": "на цилиндрических элементах из листа или поковок",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "от 0 до 5 вкл.",
+            "segments": [
+              {
+                "text": "от 0 до 5 вкл.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,20s",
+            "segments": [
+              {
+                "text": "0,20",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,20s",
+            "segments": [
+              {
+                "text": "0,20",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,25s",
+            "segments": [
+              {
+                "text": "0,25",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 5 до 10 вкл.",
+            "segments": [
+              {
+                "text": "свыше 5 до 10 вкл.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,10s + 0,5",
+            "segments": [
+              {
+                "text": "0,10",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 0,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,10s + 0,5",
+            "segments": [
+              {
+                "text": "0,10",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 0,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,25s",
+            "segments": [
+              {
+                "text": "0,25",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 10 до 25 вкл.",
+            "segments": [
+              {
+                "text": "свыше 10 до 25 вкл.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,10s + 0,5",
+            "segments": [
+              {
+                "text": "0,10",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 0,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,10s + 0,5",
+            "segments": [
+              {
+                "text": "0,10",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 0,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,10s + 1,5",
+            "segments": [
+              {
+                "text": "0,10",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 1,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 25 до 50 вкл.",
+            "segments": [
+              {
+                "text": "свыше 25 до 50 вкл.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3 (0,04s + 2,0)*",
+            "segments": [
+              {
+                "text": "3 (0,04",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 2,0)*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,06s + 1,5",
+            "segments": [
+              {
+                "text": "0,06",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 1,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,06s + 2,5",
+            "segments": [
+              {
+                "text": "0,06",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 2,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 50 до 100 вкл.",
+            "segments": [
+              {
+                "text": "свыше 50 до 100 вкл.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,04s + 1,0 (0,02s + 3,0)*",
+            "segments": [
+              {
+                "text": "0,04",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 1,0 (0,02",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 3,0)*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,03s + 3,0",
+            "segments": [
+              {
+                "text": "0,03",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 3,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,04s + 3,5",
+            "segments": [
+              {
+                "text": "0,04",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 3,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 100",
+            "segments": [
+              {
+                "text": "свыше 100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,01s + 4,0, не более 6,0",
+            "segments": [
+              {
+                "text": "0,01",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 4,0, не более 6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,015s + 4,5, но не более 7,5",
+            "segments": [
+              {
+                "text": "0,015",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 4,5, но не более 7,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,025s + 5,0, но не более 10",
+            "segments": [
+              {
+                "text": "0,025",
+                "marks": {}
+              },
+              {
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " + 5,0, но не более 10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "* 3начения, приведенные в скобках, могут быть допущены только в случаях,\nуказанных в рабочих чертежах\nПримечание. В стыковых сварных соединениях, выполняемых электродуговой сваркой\nс двух сторон, а также электрошлаковой сваркой, указанное смещение кромок не\nдолжно быть превышено ни с наружной, ни с внутренней стороны шва.",
+            "segments": [
+              {
+                "text": "* 3начения, приведенные в скобках, могут быть допущены только в случаях,\nуказанных в рабочих чертежах\nПримечание. В стыковых сварных соединениях, выполняемых электродуговой сваркой\nс двух сторон, а также электрошлаковой сваркой, указанное смещение кромок не\nдолжно быть превышено ни с наружной, ни с внутренней стороны шва.",
+                "marks": {}
+              }
+            ],
+            "colspan": 4,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 4,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 2,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 3,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "notes": "[object Object]",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

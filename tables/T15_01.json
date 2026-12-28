@@ -1,0 +1,418 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T15.1",
+    "number": "15.1",
+    "title": "Марки стали шипов и плотность шипования экранов",
+    "section": "15",
+    "source_clause": "15.2.1",
+    "row_count": 8,
+    "column_count": 4,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Типы топок котлов",
+            "segments": [
+              {
+                "text": "Типы топок котлов",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Номинальное давление пара в котле, МПа",
+            "segments": [
+              {
+                "text": "Номинальное давление пара в котле, МПа",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Марка стали шипа",
+            "segments": [
+              {
+                "text": "Марка стали шипа",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Плотность шипования fш, %",
+            "segments": [
+              {
+                "text": "Плотность шипования ",
+                "marks": {}
+              },
+              {
+                "text": "f",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "ш",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ", %",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Топки с твердым шлакоудалением",
+            "segments": [
+              {
+                "text": "Топки с твердым шлакоудалением",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "вне зависимости от параметров пара",
+            "segments": [
+              {
+                "text": "вне зависимости от параметров пара",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10, 20",
+            "segments": [
+              {
+                "text": "10, 20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "15–20",
+            "segments": [
+              {
+                "text": "15–20",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+            "segments": [
+              {
+                "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4,0",
+            "segments": [
+              {
+                "text": "4,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10, 20",
+            "segments": [
+              {
+                "text": "10, 20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+            "segments": [
+              {
+                "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10,0; 14,0",
+            "segments": [
+              {
+                "text": "10,0; 14,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 03Х8СЮЦ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 03Х8СЮЦ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+            "segments": [
+              {
+                "text": "С жидким шлакоудалением: открытые и полуоткрытые",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,5",
+            "segments": [
+              {
+                "text": "25,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 03Х8СЮЦ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 03Х8СЮЦ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Высокофорсированные",
+            "segments": [
+              {
+                "text": "Высокофорсированные",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4,0",
+            "segments": [
+              {
+                "text": "4,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ",
+            "segments": [
+              {
+                "text": "12Х1МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Высокофорсированные",
+            "segments": [
+              {
+                "text": "Высокофорсированные",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10,0; 14,0",
+            "segments": [
+              {
+                "text": "10,0; 14,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 03Х8СЮЦ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 03Х8СЮЦ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30",
+            "segments": [
+              {
+                "text": "30",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Высокофорсированные",
+            "segments": [
+              {
+                "text": "Высокофорсированные",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,5",
+            "segments": [
+              {
+                "text": "25,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 03Х8СЮЦ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 03Х8СЮЦ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "более 30",
+            "segments": [
+              {
+                "text": "более 30",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

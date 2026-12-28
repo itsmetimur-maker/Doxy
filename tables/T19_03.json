@@ -1,0 +1,779 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T19.3",
+    "number": "19.3",
+    "title": "Режимы термообработки после горячего формоизменения",
+    "section": "19",
+    "source_clause": "19.4.2",
+    "row_count": 16,
+    "column_count": 5,
+    "header_row_count": 3,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Марка стали",
+            "segments": [
+              {
+                "text": "Марка стали",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "header",
+            "text": "Параметры термообработки",
+            "segments": [
+              {
+                "text": "Параметры термообработки",
+                "marks": {}
+              }
+            ],
+            "colspan": 4
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Нормализация",
+            "segments": [
+              {
+                "text": "Нормализация",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Отпуск",
+            "segments": [
+              {
+                "text": "Отпуск",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Температура, °С",
+            "segments": [
+              {
+                "text": "Температура, °С",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Минимальная продолжительность, ч",
+            "segments": [
+              {
+                "text": "Минимальная продолжительность, ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Температура, °С",
+            "segments": [
+              {
+                "text": "Температура, °С",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Минимальная продолжительность, ч",
+            "segments": [
+              {
+                "text": "Минимальная продолжительность, ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "20, 20ПВ",
+            "segments": [
+              {
+                "text": "20, 20ПВ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "920–950",
+            "segments": [
+              {
+                "text": "920–950",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,5 мин на 1 мм номинальной толщины стенки, но не менее 30 мин",
+            "segments": [
+              {
+                "text": "0,5 мин на 1 мм номинальной толщины стенки, но не менее 30 мин",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "см. примечание",
+            "segments": [
+              {
+                "text": "см. примечание",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "15ГС",
+            "segments": [
+              {
+                "text": "15ГС",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "900–930",
+            "segments": [
+              {
+                "text": "900–930",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "650–680",
+            "segments": [
+              {
+                "text": "650–680",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12МХ, 15ХМ",
+            "segments": [
+              {
+                "text": "12МХ, 15ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "930–960",
+            "segments": [
+              {
+                "text": "930–960",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,75–1,00 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+            "segments": [
+              {
+                "text": "0,75–1,00 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "data",
+            "text": "680–730",
+            "segments": [
+              {
+                "text": "680–730",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 30 мин",
+            "segments": [
+              {
+                "text": "не менее 30 мин",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х1МФ",
+            "segments": [
+              {
+                "text": "12Х1МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "950–980",
+            "segments": [
+              {
+                "text": "950–980",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "720–750",
+            "segments": [
+              {
+                "text": "720–750",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 1 ч",
+            "segments": [
+              {
+                "text": "не менее 1 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "15Х1М1Ф",
+            "segments": [
+              {
+                "text": "15Х1М1Ф",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "970–1000",
+            "segments": [
+              {
+                "text": "970–1000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "730–760",
+            "segments": [
+              {
+                "text": "730–760",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 5 ч",
+            "segments": [
+              {
+                "text": "не менее 5 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х2МФСР",
+            "segments": [
+              {
+                "text": "12Х2МФСР",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "950–980",
+            "segments": [
+              {
+                "text": "950–980",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 2 ч",
+            "segments": [
+              {
+                "text": "не менее 2 ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "750–780",
+            "segments": [
+              {
+                "text": "750–780",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 2 ч",
+            "segments": [
+              {
+                "text": "не менее 2 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х9МФБ-Ш, 10Х9МФБ",
+            "segments": [
+              {
+                "text": "10Х9МФБ-Ш, 10Х9МФБ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1030–1050",
+            "segments": [
+              {
+                "text": "1030–1050",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 0,5 ч",
+            "segments": [
+              {
+                "text": "не менее 0,5 ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "730–760",
+            "segments": [
+              {
+                "text": "730–760",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 3 ч",
+            "segments": [
+              {
+                "text": "не менее 3 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х11В2МФ",
+            "segments": [
+              {
+                "text": "12Х11В2МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1020–1050",
+            "segments": [
+              {
+                "text": "1020–1050",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 3 ч",
+            "segments": [
+              {
+                "text": "не менее 3 ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "750–780",
+            "segments": [
+              {
+                "text": "750–780",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 3 ч",
+            "segments": [
+              {
+                "text": "не менее 3 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "13CrMo4-5, 10CrMo9-10",
+            "segments": [
+              {
+                "text": "13CrMo4-5, 10CrMo9-10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "950–980",
+            "segments": [
+              {
+                "text": "950–980",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+            "segments": [
+              {
+                "text": "1 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "700–730",
+            "segments": [
+              {
+                "text": "700–730",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее 1 ч",
+            "segments": [
+              {
+                "text": "не менее 1 ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х18Н12Т",
+            "segments": [
+              {
+                "text": "12Х18Н12Т",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "Аустенизация",
+            "segments": [
+              {
+                "text": "Аустенизация",
+                "marks": {}
+              }
+            ],
+            "colspan": 2,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 2,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "Аустенизация",
+                  "segments": [
+                    {
+                      "text": "Аустенизация",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "1100–1200",
+            "segments": [
+              {
+                "text": "1100–1200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+            "segments": [
+              {
+                "text": "2 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2,
+            "merge_backup": {
+              "version": 1,
+              "rows": 2,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "2 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+                  "segments": [
+                    {
+                      "text": "2 мин на 1 мм номинальной толщины стенки, но не менее 1 ч",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+            "segments": [
+              {
+                "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1060–1080",
+            "segments": [
+              {
+                "text": "1060–1080",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Примечание - Необходимость отпуска сталей марок 20, 20ПВ, 15ГС устанавливается технологическим процессом предприятия-изготовителя.",
+            "segments": [
+              {
+                "text": "Примечание - Необходимость отпуска сталей марок 20, 20ПВ, 15ГС устанавливается технологическим процессом предприятия-изготовителя.",
+                "marks": {}
+              }
+            ],
+            "colspan": 5
+          }
+        ]
+      }
+    ],
+    "notes": "Примечание - Необходимость отпуска сталей марок 20, 20ПВ, 15ГС устанавливается технологическим процессом предприятия-изготовителя.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

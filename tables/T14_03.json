@@ -1,0 +1,658 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T14.3",
+    "number": "14.3",
+    "title": "Радиусы гибов и размеры прямых участков оребренных труб панелей (рекомендуемая)",
+    "section": "14",
+    "source_clause": "14.3.1",
+    "row_count": 14,
+    "column_count": 4,
+    "header_row_count": 2,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Номинальный наружный диаметр трубы, мм",
+            "segments": [
+              {
+                "text": "Номинальный наружный диаметр трубы, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Номинальный радиус гиба R, мм",
+            "segments": [
+              {
+                "text": "Номинальный радиус гиба R, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Минимальный размер прямых участков, мм",
+            "segments": [
+              {
+                "text": "Минимальный размер прямых участков, мм",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "A",
+            "segments": [
+              {
+                "text": "A",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Б",
+            "segments": [
+              {
+                "text": "Б",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32*",
+            "segments": [
+              {
+                "text": "32*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "130",
+            "segments": [
+              {
+                "text": "130",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "500",
+            "segments": [
+              {
+                "text": "500",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32**",
+            "segments": [
+              {
+                "text": "32**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "335",
+            "segments": [
+              {
+                "text": "335",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "400",
+            "segments": [
+              {
+                "text": "400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "500",
+            "segments": [
+              {
+                "text": "500",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38*",
+            "segments": [
+              {
+                "text": "38*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38**",
+            "segments": [
+              {
+                "text": "38**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "300",
+            "segments": [
+              {
+                "text": "300",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "42*",
+            "segments": [
+              {
+                "text": "42*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "210",
+            "segments": [
+              {
+                "text": "210",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "42**",
+            "segments": [
+              {
+                "text": "42**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "340",
+            "segments": [
+              {
+                "text": "340",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50**",
+            "segments": [
+              {
+                "text": "50**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "325",
+            "segments": [
+              {
+                "text": "325",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "500",
+            "segments": [
+              {
+                "text": "500",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57**",
+            "segments": [
+              {
+                "text": "57**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "325",
+            "segments": [
+              {
+                "text": "325",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60*",
+            "segments": [
+              {
+                "text": "60*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "270",
+            "segments": [
+              {
+                "text": "270",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60**",
+            "segments": [
+              {
+                "text": "60**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "320",
+            "segments": [
+              {
+                "text": "320",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "76**",
+            "segments": [
+              {
+                "text": "76**",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "350",
+            "segments": [
+              {
+                "text": "350",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "550",
+            "segments": [
+              {
+                "text": "550",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "* Только для гибки отдельных труб.\n** Для гибки панелей.\nПримечание — Участки A и Б — согласно рисунку 10.1.",
+            "segments": [
+              {
+                "text": "* Только для гибки отдельных труб.\n** Для гибки панелей.\nПримечание — Участки A и Б — согласно рисунку 10.1.",
+                "marks": {}
+              }
+            ],
+            "colspan": 4,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 4,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 2,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 3,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "notes": "* Только для гибки отдельных труб.\n** Для гибки панелей.\nПримечание — Участки A и Б — согласно рисунку 10.1.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

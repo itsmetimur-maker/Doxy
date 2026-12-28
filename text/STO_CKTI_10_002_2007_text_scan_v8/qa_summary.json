@@ -1,0 +1,83 @@
+{
+  "pdf_page_count": 103,
+  "text_block_count": 1111,
+  "active_table_caption_markers": 59,
+  "expected_active_table_objects": 59,
+  "figure_caption_markers": 71,
+  "expected_figures": 71,
+  "standalone_formula_markers": 3,
+  "standalone_relation_markers": 2,
+  "inline_reference_counts": {
+    "TABLE": 74,
+    "FIGURE": 87,
+    "FORMULA": 1,
+    "RELATION": 1
+  },
+  "active_table_captions_left_as_text": [],
+  "figure_captions_left_as_text": [],
+  "table_fragments": 78,
+  "table_fragments_assigned": 78,
+  "figure_regions": 78,
+  "figure_regions_assigned": 78,
+  "excluded_tables_preserved": [
+    "15.2",
+    "17.4",
+    "6.4"
+  ],
+  "inline_object_markers": 31,
+  "residual_empty_math_artifacts": 0,
+  "formula_expression_images_replaced": true,
+  "review_status": "machine_extracted_with_targeted_visual_reconstruction; pending object-registry review and full expert proofreading",
+  "pending_registry_relations": 22,
+  "active_table_objects": 59,
+  "remaining_dangling_math_fragments": [
+    "18.2.1: исходный текст содержит формулировку «в объеме не менее, указанному в таблице 18.1»; дополнительное числовое значение в этом месте визуально не обнаружено. Требуется экспертное решение о качестве исходного текста."
+  ],
+  "unlinked_table_refs": [],
+  "unlinked_figure_refs": [],
+  "object_marker_counts": {
+    "TABLE": 59,
+    "FIGURE": 71,
+    "FORMULA": 15,
+    "RELATION": 34
+  },
+  "unresolved_math_image_fragments": [],
+  "status": "machine_extracted_with_targeted_visual_reconstruction; pending canonical registry review, figure asset extraction, and full expert proofreading",
+  "pending_registry_relation_ids": [
+    "relation:sto-ckti-10-002-2007:5-2-7-4-01",
+    "relation:sto-ckti-10-002-2007:5-2-7-4-02",
+    "relation:sto-ckti-10-002-2007:5-2-7-4-03",
+    "relation:sto-ckti-10-002-2007:5-2-7-5-01",
+    "relation:sto-ckti-10-002-2007:5-2-7-5-02",
+    "relation:sto-ckti-10-002-2007:5-2-7-5-03",
+    "relation:sto-ckti-10-002-2007:5-2-7-5-04",
+    "relation:sto-ckti-10-002-2007:5-2-7-7-01",
+    "relation:sto-ckti-10-002-2007:11-2-6-1-01",
+    "relation:sto-ckti-10-002-2007:11-2-6-2-01",
+    "relation:sto-ckti-10-002-2007:11-2-6-2-02",
+    "relation:sto-ckti-10-002-2007:11-2-6-3-01",
+    "relation:sto-ckti-10-002-2007:11-2-6-3-02",
+    "relation:sto-ckti-10-002-2007:11-3-2-2-01",
+    "relation:sto-ckti-10-002-2007:20-6-4-01",
+    "relation:sto-ckti-10-002-2007:20-6-4-02",
+    "relation:sto-ckti-10-002-2007:13-3-4-01",
+    "relation:sto-ckti-10-002-2007:21-3-1-01",
+    "relation:sto-ckti-10-002-2007:21-3-1-02",
+    "relation:sto-ckti-10-002-2007:21-3-1-03",
+    "relation:sto-ckti-10-002-2007:21-3-2-01",
+    "relation:sto-ckti-10-002-2007:21-3-3-01"
+  ],
+  "targeted_visual_reconstruction_pages": [
+    13,
+    31,
+    33,
+    38,
+    56,
+    79,
+    88,
+    89
+  ],
+  "source_page_markers": 103,
+  "source_page_markers_unique": 103,
+  "source_pages_without_text_blocks_or_only_object_regions": []
+}

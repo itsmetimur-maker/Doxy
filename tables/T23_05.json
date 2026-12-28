@@ -1,0 +1,237 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T23.5",
+    "number": "23.5",
+    "title": "Допустимое смещение шипов и глубина местных подрезов и выемок",
+    "section": "23",
+    "source_clause": "23.8.10–23.8.11",
+    "row_count": 7,
+    "column_count": 3,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Номинальная толщина стенки трубы, мм",
+            "segments": [
+              {
+                "text": "Номинальная толщина стенки трубы, мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Максимально допустимое смещение шипов от их номинального положения, мм",
+            "segments": [
+              {
+                "text": "Максимально допустимое смещение шипов от их номинального положения, мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Максимально допустимая глубина местных подрезов, выемок при суммарной протяженности не более 20% периметра сварного соединения",
+            "segments": [
+              {
+                "text": "Максимально допустимая глубина местных подрезов, выемок при суммарной протяженности не более 20% периметра сварного соединения",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "4,0",
+            "segments": [
+              {
+                "text": "4,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,7",
+            "segments": [
+              {
+                "text": "0,7",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Не более 0,5 при общей протяженности подреза трубы вокруг шипа не более 20% периметра шипа",
+            "segments": [
+              {
+                "text": "Не более 0,5 при общей протяженности подреза трубы вокруг шипа не более 20% периметра шипа",
+                "marks": {}
+              }
+            ],
+            "rowspan": 6
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "4,5–5,0",
+            "segments": [
+              {
+                "text": "4,5–5,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,8",
+            "segments": [
+              {
+                "text": "0,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "5,5–6,0",
+            "segments": [
+              {
+                "text": "5,5–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "0,9",
+            "segments": [
+              {
+                "text": "0,9",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "6,5",
+            "segments": [
+              {
+                "text": "6,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1,0",
+            "segments": [
+              {
+                "text": "1,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "7,0–7,5",
+            "segments": [
+              {
+                "text": "7,0–7,5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1,1",
+            "segments": [
+              {
+                "text": "1,1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "8,0",
+            "segments": [
+              {
+                "text": "8,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1,2",
+            "segments": [
+              {
+                "text": "1,2",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "Измененная редакция, Изм. № 1.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

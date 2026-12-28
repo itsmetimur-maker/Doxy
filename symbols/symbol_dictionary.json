@@ -1,0 +1,1199 @@
+{
+  "schema": "ntd.symbol-dictionary.v1",
+  "schema_version": 1,
+  "document": {
+    "id": "doc:sto-ckti-10-002-2007",
+    "designation": "СТО ЦКТИ 10.002-2007",
+    "title": "Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и коллекторы стационарных котлов. Общие технические требования к изготовлению"
+  },
+  "edition": {
+    "id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "kind": "compiled_text",
+    "label": "Текстовая компиляция СТО с изменениями № 1–5 (загруженный PDF)",
+    "included_changes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validity_status": "not_verified",
+    "source": {
+      "type": "user_uploaded_pdf",
+      "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+      "page_count": 103,
+      "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+      "edition_statement": "В колонтитуле страниц указано «с Изменениями N 1-5». В предисловии указано: переиздан в 2011 году с изменениями N 1 и N 2; изменения N 3, 4, 5 внесены изготовителем базы данных. Статус действия документа отдельно не проверялся."
+    },
+    "scope_warning": "Реестр составлен по загруженному PDF с изменениями № 1–5. Изменение № 6 в этом файле не указано и в реестр не включено. Действие документа на текущую дату не подтверждалось."
+  },
+  "source": {
+    "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+    "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+    "pdf_page_count": 103,
+    "cover_statement": "Изменения № 1–5",
+    "preface_statement": "Переиздание 2011 года с изменениями № 1 и 2; изменения № 3, 4, 5 внесены изготовителем базы данных.",
+    "validity_status": "not_verified"
+  },
+  "definition_tables": [
+    {
+      "table": "3.1",
+      "clause": "3.3",
+      "printed_pages": [
+        7,
+        8
+      ],
+      "note": "Измененная редакция, Изм. № 1",
+      "entry_count": 28
+    },
+    {
+      "table": "3.2",
+      "clause": "3.4",
+      "printed_pages": [
+        8,
+        9
+      ],
+      "note": "Условные обозначения допусков форм по ГОСТ 2.308",
+      "entry_count": 6
+    }
+  ],
+  "symbols": [
+    {
+      "id": "symbol:sto-ckti-10-002-2007:p",
+      "notation": "p",
+      "latex": "p",
+      "meaning": "Рабочее давление",
+      "unit": "МПа",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "note": null
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:p_h",
+      "notation": "p_h",
+      "latex": "p_h",
+      "meaning": "Значение пробного давления при гидравлическом испытании",
+      "unit": "МПа",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:D_a",
+      "notation": "Dₐ",
+      "latex": "D_a",
+      "meaning": "Наружный диаметр коллектора, трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:D",
+      "notation": "D",
+      "latex": "D",
+      "meaning": "Внутренний диаметр коллектора, трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:D_a_max",
+      "notation": "Dₐmax",
+      "latex": "D_{a\\max}",
+      "meaning": "Наибольший наружный диаметр, измеренный в одном сечении",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:D_a_min",
+      "notation": "Dₐmin",
+      "latex": "D_{a\\min}",
+      "meaning": "Наименьший наружный диаметр, измеренный в одном сечении",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:D_s",
+      "notation": "Dₛ",
+      "latex": "D_s",
+      "meaning": "Диаметр контрольного шара",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:d",
+      "notation": "d",
+      "latex": "d",
+      "meaning": "Диаметры отверстий",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:d_1",
+      "notation": "d₁",
+      "latex": "d_1",
+      "meaning": "Диаметры отверстий",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:d_2",
+      "notation": "d₂",
+      "latex": "d_2",
+      "meaning": "Диаметры отверстий",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:d_as",
+      "notation": "dₐₛ",
+      "latex": "d_{as}",
+      "meaning": "Наружный диаметр штуцера",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:d_s",
+      "notation": "dₛ",
+      "latex": "d_s",
+      "meaning": "Внутренний диаметр штуцера",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:l_1",
+      "notation": "l₁",
+      "latex": "l_1",
+      "meaning": "Расстояние между краем стыкового сварного шва обечайки, днища и центром ближайшего к нему отверстия",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:l_3",
+      "notation": "l₃",
+      "latex": "l_3",
+      "meaning": "Расстояние между краем углового сварного шва приварки штуцера и краем ближайшего стыкового сварного шва обечайки, днища",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:l_R",
+      "notation": "lᵣ",
+      "latex": "l_R",
+      "meaning": "Расстояние между центрами двух соседних отверстий в окружном направлении",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:L_1",
+      "notation": "L₁",
+      "latex": "L_1",
+      "meaning": "Расстояние между осями соседних стыковых сварных швов",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:L_2",
+      "notation": "L₂",
+      "latex": "L_2",
+      "meaning": "Расстояние от начала гиба до оси поперечного сварного шва",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:L_3",
+      "notation": "L₃",
+      "latex": "L_3",
+      "meaning": "Расстояние от наружной поверхности элемента до оси поперечного шва",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:R",
+      "notation": "R",
+      "latex": "R",
+      "meaning": "Радиус гиба трубы по нейтральной образующей",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:t_e",
+      "notation": "tэ",
+      "latex": "t_э",
+      "meaning": "Шаг труб в экране",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:n",
+      "notation": "n",
+      "latex": "n",
+      "meaning": "Количество продольных рядов шипов на 1 м трубы",
+      "unit": "шт.",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:m",
+      "notation": "m",
+      "latex": "m",
+      "meaning": "Количество шипов на 1 м² экрана",
+      "unit": "шт.",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:f_sh",
+      "notation": "fш",
+      "latex": "f_{\\text{ш}}",
+      "meaning": "Плотность шипования экрана",
+      "unit": "%",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:delta_Da_minus",
+      "notation": "Δ(Dₐ₋)",
+      "latex": "\\Delta(D_{a-})",
+      "meaning": "Минусовой допуск на наружный диаметр трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:delta_s_plus",
+      "notation": "Δ(s₊)",
+      "latex": "\\Delta(s_+)",
+      "meaning": "Плюсовой допуск на толщину стенки трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:b",
+      "notation": "b",
+      "latex": "b",
+      "meaning": "Утонение стенки трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:s_1",
+      "notation": "s₁",
+      "latex": "s_1",
+      "meaning": "Толщина стенки трубы",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:s_s",
+      "notation": "sₛ",
+      "latex": "s_s",
+      "meaning": "Толщина стенки штуцера",
+      "unit": "мм",
+      "category": "physical_parameter",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.3",
+        "table": "3.1",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "note": "Таблица 3.1 имеет отметку «Измененная редакция, Изм. N 1»."
+      },
+      "aliases": [],
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-straightness",
+      "notation": null,
+      "latex": null,
+      "meaning": "Допуск прямолинейности",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-circularity",
+      "notation": null,
+      "latex": null,
+      "meaning": "Допуск круглости",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-perpendicularity",
+      "notation": null,
+      "latex": null,
+      "meaning": "Допуск перпендикулярности",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-coaxiality",
+      "notation": null,
+      "latex": null,
+      "meaning": "Допуск соосности",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-flatness",
+      "notation": null,
+      "latex": null,
+      "meaning": "Допуск плоскостности",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:gdt-position",
+      "notation": null,
+      "latex": null,
+      "meaning": "Позиционный допуск",
+      "unit": null,
+      "category": "geometric_tolerance_symbol",
+      "scope": "document",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "3.4",
+        "table": "3.2",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "referenced_standard": "ГОСТ 2.308"
+      },
+      "graphic_representation": {
+        "type": "source_pdf_glyph",
+        "unicode_substitute": null,
+        "note": "Хранить графический знак как в первоисточнике; не заменять приблизительным текстовым символом."
+      },
+      "verification_status": "visually_transcribed_from_uploaded_pdf"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-alpha_expansion",
+      "notation": "α",
+      "latex": "\\alpha",
+      "meaning": "Процент раздачи конца трубы",
+      "unit": "%",
+      "category": "local_calculation_symbol",
+      "scope": "clause:9.3.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "9.3.2",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "note": "Локальное определение: D₁ и D₂ — внутренние диаметры трубы до и после раздачи. Тот же символ α используется в другом пункте с другим смыслом."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-D_1",
+      "notation": "D₁",
+      "latex": "D_1",
+      "meaning": "Внутренний диаметр трубы до раздачи",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:9.3.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "9.3.2",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "note": "Локальное определение в примечании к таблице 9.1."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-D_2",
+      "notation": "D₂",
+      "latex": "D_2",
+      "meaning": "Внутренний диаметр трубы после раздачи",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:9.3.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "9.3.2",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "note": "Локальное определение в примечании к таблице 9.1."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-alpha_ovality",
+      "notation": "α",
+      "latex": "\\alpha",
+      "meaning": "Относительная овальность сечения трубы",
+      "unit": "%",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.1",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.1",
+        "printed_page": 24,
+        "pdf_page": 24,
+        "note": "То же начертание α, что в п. 9.3.2, но другое значение; учитывать контекст пункта."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-s_nominal",
+      "notation": "s",
+      "latex": "s",
+      "meaning": "Номинальная толщина стенки трубы",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.2",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "В п. 10.4.2 и формулах раздела 11 используется s; в таблице 3.1 для толщины стенки трубы указано s₁. Возможное несоответствие обозначений, не нормализовать автоматически."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-delta_s_minus",
+      "notation": "Δ(s₋)",
+      "latex": "\\Delta(s_-)",
+      "meaning": "Минусовой допуск на толщину стенки трубы",
+      "unit": "%",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.2",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "Определён в п. 10.4.2. В таблице 3.1 приведено Δ(s₊) — плюсовой допуск; знаки различаются."
+      },
+      "aliases": [
+        "Δ(s-)"
+      ],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-s_min",
+      "notation": "sₘᵢₙ",
+      "latex": "s_{\\min}",
+      "meaning": "Минимальная толщина стенки трубы после гибки",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.2",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "Расчётная величина из формулы."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-c_11",
+      "notation": "c₁₁",
+      "latex": "c_{11}",
+      "meaning": "Прибавка, компенсирующая предельное минусовое отклонение толщины стенки",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.2",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "Локальное определение после формулы."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-D_min",
+      "notation": "Dₘᵢₙ",
+      "latex": "D_{\\min}",
+      "meaning": "Наименьший внутренний диаметр трубы с учётом допусков",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:11.1.2",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "11.1.2",
+        "printed_page": 28,
+        "pdf_page": 28,
+        "note": "Расчётная величина для определения диаметра контрольного шара."
+      },
+      "aliases": [
+        "Dmin"
+      ],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-Z",
+      "notation": "Z",
+      "latex": "Z",
+      "meaning": "Зазор между контрольным шаром и стенкой трубы",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:11.1.3",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "11.1.3",
+        "printed_page": 29,
+        "pdf_page": 29,
+        "note": "Выбирается по таблице 11.1."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-d_sh",
+      "notation": "dш",
+      "latex": "d_{\\text{ш}}",
+      "meaning": "Диаметр шипа",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:15.3.1",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "15.3.1",
+        "printed_page": 54,
+        "pdf_page": 54,
+        "note": "Локальное определение в пояснении к формуле плотности шипования."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-t_sh",
+      "notation": "tш",
+      "latex": "t_{\\text{ш}}",
+      "meaning": "Продольный шаг шипов",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:15.3.1",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "15.3.1",
+        "printed_page": 54,
+        "pdf_page": 54,
+        "note": "Локальное определение в пояснении к формуле плотности шипования."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-t_wave",
+      "notation": "t",
+      "latex": "t",
+      "meaning": "Шаг волнистости гиба",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.4",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.4",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "Обозначение на рисунке 10.3; используется в отношении t ≥ 3h."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-h_wave",
+      "notation": "h",
+      "latex": "h",
+      "meaning": "Высота волнистости гиба",
+      "unit": "мм",
+      "category": "local_calculation_symbol",
+      "scope": "clause:10.4.4",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "10.4.4",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "note": "Обозначение на рисунке 10.3; используется в отношении t ≥ 3h."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-IT14",
+      "notation": "IT14",
+      "latex": "IT14",
+      "meaning": "Квалитет допуска (обозначение класса точности)",
+      "unit": "—",
+      "category": "tolerance_grade",
+      "scope": "clause:11.2.1",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "11.2.1",
+        "printed_page": 29,
+        "pdf_page": 29,
+        "note": "Нормативное обозначение, не физическая величина."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    },
+    {
+      "id": "symbol:sto-ckti-10-002-2007:local-IT16",
+      "notation": "IT16",
+      "latex": "IT16",
+      "meaning": "Квалитет допуска (обозначение класса точности)",
+      "unit": "—",
+      "category": "tolerance_grade",
+      "scope": "clause:11.2.1",
+      "definition_source": {
+        "document_id": "doc:sto-ckti-10-002-2007",
+        "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+        "clause": "11.2.1",
+        "printed_page": 29,
+        "pdf_page": 29,
+        "note": "Нормативное обозначение, не физическая величина."
+      },
+      "aliases": [],
+      "verification_status": "visually_checked_or_transcribed_from_formula_context"
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue:s-versus-s1",
+      "severity": "review_required",
+      "title": "s в формулах и s₁ в таблице 3.1",
+      "source_notation": [
+        "s",
+        "s₁"
+      ],
+      "details": "В п. 10.4.2 s назван номинальной толщиной стенки трубы; формулы п. 11.1 также используют s. Таблица 3.1 определяет s₁ как толщину стенки трубы, а sₛ — как толщину стенки штуцера.",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        },
+        {
+          "clause": "10.4.2",
+          "printed_page": 25
+        },
+        {
+          "clause": "11.1.2",
+          "printed_page": 28
+        },
+        {
+          "clause": "11.1.3",
+          "printed_page": 29
+        },
+        {
+          "clause": "10.3.1",
+          "printed_page": 21
+        }
+      ],
+      "recommendation": "Не заменять s на s₁ автоматически. Проверить, является ли это редакционной непоследовательностью стандарта или различием областей определения."
+    },
+    {
+      "id": "issue:delta-s-sign",
+      "severity": "review_required",
+      "title": "Δ(s₊) и Δ(s₋) — разные допуски",
+      "source_notation": [
+        "Δ(s₊)",
+        "Δ(s₋)"
+      ],
+      "details": "Таблица 3.1 определяет Δ(s₊) как плюсовой допуск на толщину стенки трубы. В п. 10.4.2 используется и определяется Δ(s₋) как минусовой допуск. Формула п. 11.1.2 использует Δ(s₊).",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        },
+        {
+          "clause": "10.4.2",
+          "printed_page": 25
+        },
+        {
+          "clause": "11.1.2",
+          "printed_page": 28
+        }
+      ],
+      "recommendation": "Сохранить обе записи раздельно и проверить полноту таблицы условных обозначений."
+    },
+    {
+      "id": "issue:alpha-context",
+      "severity": "contextual_reuse",
+      "title": "α используется в разных контекстах",
+      "source_notation": [
+        "α"
+      ],
+      "details": "В п. 9.3.2 α — процент раздачи конца трубы; в п. 10.4.1 α — относительная овальность сечения.",
+      "references": [
+        {
+          "clause": "9.3.2",
+          "printed_page": 20
+        },
+        {
+          "clause": "10.4.1",
+          "printed_page": 24
+        }
+      ],
+      "recommendation": "Хранить два контекстных определения одного начертания, не считать автоматической ошибкой."
+    },
+    {
+      "id": "issue:case-sensitive-ds",
+      "severity": "information",
+      "title": "Dₛ и dₛ различаются регистром",
+      "source_notation": [
+        "Dₛ",
+        "dₛ"
+      ],
+      "details": "В таблице 3.1 Dₛ — диаметр контрольного шара, а dₛ — внутренний диаметр штуцера. Регистр буквы D/d семантически значим.",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        }
+      ],
+      "recommendation": "При поиске и связывании обозначений учитывать регистр."
+    },
+    {
+      "id": "issue:relation-L-not-symbol",
+      "severity": "correction_required",
+      "title": "В реестре соотношений ошибочно введён символ L",
+      "source_notation": [
+        "L"
+      ],
+      "details": "П. 10.3.1 содержит словесную формулировку: «Длина прямого участка между гибами должна быть не менее 2 Dₐ». Отдельного символа L в этой фразе нет. Предыдущее машинное представление L ≥ 2Dₐ не подтверждается видом исходной страницы.",
+      "references": [
+        {
+          "clause": "10.3.1",
+          "printed_page": 21
+        }
+      ],
+      "recommendation": "В исправленном реестре хранить это как текстовое нормативное ограничение, не регистрировать L как обозначение."
+    }
+  ],
+  "audit_status": {
+    "dictionary_from_tables_3_1_3_2": "transcribed",
+    "formula_and_relation_mapping": "initial_pass_completed",
+    "body_text_scan": "text_layer_screened_all_pages_but_math_glyphs_not_fully_extractable",
+    "table_symbol_audit": "not_started",
+    "figure_symbol_audit": "not_started",
+    "automatic_normalization": "disabled"
+  },
+  "next_step": "Проверить обозначения во всех таблицах TKA JSON и визуально сверить таблицы с первоисточником; после этого расширить occurrence index данными из таблиц."
+}

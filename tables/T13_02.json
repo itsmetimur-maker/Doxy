@@ -1,0 +1,304 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T13.2",
+    "number": "13.2",
+    "title": "Предельные отклонения размеров расположения штуцеров",
+    "section": "",
+    "source_clause": "13.3.4",
+    "row_count": 9,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг штуцеров (трубных отверстий) вдоль оси коллектора t:",
+            "segments": [
+              {
+                "text": "Шаг штуцеров (трубных отверстий) вдоль оси коллектора ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ":",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n",
+            "segments": [
+              {
+                "text": "\n",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "до 200 включ.",
+            "segments": [
+              {
+                "text": "до 200 включ.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±1,5",
+            "segments": [
+              {
+                "text": "±1,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 200",
+            "segments": [
+              {
+                "text": "свыше 200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,0",
+            "segments": [
+              {
+                "text": "±2,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между осями крайних штуцеров T:",
+            "segments": [
+              {
+                "text": "Расстояние между осями крайних штуцеров ",
+                "marks": {}
+              },
+              {
+                "text": "T",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ":",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n",
+            "segments": [
+              {
+                "text": "\n",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "до 3 м включ.",
+            "segments": [
+              {
+                "text": "до 3 м включ.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0",
+            "segments": [
+              {
+                "text": "±3,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 3 м",
+            "segments": [
+              {
+                "text": "свыше 3 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5,0",
+            "segments": [
+              {
+                "text": "±5,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние от оси крайнего отверстия до днища коллектора (торца трубы) T1",
+            "segments": [
+              {
+                "text": "Расстояние от оси крайнего отверстия до днища коллектора (торца трубы) ",
+                "marks": {}
+              },
+              {
+                "text": "T",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0",
+            "segments": [
+              {
+                "text": "±3,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между центрами отверстий, измеренное по наружной образующей коллектора на расстоянии 200 мм от днища или торца трубы z",
+            "segments": [
+              {
+                "text": "Расстояние между центрами отверстий, измеренное по наружной образующей коллектора на расстоянии 200 мм от днища или торца трубы ",
+                "marks": {}
+              },
+              {
+                "text": "z",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±1,5",
+            "segments": [
+              {
+                "text": "±1,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

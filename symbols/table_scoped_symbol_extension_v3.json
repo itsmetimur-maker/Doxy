@@ -1,0 +1,3113 @@
+{
+  "schema": "ntd.table-scoped-symbol-extension",
+  "schema_version": 3,
+  "status": "draft_group_candidates_not_verified_per_table",
+  "document": {
+    "id": "doc:sto-ckti-10-002-2007",
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "edition": {
+    "id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "included_changes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "source_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+    "scope_warning": "Расширение относится только к загруженной компиляции PDF с изменениями № 1–5; статус действия документа не проверен."
+  },
+  "base_dictionary": {
+    "schema": "ntd.symbol-dictionary.v1",
+    "path": "symbols/symbol_dictionary.json",
+    "integration_mode": "keep_separate_and_resolve_by_scope"
+  },
+  "source_inventory": {
+    "table_folder": "tables/",
+    "table_groups": 6,
+    "table_files_referenced": 26,
+    "candidate_entry_count": 66,
+    "locator_precision": "table_group_only",
+    "limitation": "Каждая запись относится к группе таблиц-кандидатов. Список таблиц в группе не подтверждает, что обозначение присутствует в каждой отдельной таблице. Точные ячейки и сегменты не указаны."
+  },
+  "rules": {
+    "no_global_replacement": true,
+    "do_not_merge_by_visual_similarity": true,
+    "preserve_case": true,
+    "preserve_latin_cyrillic_distinction": true,
+    "preserve_subscript_superscript_markup": true,
+    "do_not_infer_meaning_from_notation_alone": true,
+    "do_not_treat_a_candidate_as_a_confirmed_error": true,
+    "aud_001_to_aud_005": "rejected_by_user; no corrections implied"
+  },
+  "scope_groups": [
+    {
+      "scope_id": "tables_6_1_to_6_3",
+      "section": "6",
+      "table_numbers": [
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "table_files": [
+        "T06_01.json",
+        "T06_02.json",
+        "T06_03.json"
+      ],
+      "symbols": [
+        "σВ",
+        "σ₀,₂",
+        "δ",
+        "ψ"
+      ],
+      "context_note": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь."
+    },
+    {
+      "scope_id": "tables_11_2_to_11_6",
+      "section": "11",
+      "table_numbers": [
+        "11.2",
+        "11.3",
+        "11.4",
+        "11.5",
+        "11.6"
+      ],
+      "table_files": [
+        "T11_02.json",
+        "T11_03.json",
+        "T11_04.json",
+        "T11_05.json",
+        "T11_06.json"
+      ],
+      "symbols": [
+        "L",
+        "Da",
+        "c",
+        "t",
+        "t₁",
+        "l",
+        "Б",
+        "В",
+        "T",
+        "А"
+      ],
+      "context_note": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись."
+    },
+    {
+      "scope_id": "tables_13_1_to_13_8",
+      "section": "13",
+      "table_numbers": [
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.7",
+        "13.8"
+      ],
+      "table_files": [
+        "T13_01.json",
+        "T13_02.json",
+        "T13_03.json",
+        "T13_04.json",
+        "T13_05.json",
+        "T13_06.json",
+        "T13_07.json",
+        "T13_08.json"
+      ],
+      "symbols": [
+        "f",
+        "t",
+        "T",
+        "T₁",
+        "z",
+        "Dвн",
+        "Δr",
+        "ΔR",
+        "c",
+        "ΔD"
+      ],
+      "context_note": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы."
+    },
+    {
+      "scope_id": "tables_14_4_to_14_5",
+      "section": "14",
+      "table_numbers": [
+        "14.4",
+        "14.5"
+      ],
+      "table_files": [
+        "T14_04.json",
+        "T14_05.json"
+      ],
+      "symbols": [
+        "tм",
+        "Б",
+        "L",
+        "d₁",
+        "d₂",
+        "t₁",
+        "t₂",
+        "R₁",
+        "R₂",
+        "b₁",
+        "b₂",
+        "B",
+        "ΔB",
+        "C",
+        "ΔC",
+        "t₃",
+        "Δt",
+        "ΔL"
+      ],
+      "context_note": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями."
+    },
+    {
+      "scope_id": "tables_15_3_to_15_5",
+      "section": "15",
+      "table_numbers": [
+        "15.3",
+        "15.4",
+        "15.5"
+      ],
+      "table_files": [
+        "T15_03.json",
+        "T15_04.json",
+        "T15_05.json"
+      ],
+      "symbols": [
+        "n₁тр",
+        "n₁м²",
+        "L",
+        "L₁",
+        "L₂"
+      ],
+      "context_note": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005."
+    },
+    {
+      "scope_id": "tables_21_1_and_21_7_to_21_10",
+      "section": "21",
+      "table_numbers": [
+        "21.1",
+        "21.7",
+        "21.8",
+        "21.9",
+        "21.10"
+      ],
+      "table_files": [
+        "T21_01.json",
+        "T21_07.json",
+        "T21_08.json",
+        "T21_09.json",
+        "T21_10.json"
+      ],
+      "symbols": [
+        "L",
+        "L₁",
+        "L₂",
+        "Б",
+        "Б₁",
+        "Б₂",
+        "a",
+        "t",
+        "T",
+        "l",
+        "y",
+        "t₁",
+        "t₂",
+        "ℓ",
+        "ℓ₁",
+        "ℓ₂",
+        "H",
+        "d₁",
+        "d₂"
+      ],
+      "context_note": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно."
+    }
+  ],
+  "symbols": [
+    {
+      "id": "table-symbol:tables_6_1_to_6_3:01",
+      "notation": "σВ",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_6_1_to_6_3",
+        "section": "6",
+        "candidate_table_numbers": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T06_01.json",
+          "T06_02.json",
+          "T06_03.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+03C3",
+          "U+0412"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_6_1_to_6_3:02",
+      "notation": "σ₀,₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_6_1_to_6_3",
+        "section": "6",
+        "candidate_table_numbers": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T06_01.json",
+          "T06_02.json",
+          "T06_03.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+03C3",
+          "U+2080",
+          "U+002C",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_6_1_to_6_3:03",
+      "notation": "δ",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_6_1_to_6_3",
+        "section": "6",
+        "candidate_table_numbers": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T06_01.json",
+          "T06_02.json",
+          "T06_03.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+03B4"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_6_1_to_6_3:04",
+      "notation": "ψ",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_6_1_to_6_3",
+        "section": "6",
+        "candidate_table_numbers": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T06_01.json",
+          "T06_02.json",
+          "T06_03.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+03C8"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:01",
+      "notation": "L",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:02",
+      "notation": "Da",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0044",
+          "U+0061"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:03",
+      "notation": "c",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0063"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:04",
+      "notation": "t",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:05",
+      "notation": "t₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:06",
+      "notation": "l",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+006C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:07",
+      "notation": "Б",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0411"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:08",
+      "notation": "В",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0412"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:09",
+      "notation": "T",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0054"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_11_2_to_11_6:10",
+      "notation": "А",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_11_2_to_11_6",
+        "section": "11",
+        "candidate_table_numbers": [
+          "11.2",
+          "11.3",
+          "11.4",
+          "11.5",
+          "11.6"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T11_02.json",
+          "T11_03.json",
+          "T11_04.json",
+          "T11_05.json",
+          "T11_06.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0410"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размеры и геометрические параметры отводов, змеевиков и гибов. Написание Da сохранено как в текущем JSON; исправление или перенормализация не выполнялись.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:01",
+      "notation": "f",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0066"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:02",
+      "notation": "t",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:03",
+      "notation": "T",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0054"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:04",
+      "notation": "T₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0054",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:05",
+      "notation": "z",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+007A"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:06",
+      "notation": "Dвн",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0044",
+          "U+0432",
+          "U+043D"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:07",
+      "notation": "Δr",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0072"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:08",
+      "notation": "ΔR",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0052"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:09",
+      "notation": "c",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0063"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:10",
+      "notation": "ΔD",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0044"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:01",
+      "notation": "tм",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+043C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:02",
+      "notation": "Б",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0411"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:03",
+      "notation": "L",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:04",
+      "notation": "d₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0064",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:05",
+      "notation": "d₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0064",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:06",
+      "notation": "t₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:07",
+      "notation": "t₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:08",
+      "notation": "R₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0052",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:09",
+      "notation": "R₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0052",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:10",
+      "notation": "b₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0062",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:11",
+      "notation": "b₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0062",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:12",
+      "notation": "B",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0042"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:13",
+      "notation": "ΔB",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0042"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:14",
+      "notation": "C",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0043"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:15",
+      "notation": "ΔC",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0043"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:16",
+      "notation": "t₃",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2083"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:17",
+      "notation": "Δt",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+0074"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:18",
+      "notation": "ΔL",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0394",
+          "U+004C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_15_3_to_15_5:01",
+      "notation": "n₁тр",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_15_3_to_15_5",
+        "section": "15",
+        "candidate_table_numbers": [
+          "15.3",
+          "15.4",
+          "15.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T15_03.json",
+          "T15_04.json",
+          "T15_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+006E",
+          "U+2081",
+          "U+0442",
+          "U+0440"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_15_3_to_15_5:02",
+      "notation": "n₁м²",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_15_3_to_15_5",
+        "section": "15",
+        "candidate_table_numbers": [
+          "15.3",
+          "15.4",
+          "15.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T15_03.json",
+          "T15_04.json",
+          "T15_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+006E",
+          "U+2081",
+          "U+043C",
+          "U+00B2"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_15_3_to_15_5:03",
+      "notation": "L",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_15_3_to_15_5",
+        "section": "15",
+        "candidate_table_numbers": [
+          "15.3",
+          "15.4",
+          "15.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T15_03.json",
+          "T15_04.json",
+          "T15_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_15_3_to_15_5:04",
+      "notation": "L₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_15_3_to_15_5",
+        "section": "15",
+        "candidate_table_numbers": [
+          "15.3",
+          "15.4",
+          "15.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T15_03.json",
+          "T15_04.json",
+          "T15_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_15_3_to_15_5:05",
+      "notation": "L₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_15_3_to_15_5",
+        "section": "15",
+        "candidate_table_numbers": [
+          "15.3",
+          "15.4",
+          "15.5"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T15_03.json",
+          "T15_04.json",
+          "T15_05.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения параметров шипования и геометрических размеров; начертание сохранено по текущим табличным JSON без исправления AUD-001–AUD-005.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:01",
+      "notation": "L",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:02",
+      "notation": "L₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:03",
+      "notation": "L₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:04",
+      "notation": "Б",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0411"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:05",
+      "notation": "Б₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0411",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:06",
+      "notation": "Б₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0411",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:07",
+      "notation": "a",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0061"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:08",
+      "notation": "t",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:09",
+      "notation": "T",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0054"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:10",
+      "notation": "l",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+006C"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:11",
+      "notation": "y",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0079"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:12",
+      "notation": "t₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:13",
+      "notation": "t₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0074",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:14",
+      "notation": "ℓ",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+2113"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:15",
+      "notation": "ℓ₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+2113",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:16",
+      "notation": "ℓ₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+2113",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:17",
+      "notation": "H",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0048"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:18",
+      "notation": "d₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0064",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    },
+    {
+      "id": "table-symbol:tables_21_1_and_21_7_to_21_10:19",
+      "notation": "d₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_21_1_and_21_7_to_21_10",
+        "section": "21",
+        "candidate_table_numbers": [
+          "21.1",
+          "21.7",
+          "21.8",
+          "21.9",
+          "21.10"
+        ]
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "exact_notation_match_candidate_review_required",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T21_01.json",
+          "T21_07.json",
+          "T21_08.json",
+          "T21_09.json",
+          "T21_10.json"
+        ],
+        "locator_precision": "table_group_only_no_row_or_cell_locator",
+        "verification_status": "candidate_from_prior_inventory_not_verified_per_table"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0064",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Габаритные и геометрические размеры змеевиков; латинские l и ℓ сохранены раздельно.",
+      "membership_status": "group_candidate_not_verified_per_table"
+    }
+  ],
+  "integration_contract": {
+    "load_order": [
+      "symbols/symbol_dictionary.json",
+      "symbols/table_scoped_symbol_extension_v3.json"
+    ],
+    "resolution": "For a selected table, show records from the candidate group containing that table, but label them as group candidates until exact table membership is verified.",
+    "identity_key": "notation + scope.group_id",
+    "search": "Case-sensitive and script-sensitive; never merge Latin and Cyrillic lookalikes.",
+    "display": "Do not infer meanings or units. Preserve notation and Unicode code points.",
+    "editing": "This registry is a review aid; it must not rewrite table JSON or the base dictionary."
+  },
+  "scope_resolution": {
+    "level": "table_group",
+    "meaning": "Table numbers identify the candidate group for review only. They do not prove that each symbol occurs in every listed table.",
+    "exact_cell_locations_available": false,
+    "next_verification": "Inspect each listed table JSON and bind each notation to exact row/cell/segment locations before treating it as a confirmed occurrence."
+  }
+}

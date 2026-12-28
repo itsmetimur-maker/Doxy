@@ -1,0 +1,502 @@
+{
+  "schema": "tka.table.v3",
+  "document": {
+    "id": "STO-CKTI-10.002-2007",
+    "title": "СТО ЦКТИ 10.002-2007",
+    "source_file": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf"
+  },
+  "table": {
+    "id": "STO-CKTI-10.002-2007-T3_2",
+    "number": "3.2",
+    "title": "Условные обозначения допусков формы",
+    "section": "3",
+    "source_clause": "3.4",
+    "caption_source_text": "Таблица 3.2",
+    "header_row_count": 1,
+    "column_count": 2,
+    "row_count": 6,
+    "columns": [
+      {
+        "id": "c01",
+        "index": 0,
+        "header_path": [
+          {
+            "text": "Символ",
+            "cell_id": "STO-CKTI-10.002-2007-T3_2-R01-C01"
+          }
+        ],
+        "label": "Символ"
+      },
+      {
+        "id": "c02",
+        "index": 1,
+        "header_path": [
+          {
+            "text": "Название",
+            "cell_id": "STO-CKTI-10.002-2007-T3_2-R01-C02"
+          }
+        ],
+        "label": "Название"
+      }
+    ],
+    "rows": [
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW01",
+        "row_index": 0,
+        "group": "thead",
+        "kind": "header",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R01-C01",
+            "kind": "header",
+            "text": "Символ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Символ",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 0,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R01-C02",
+            "kind": "header",
+            "text": "Название",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Название",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 0,
+            "column_start": 1,
+            "normalized": null
+          }
+        ]
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW02",
+        "row_index": 1,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R02-C01",
+            "kind": "data",
+            "text": "□⏤",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□⏤",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 1,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_1_straightness.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□⏤",
+              "unicode_inner_symbol": "⏤",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R02-C02",
+            "kind": "data",
+            "text": "Допуск прямолинейности",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Допуск прямолинейности",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 1,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW03",
+        "row_index": 2,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R03-C01",
+            "kind": "data",
+            "text": "□○",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□○",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 2,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_2_roundness.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□○",
+              "unicode_inner_symbol": "○",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R03-C02",
+            "kind": "data",
+            "text": "Допуск круглости",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Допуск круглости",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 2,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW04",
+        "row_index": 3,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R04-C01",
+            "kind": "data",
+            "text": "□⊥",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□⊥",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 3,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_3_perpendicularity.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□⊥",
+              "unicode_inner_symbol": "⊥",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R04-C02",
+            "kind": "data",
+            "text": "Допуск перпендикулярности",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Допуск перпендикулярности",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 3,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 9,
+        "source_printed_page": 9
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW05",
+        "row_index": 4,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R05-C01",
+            "kind": "data",
+            "text": "□◎",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□◎",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 4,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_4_coaxiality.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□◎",
+              "unicode_inner_symbol": "◎",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R05-C02",
+            "kind": "data",
+            "text": "Допуск соосности",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Допуск соосности",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 4,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 9,
+        "source_printed_page": 9
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW06",
+        "row_index": 5,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R06-C01",
+            "kind": "data",
+            "text": "□▱",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□▱",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 5,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_5_flatness.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□▱",
+              "unicode_inner_symbol": "▱",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R06-C02",
+            "kind": "data",
+            "text": "Допуск плоскостности",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Допуск плоскостности",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 5,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 9,
+        "source_printed_page": 9
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_2-ROW07",
+        "row_index": 6,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R07-C01",
+            "kind": "data",
+            "text": "□⌖",
+            "segments": [
+              {
+                "type": "text",
+                "text": "□⌖",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 6,
+            "column_start": 0,
+            "normalized": null,
+            "source_graphic_asset": "symbols/symbol_3_2_6_position.png",
+            "graphic_representation": {
+              "type": "source_pdf_crop",
+              "unicode_fallback": "□⌖",
+              "unicode_inner_symbol": "⌖",
+              "note": "Unicode is only a textual fallback; use source_graphic_asset for faithful visual reproduction."
+            }
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_2-R07-C02",
+            "kind": "data",
+            "text": "Позиционный допуск",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Позиционный допуск",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 6,
+            "column_start": 1,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 9,
+        "source_printed_page": 9
+      }
+    ],
+    "source": {
+      "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+      "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "printed_pages": [
+        8,
+        9
+      ],
+      "edition": "Текстовая компиляция СТО с изменениями № 1–5, как указано в заголовке PDF"
+    },
+    "symbol_assets": [
+      {
+        "file": "symbols/symbol_3_2_1_straightness.png",
+        "source_pdf_page": 8,
+        "source_printed_page": 8,
+        "crop_pdf_render_4x_px": [
+          258,
+          3006,
+          315,
+          3065
+        ],
+        "sha256": "f2a4194b26f9b5a0f7406d7ace5b16e2c6e14d9df66b130119dcbc5484f939ed",
+        "width": 138,
+        "height": 142
+      },
+      {
+        "file": "symbols/symbol_3_2_2_roundness.png",
+        "source_pdf_page": 8,
+        "source_printed_page": 8,
+        "crop_pdf_render_4x_px": [
+          254,
+          3127,
+          317,
+          3187
+        ],
+        "sha256": "760c73f6b23b3ade1395e4d6e5f91c89ec9d91fddfecd1d5948abb9f00c288e0",
+        "width": 150,
+        "height": 144
+      },
+      {
+        "file": "symbols/symbol_3_2_3_perpendicularity.png",
+        "source_pdf_page": 9,
+        "source_printed_page": 9,
+        "crop_pdf_render_4x_px": [
+          256,
+          201,
+          317,
+          260
+        ],
+        "sha256": "ec32c797ac16b3afb4f3a604208a0fa9efab4bd6a13db152ab3a06a6b01cf881",
+        "width": 146,
+        "height": 142
+      },
+      {
+        "file": "symbols/symbol_3_2_4_coaxiality.png",
+        "source_pdf_page": 9,
+        "source_printed_page": 9,
+        "crop_pdf_render_4x_px": [
+          256,
+          319,
+          317,
+          380
+        ],
+        "sha256": "f8db7c9b5291d064d7c73b6c0ef878381dc78d21df2256a02b068cdf472b314c",
+        "width": 146,
+        "height": 146
+      },
+      {
+        "file": "symbols/symbol_3_2_5_flatness.png",
+        "source_pdf_page": 9,
+        "source_printed_page": 9,
+        "crop_pdf_render_4x_px": [
+          242,
+          439,
+          331,
+          501
+        ],
+        "sha256": "4bd753d6dcec36a134ef28a829dc51af51b4a3876b37f56906223164a8a258d2",
+        "width": 202,
+        "height": 148
+      },
+      {
+        "file": "symbols/symbol_3_2_6_position.png",
+        "source_pdf_page": 9,
+        "source_printed_page": 9,
+        "crop_pdf_render_4x_px": [
+          256,
+          559,
+          315,
+          619
+        ],
+        "sha256": "24cd275a846044c8364d98381471113eebbddcdfee290f54ae1679a151784696",
+        "width": 142,
+        "height": 144
+      }
+    ],
+    "quality": {
+      "transcription_status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": "visually_checked_against_uploaded_pdf_pages_8_9",
+      "symbol_visuals": "Exact PNG crops from uploaded PDF are included in symbols/. Unicode in text cells is an approximate fallback only.",
+      "issues": [
+        "В исходном PDF графические знаки таблицы 3.2 заключены в прямоугольную рамку; это сохранено в PNG-кропах. Для текстового fallback используется комбинация Unicode, которая не заменяет оригинальное изображение."
+      ]
+    }
+  }
+}

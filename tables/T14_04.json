@@ -1,0 +1,311 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T14.4",
+    "number": "14.4",
+    "title": "Предельные отклонения размеров мембранных панелей",
+    "section": "14",
+    "source_clause": "14.5.4",
+    "row_count": 7,
+    "column_count": 3,
+    "header_row_count": 2,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "оребренных труб",
+            "segments": [
+              {
+                "text": "оребренных труб",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "гладких труб",
+            "segments": [
+              {
+                "text": "гладких труб",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг труб tm",
+            "segments": [
+              {
+                "text": "Шаг труб ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "m",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±1,0",
+            "segments": [
+              {
+                "text": "±1,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±1,0",
+            "segments": [
+              {
+                "text": "±1,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Ширина панели Б:\nдо 1000 включ.;\nсвыше 1000",
+            "segments": [
+              {
+                "text": "Ширина панели ",
+                "marks": {}
+              },
+              {
+                "text": "Б",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ":\nдо 1000 включ.;\nсвыше 1000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,0 на всю ширину;\n±2,0 на каждые 1000 мм ширины, но не более ±5 на всю ширину",
+            "segments": [
+              {
+                "text": "±2,0 на всю ширину;\n±2,0 на каждые 1000 мм ширины, но не более ±5 на всю ширину",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,0 на всю ширину;\n±2,0 на каждые 1000 мм ширины, но не более ±5 на всю ширину",
+            "segments": [
+              {
+                "text": "±2,0 на всю ширину;\n±2,0 на каждые 1000 мм ширины, но не более ±5 на всю ширину",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Длина панели L:\nдо 8000 включ.;\nсвыше 8000",
+            "segments": [
+              {
+                "text": "Длина панели ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ":\nдо 8000 включ.;\nсвыше 8000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0\n±5,0",
+            "segments": [
+              {
+                "text": "±3,0\n±5,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±8,0\n±12,0",
+            "segments": [
+              {
+                "text": "±8,0\n±12,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Разность диагоналей d1-d2, не более",
+            "segments": [
+              {
+                "text": "Разность диагоналей ",
+                "marks": {}
+              },
+              {
+                "text": "d1-d2",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", не более",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "5,0",
+            "segments": [
+              {
+                "text": "5,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10,0",
+            "segments": [
+              {
+                "text": "10,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Зазор между свариваемыми проставками (ребрами)",
+            "segments": [
+              {
+                "text": "Зазор между свариваемыми проставками (ребрами)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не более 3,0",
+            "segments": [
+              {
+                "text": "не более 3,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

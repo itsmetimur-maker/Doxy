@@ -1,0 +1,233 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T21.1",
+    "number": "21.1",
+    "title": "Предельные отклонения габаритных размеров змеевиков экономайзеров и переходной зоны",
+    "section": "21",
+    "source_clause": "21.2.1",
+    "row_count": 6,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения",
+            "segments": [
+              {
+                "text": "Предельные отклонения",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "L, L₁ и L₂ при длине змеевика: \nдо 8 м включительно; \nсвыше 8 м",
+            "segments": [
+              {
+                "text": "L, L₁",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " и ",
+                "marks": {}
+              },
+              {
+                "text": "L₂",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " при длине змеевика: \nдо 8 м включительно; \nсвыше 8 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±9; \n±12",
+            "segments": [
+              {
+                "text": "±9; \n±12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Б, Б₁ при ширине змеевика: \nдо 1,5 м включительно; \nсвыше 1,5 м",
+            "segments": [
+              {
+                "text": "Б, Б₁",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " при ширине змеевика: \nдо 1,5 м включительно; \nсвыше 1,5 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±6; \n±10",
+            "segments": [
+              {
+                "text": "±6; \n±10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Б₂",
+            "segments": [
+              {
+                "text": "Б₂",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3",
+            "segments": [
+              {
+                "text": "±3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "a",
+            "segments": [
+              {
+                "text": "a",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5",
+            "segments": [
+              {
+                "text": "±5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Примечание  - Величина a задана при расположении змеевика в горизонтальной плоскости.",
+            "segments": [
+              {
+                "text": "Примечание  - Величина a задана при расположении змеевика в горизонтальной плоскости.",
+                "marks": {}
+              }
+            ],
+            "colspan": 2,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 2,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "notes": "Примечание — Величина a задана при расположении змеевика в горизонтальной плоскости.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

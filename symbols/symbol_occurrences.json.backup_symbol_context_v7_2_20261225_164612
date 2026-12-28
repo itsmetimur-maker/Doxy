@@ -1,0 +1,1028 @@
+{
+  "schema": "ntd.symbol-occurrences.v1",
+  "schema_version": 1,
+  "document_id": "doc:sto-ckti-10-002-2007",
+  "edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "source": {
+    "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+    "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+    "pdf_page_count": 103,
+    "cover_statement": "Изменения № 1–5",
+    "preface_statement": "Переиздание 2011 года с изменениями № 1 и 2; изменения № 3, 4, 5 внесены изготовителем базы данных.",
+    "validity_status": "not_verified"
+  },
+  "scan_scope": {
+    "pdf_pages_screened": 103,
+    "pages_with_text_layer": 103,
+    "text_layer_characters_total": 289612,
+    "formula_records_mapped": 13,
+    "normative_relation_records_mapped": 13,
+    "occurrence_records": 79,
+    "limitations": [
+      "Некоторые индексы, формулы и обозначения находятся в векторных/графических объектах PDF и не извлекаются как обычный текст.",
+      "Это начальный указатель по формулам и математическим соотношениям, а не исчерпывающий индекс всех вхождений в абзацах, таблицах и рисунках.",
+      "Проверка всех табличных ячеек отложена на следующий этап."
+    ]
+  },
+  "occurrences": [
+    {
+      "id": "occurrence:0001",
+      "symbol_notation": "α",
+      "source_object_id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+      "source_object_type": "formula",
+      "source_clause": "9.3.2",
+      "printed_page": 20,
+      "expression_or_context": "α = 100 · (D₂ − D₁) / D₁, %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0002",
+      "symbol_notation": "D₁",
+      "source_object_id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+      "source_object_type": "formula",
+      "source_clause": "9.3.2",
+      "printed_page": 20,
+      "expression_or_context": "α = 100 · (D₂ − D₁) / D₁, %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0003",
+      "symbol_notation": "D₂",
+      "source_object_id": "formula:sto-ckti-10-002-2007:9-3-2-01",
+      "source_object_type": "formula",
+      "source_clause": "9.3.2",
+      "printed_page": 20,
+      "expression_or_context": "α = 100 · (D₂ − D₁) / D₁, %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0004",
+      "symbol_notation": "α",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 24,
+      "expression_or_context": "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0005",
+      "symbol_notation": "Dₐmax",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 24,
+      "expression_or_context": "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0006",
+      "symbol_notation": "Dₐmin",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 24,
+      "expression_or_context": "α = 2 · (Dₐmax − Dₐmin) / (Dₐmax + Dₐmin) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0007",
+      "symbol_notation": "b",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 2R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0008",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 2R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0009",
+      "symbol_notation": "R",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 2R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0010",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 2R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0011",
+      "symbol_notation": "b",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 3R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0012",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 3R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0013",
+      "symbol_notation": "R",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 3R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0014",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 3R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0015",
+      "symbol_notation": "b",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0016",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0017",
+      "symbol_notation": "R",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0018",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (1 + 4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0019",
+      "symbol_notation": "b",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0020",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0021",
+      "symbol_notation": "R",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0022",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "b = s / (4R/Dₐ)",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0023",
+      "symbol_notation": "sₘᵢₙ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "sₘᵢₙ = s − c₁₁ − b",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0024",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "sₘᵢₙ = s − c₁₁ − b",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0025",
+      "symbol_notation": "c₁₁",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "sₘᵢₙ = s − c₁₁ − b",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0026",
+      "symbol_notation": "b",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "sₘᵢₙ = s − c₁₁ − b",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0027",
+      "symbol_notation": "c₁₁",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "c₁₁ = s · Δ(s₋) / 100, мм",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0028",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "c₁₁ = s · Δ(s₋) / 100, мм",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0029",
+      "symbol_notation": "Δ(s₋)",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "source_object_type": "formula",
+      "source_clause": "10.4.2",
+      "printed_page": 25,
+      "expression_or_context": "c₁₁ = s · Δ(s₋) / 100, мм",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0030",
+      "symbol_notation": "αmax",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 25,
+      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0031",
+      "symbol_notation": "R",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 25,
+      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0032",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "formula",
+      "source_clause": "10.4.1",
+      "printed_page": 25,
+      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0033",
+      "symbol_notation": "Dmin",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0034",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0035",
+      "symbol_notation": "Δ(Dₐ₋)",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0036",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0037",
+      "symbol_notation": "Δ(s₊)",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₘᵢₙ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊))",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0038",
+      "symbol_notation": "Dₛ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2, 11.1.3, 11.1.4",
+      "printed_page": 28,
+      "expression_or_context": "Dₛ = 0,8Dₘᵢₙ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0039",
+      "symbol_notation": "Dmin",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "source_object_type": "formula",
+      "source_clause": "11.1.2, 11.1.3, 11.1.4",
+      "printed_page": 28,
+      "expression_or_context": "Dₛ = 0,8Dₘᵢₙ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0040",
+      "symbol_notation": "Dₛ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0041",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0042",
+      "symbol_notation": "Δ(Dₐ₋)",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0043",
+      "symbol_notation": "s",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0044",
+      "symbol_notation": "Δ(s₊)",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0045",
+      "symbol_notation": "Z",
+      "source_object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "source_object_type": "formula",
+      "source_clause": "11.1.3, 11.1.4",
+      "printed_page": 29,
+      "expression_or_context": "Dₛ = Dₐ − Δ(Dₐ₋) − 2(s + Δ(s₊)) − Z",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0046",
+      "symbol_notation": "fш",
+      "source_object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_object_type": "formula",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "expression_or_context": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0047",
+      "symbol_notation": "n",
+      "source_object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_object_type": "formula",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "expression_or_context": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0048",
+      "symbol_notation": "dш",
+      "source_object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_object_type": "formula",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "expression_or_context": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0049",
+      "symbol_notation": "tэ",
+      "source_object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_object_type": "formula",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "expression_or_context": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0050",
+      "symbol_notation": "tш",
+      "source_object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "source_object_type": "formula",
+      "source_clause": "15.3.1",
+      "printed_page": 54,
+      "expression_or_context": "fш = 0,785 · n · dш² / (tэ · tш) · 100 %",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "formula_register_variables"
+    },
+    {
+      "id": "occurrence:0051",
+      "symbol_notation": "lᵣ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.3.1",
+      "printed_page": 11,
+      "expression_or_context": "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0052",
+      "symbol_notation": "d₁",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.3.1",
+      "printed_page": 11,
+      "expression_or_context": "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0053",
+      "symbol_notation": "d₂",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.3.1",
+      "printed_page": 11,
+      "expression_or_context": "lᵣ ≥ 1,4 · (d₁ + d₂) / 2",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0054",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "R/Dₐ ≥ 2,0",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0055",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "R/Dₐ ≥ 2,0",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0056",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0057",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0058",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "1,7 ≥ R/Dₐ ≥ 1,0",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0059",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "1,7 ≥ R/Dₐ ≥ 1,0",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0060",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "0,8 ≥ R/Dₐ ≥ 0,5",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0061",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+      "source_object_type": "normative_relation",
+      "source_clause": "5.2.4.1",
+      "printed_page": 11,
+      "expression_or_context": "0,8 ≥ R/Dₐ ≥ 0,5",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0062",
+      "symbol_notation": "s",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "s ≥ 0,1Dₐ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0063",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "s ≥ 0,1Dₐ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0064",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "s ≥ 0,1Dₐ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0065",
+      "symbol_notation": "s",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0066",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0067",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0068",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-03",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.1",
+      "printed_page": 21,
+      "expression_or_context": "Длина прямого участка между гибами должна быть не менее 2 Dₐ.",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0069",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.2",
+      "printed_page": 21,
+      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0070",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.3.2",
+      "printed_page": 21,
+      "expression_or_context": "R/Dₐ ≥ 1,7",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0071",
+      "symbol_notation": "t",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-4-4-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.4.4",
+      "printed_page": 25,
+      "expression_or_context": "t ≥ 3h",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0072",
+      "symbol_notation": "h",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-4-4-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.4.4",
+      "printed_page": 25,
+      "expression_or_context": "t ≥ 3h",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0073",
+      "symbol_notation": "s",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.4.1",
+      "printed_page": 26,
+      "expression_or_context": "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ > 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0074",
+      "symbol_notation": "Dₐ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.4.1",
+      "printed_page": 26,
+      "expression_or_context": "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ > 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0075",
+      "symbol_notation": "R",
+      "source_object_id": "relation:sto-ckti-10-002-2007:10-4-table-10-4-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "10.4.1",
+      "printed_page": 26,
+      "expression_or_context": "Для соединительных труб и трубопроводов в пределах котла: 6 % при s/Dₐ > 0,08 и R/Dₐ ≥ 3,5; 8 % в остальных случаях.",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0076",
+      "symbol_notation": "Dₛ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₛ ≥ 0,9Dₘᵢₙ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0077",
+      "symbol_notation": "Dₘᵢₙ",
+      "source_object_id": "relation:sto-ckti-10-002-2007:11-1-2-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "11.1.2",
+      "printed_page": 28,
+      "expression_or_context": "Dₛ ≥ 0,9Dₘᵢₙ",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0078",
+      "symbol_notation": "IT14",
+      "source_object_id": "relation:sto-ckti-10-002-2007:11-2-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "11.2.1",
+      "printed_page": 29,
+      "expression_or_context": "± IT14/2 и ± IT16/2",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    },
+    {
+      "id": "occurrence:0079",
+      "symbol_notation": "IT16",
+      "source_object_id": "relation:sto-ckti-10-002-2007:11-2-1-01",
+      "source_object_type": "normative_relation",
+      "source_clause": "11.2.1",
+      "printed_page": 29,
+      "expression_or_context": "± IT14/2 и ± IT16/2",
+      "status": "mapped_to_dictionary_or_local_symbol",
+      "verification_basis": "manual_mapping_against_uploaded_pdf"
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue:s-versus-s1",
+      "severity": "review_required",
+      "title": "s в формулах и s₁ в таблице 3.1",
+      "source_notation": [
+        "s",
+        "s₁"
+      ],
+      "details": "В п. 10.4.2 s назван номинальной толщиной стенки трубы; формулы п. 11.1 также используют s. Таблица 3.1 определяет s₁ как толщину стенки трубы, а sₛ — как толщину стенки штуцера.",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        },
+        {
+          "clause": "10.4.2",
+          "printed_page": 25
+        },
+        {
+          "clause": "11.1.2",
+          "printed_page": 28
+        },
+        {
+          "clause": "11.1.3",
+          "printed_page": 29
+        },
+        {
+          "clause": "10.3.1",
+          "printed_page": 21
+        }
+      ],
+      "recommendation": "Не заменять s на s₁ автоматически. Проверить, является ли это редакционной непоследовательностью стандарта или различием областей определения."
+    },
+    {
+      "id": "issue:delta-s-sign",
+      "severity": "review_required",
+      "title": "Δ(s₊) и Δ(s₋) — разные допуски",
+      "source_notation": [
+        "Δ(s₊)",
+        "Δ(s₋)"
+      ],
+      "details": "Таблица 3.1 определяет Δ(s₊) как плюсовой допуск на толщину стенки трубы. В п. 10.4.2 используется и определяется Δ(s₋) как минусовой допуск. Формула п. 11.1.2 использует Δ(s₊).",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        },
+        {
+          "clause": "10.4.2",
+          "printed_page": 25
+        },
+        {
+          "clause": "11.1.2",
+          "printed_page": 28
+        }
+      ],
+      "recommendation": "Сохранить обе записи раздельно и проверить полноту таблицы условных обозначений."
+    },
+    {
+      "id": "issue:alpha-context",
+      "severity": "contextual_reuse",
+      "title": "α используется в разных контекстах",
+      "source_notation": [
+        "α"
+      ],
+      "details": "В п. 9.3.2 α — процент раздачи конца трубы; в п. 10.4.1 α — относительная овальность сечения.",
+      "references": [
+        {
+          "clause": "9.3.2",
+          "printed_page": 20
+        },
+        {
+          "clause": "10.4.1",
+          "printed_page": 24
+        }
+      ],
+      "recommendation": "Хранить два контекстных определения одного начертания, не считать автоматической ошибкой."
+    },
+    {
+      "id": "issue:case-sensitive-ds",
+      "severity": "information",
+      "title": "Dₛ и dₛ различаются регистром",
+      "source_notation": [
+        "Dₛ",
+        "dₛ"
+      ],
+      "details": "В таблице 3.1 Dₛ — диаметр контрольного шара, а dₛ — внутренний диаметр штуцера. Регистр буквы D/d семантически значим.",
+      "references": [
+        {
+          "clause": "3.3",
+          "table": "3.1",
+          "printed_page": 8
+        }
+      ],
+      "recommendation": "При поиске и связывании обозначений учитывать регистр."
+    },
+    {
+      "id": "issue:relation-L-not-symbol",
+      "severity": "correction_required",
+      "title": "В реестре соотношений ошибочно введён символ L",
+      "source_notation": [
+        "L"
+      ],
+      "details": "П. 10.3.1 содержит словесную формулировку: «Длина прямого участка между гибами должна быть не менее 2 Dₐ». Отдельного символа L в этой фразе нет. Предыдущее машинное представление L ≥ 2Dₐ не подтверждается видом исходной страницы.",
+      "references": [
+        {
+          "clause": "10.3.1",
+          "printed_page": 21
+        }
+      ],
+      "recommendation": "В исправленном реестре хранить это как текстовое нормативное ограничение, не регистрировать L как обозначение."
+    }
+  ],
+  "table_audit_plan": {
+    "required_inputs": [
+      "Все JSON-таблицы СТО ЦКТИ 10.002-2007, формат tka.table.v3",
+      "Соответствующие страницы PDF для визуальной проверки"
+    ],
+    "checks": [
+      "Совпадение символа и регистра",
+      "Наличие и положение индексов",
+      "Соответствие значения словарю",
+      "Соответствие единицы измерения",
+      "Локальное определение и исключения",
+      "Согласованность одинаковых обозначений в разных таблицах"
+    ]
+  }
+}

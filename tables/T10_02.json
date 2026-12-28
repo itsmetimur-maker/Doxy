@@ -1,0 +1,1743 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T10.2",
+    "number": "10.2",
+    "title": "Радиусы гибов труб поверхностей нагрева и трубопроводов (рекомендуемая)",
+    "section": "10.3",
+    "source_clause": "10.3.2",
+    "row_count": 15,
+    "column_count": 11,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Da, мм",
+            "segments": [
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "a",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Радиус гиба - R, мм (относительный радиус гиба R/Da)    R/Da>1.7     ",
+            "segments": [
+              {
+                "text": "Радиус гиба - ",
+                "marks": {}
+              },
+              {
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", мм (относительный радиус гиба ",
+                "marks": {}
+              },
+              {
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "/",
+                "marks": {}
+              },
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "a",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ")    R/D",
+                "marks": {}
+              },
+              {
+                "text": "a",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ">1.7",
+                "marks": {}
+              },
+              {
+                "text": "     ",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "colspan": 10
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32 (2,00)",
+            "segments": [
+              {
+                "text": "32 (2,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "40 (2,50)",
+            "segments": [
+              {
+                "text": "40 (2,50)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45 (2,80)",
+            "segments": [
+              {
+                "text": "45 (2,80)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (3,12)",
+            "segments": [
+              {
+                "text": "50 (3,12)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (3,75)",
+            "segments": [
+              {
+                "text": "60 (3,75)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (4,37)",
+            "segments": [
+              {
+                "text": "70 (4,37)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (4,68)",
+            "segments": [
+              {
+                "text": "75 (4,68)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (5,00)",
+            "segments": [
+              {
+                "text": "80 (5,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (5,32)",
+            "segments": [
+              {
+                "text": "85 (5,32)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (6,25)",
+            "segments": [
+              {
+                "text": "100 (6,25)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "40 (2,00)",
+            "segments": [
+              {
+                "text": "40 (2,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45 (2,25)",
+            "segments": [
+              {
+                "text": "45 (2,25)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (2,50)",
+            "segments": [
+              {
+                "text": "50 (2,50)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (3,00)",
+            "segments": [
+              {
+                "text": "60 (3,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (3,50)",
+            "segments": [
+              {
+                "text": "70 (3,50)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (3,75)",
+            "segments": [
+              {
+                "text": "75 (3,75)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (4,00)",
+            "segments": [
+              {
+                "text": "80 (4,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (4,25)",
+            "segments": [
+              {
+                "text": "85 (4,25)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (5,00)",
+            "segments": [
+              {
+                "text": "100 (5,00)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "22",
+            "segments": [
+              {
+                "text": "22",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "40 (1,82)",
+            "segments": [
+              {
+                "text": "40 (1,82)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45 (2,04)",
+            "segments": [
+              {
+                "text": "45 (2,04)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (2,27)",
+            "segments": [
+              {
+                "text": "50 (2,27)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (2,72)",
+            "segments": [
+              {
+                "text": "60 (2,72)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (3,18)",
+            "segments": [
+              {
+                "text": "70 (3,18)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (3,41)",
+            "segments": [
+              {
+                "text": "75 (3,41)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (3,63)",
+            "segments": [
+              {
+                "text": "80 (3,63)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (3,86)",
+            "segments": [
+              {
+                "text": "85 (3,86)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (4,54)",
+            "segments": [
+              {
+                "text": "100 (4,54)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "45 (1,80)",
+            "segments": [
+              {
+                "text": "45 (1,80)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (2,00)",
+            "segments": [
+              {
+                "text": "50 (2,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (2,40)",
+            "segments": [
+              {
+                "text": "60 (2,40)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (2,80)",
+            "segments": [
+              {
+                "text": "70 (2,80)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (3,00)",
+            "segments": [
+              {
+                "text": "75 (3,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (3,20)",
+            "segments": [
+              {
+                "text": "80 (3,20)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (3,40)",
+            "segments": [
+              {
+                "text": "85 (3,40)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (4,00)",
+            "segments": [
+              {
+                "text": "100 (4,00)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "28",
+            "segments": [
+              {
+                "text": "28",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (1,78)",
+            "segments": [
+              {
+                "text": "50 (1,78)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (2,14)",
+            "segments": [
+              {
+                "text": "60 (2,14)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (2,50)",
+            "segments": [
+              {
+                "text": "70 (2,50)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (2,67)",
+            "segments": [
+              {
+                "text": "75 (2,67)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (2,85)",
+            "segments": [
+              {
+                "text": "80 (2,85)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (3,00)",
+            "segments": [
+              {
+                "text": "85 (3,00)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (3,57)",
+            "segments": [
+              {
+                "text": "100 (3,57)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50 (1,56)",
+            "segments": [
+              {
+                "text": "50 (1,56)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60 (1,87)",
+            "segments": [
+              {
+                "text": "60 (1,87)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (2,18)",
+            "segments": [
+              {
+                "text": "70 (2,18)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (2,34)",
+            "segments": [
+              {
+                "text": "75 (2,34)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (2,50)",
+            "segments": [
+              {
+                "text": "80 (2,50)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (2,65)",
+            "segments": [
+              {
+                "text": "85 (2,65)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (3,12)",
+            "segments": [
+              {
+                "text": "100 (3,12)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "36",
+            "segments": [
+              {
+                "text": "36",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (1,94)",
+            "segments": [
+              {
+                "text": "70 (1,94)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (2,10)",
+            "segments": [
+              {
+                "text": "75 (2,10)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (2,22)",
+            "segments": [
+              {
+                "text": "80 (2,22)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (2,36)",
+            "segments": [
+              {
+                "text": "85 (2,36)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,77)",
+            "segments": [
+              {
+                "text": "100 (2,77)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70 (1,84)",
+            "segments": [
+              {
+                "text": "70 (1,84)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (1,97)",
+            "segments": [
+              {
+                "text": "75 (1,97)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (2,10)",
+            "segments": [
+              {
+                "text": "80 (2,10)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (2,23)",
+            "segments": [
+              {
+                "text": "85 (2,23)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,63)",
+            "segments": [
+              {
+                "text": "100 (2,63)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "42",
+            "segments": [
+              {
+                "text": "42",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75 (1,78)",
+            "segments": [
+              {
+                "text": "75 (1,78)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (1,90)",
+            "segments": [
+              {
+                "text": "80 (1,90)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (2,02)",
+            "segments": [
+              {
+                "text": "85 (2,02)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,38)",
+            "segments": [
+              {
+                "text": "100 (2,38)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "45",
+            "segments": [
+              {
+                "text": "45",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80 (1,77)",
+            "segments": [
+              {
+                "text": "80 (1,77)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (1,88)",
+            "segments": [
+              {
+                "text": "85 (1,88)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,22)",
+            "segments": [
+              {
+                "text": "100 (2,22)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "85 (1,77)",
+            "segments": [
+              {
+                "text": "85 (1,77)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,08)",
+            "segments": [
+              {
+                "text": "100 (2,08)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (2,00)",
+            "segments": [
+              {
+                "text": "100 (2,00)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "51",
+            "segments": [
+              {
+                "text": "51",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (1,96)",
+            "segments": [
+              {
+                "text": "100 (1,96)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "—",
+            "segments": [
+              {
+                "text": "—",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100 (1,75)",
+            "segments": [
+              {
+                "text": "100 (1,75)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "[object Object]",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

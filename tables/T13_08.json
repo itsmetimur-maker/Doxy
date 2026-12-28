@@ -1,0 +1,141 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T13.8",
+    "number": "13.8",
+    "title": "Предельные отклонения размеров днищ",
+    "section": "13.3",
+    "source_clause": "13.4.15",
+    "row_count": 2,
+    "column_count": 3,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Внутренний диаметр днища D, мм",
+            "segments": [
+              {
+                "text": "Внутренний диаметр днища ",
+                "marks": {}
+              },
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельное отклонение на диаметр±ΔD, мм",
+            "segments": [
+              {
+                "text": "Предельное отклонение на диаметр±Δ",
+                "marks": {}
+              },
+              {
+                "text": "D,",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельное отклонение по высоте эллиптической поверхности, ±Δh2, мм",
+            "segments": [
+              {
+                "text": "Предельное отклонение по высоте эллиптической поверхности, ±Δh",
+                "marks": {}
+              },
+              {
+                "text": "2, ",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": "мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "До 400",
+            "segments": [
+              {
+                "text": "До 400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

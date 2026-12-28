@@ -1,0 +1,242 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T19.4",
+    "number": "19.4",
+    "title": "Режим термообработки стыковых сварных соединений, выполненных всеми видами дуговой сварки",
+    "section": "19",
+    "source_clause": "19.6.2.1",
+    "row_count": 5,
+    "column_count": 6,
+    "header_row_count": 3,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Марки свариваемых сталей",
+            "segments": [
+              {
+                "text": "Марки свариваемых сталей",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "header",
+            "text": "Номинальная толщина, мм",
+            "segments": [
+              {
+                "text": "Номинальная толщина, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3
+          },
+          {
+            "kind": "header",
+            "text": "Параметры выдержки при проведении высокого отпуска",
+            "segments": [
+              {
+                "text": "Параметры выдержки при проведении высокого отпуска",
+                "marks": {}
+              }
+            ],
+            "colspan": 4
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Промежуточный отпуск",
+            "segments": [
+              {
+                "text": "Промежуточный отпуск",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Окончательный отпуск",
+            "segments": [
+              {
+                "text": "Окончательный отпуск",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Температура, °С",
+            "segments": [
+              {
+                "text": "Температура, °С",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Минимальная продолжительность, ч",
+            "segments": [
+              {
+                "text": "Минимальная продолжительность, ч",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Температура, °С",
+            "segments": [
+              {
+                "text": "Температура, °С",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Минимальная продолжительность, ч",
+            "segments": [
+              {
+                "text": "Минимальная продолжительность, ч",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х9МФБ-Ш, \n10Х9МФБ, \n12Х11В2МФ",
+            "segments": [
+              {
+                "text": "10Х9МФБ-Ш, \n10Х9МФБ, \n12Х11В2МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "До 7 мм включительно",
+            "segments": [
+              {
+                "text": "До 7 мм включительно",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "710–740",
+            "segments": [
+              {
+                "text": "710–740",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "≥1",
+            "segments": [
+              {
+                "text": "≥1",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "730–760",
+            "segments": [
+              {
+                "text": "730–760",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "≥1",
+            "segments": [
+              {
+                "text": "≥1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+            "segments": [
+              {
+                "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "по технологии, разработанной специализированной организацией",
+            "segments": [
+              {
+                "text": "по технологии, разработанной специализированной организацией",
+                "marks": {}
+              }
+            ],
+            "colspan": 5
+          }
+        ]
+      }
+    ],
+    "notes": "(Измененная редакция, Изм. № 1).",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

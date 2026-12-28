@@ -1,0 +1,163 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-T11.5",
+    "number": "11.5",
+    "title": "Диаметр прутка для пакетов спиральных змеевиков",
+    "section": "11.3",
+    "source_clause": "11.3.2.2",
+    "row_count": 4,
+    "column_count": 3,
+    "header_row_count": 2,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Число спиральных змеевиков в пакете, шт.",
+            "segments": [
+              {
+                "text": "Число спиральных змеевиков в пакете, шт.",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Диаметр прутка (в процентах от расчётного зазора)",
+            "segments": [
+              {
+                "text": "Диаметр прутка (в процентах от расчётного зазора)",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "вблизи гребёнок на протяжении 3/4 расстояния между гребёнками",
+            "segments": [
+              {
+                "text": "вблизи гребёнок на протяжении 3/4 расстояния между гребёнками",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "в средней половине расстояния между гребёнками",
+            "segments": [
+              {
+                "text": "в средней половине расстояния между гребёнками",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "До 9 включительно",
+            "segments": [
+              {
+                "text": "До 9 включительно",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "40",
+            "segments": [
+              {
+                "text": "40",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Свыше 9",
+            "segments": [
+              {
+                "text": "Свыше 9",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "40",
+            "segments": [
+              {
+                "text": "40",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30",
+            "segments": [
+              {
+                "text": "30",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

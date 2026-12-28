@@ -1,0 +1,64 @@
+{
+  "schema": "ntd.document_text_layer_manifest.v1",
+  "document": {
+    "id": "doc:sto-ckti-10-002-2007",
+    "designation": "СТО ЦКТИ 10.002-2007",
+    "title": "Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и коллекторы стационарных котлов. Общие технические требования к изготовлению"
+  },
+  "edition": {
+    "id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "kind": "compiled_text",
+    "label": "PDF с Изменениями № 1–5",
+    "included_changes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validity_status": "not_verified",
+    "source_pdf": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+    "source_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+    "page_count": 103
+  },
+  "text_layer": {
+    "path": "document.md",
+    "format": "Markdown with structured object markers",
+    "text_block_count": 1111,
+    "source_pages": 103,
+    "version": "v8"
+  },
+  "support_files": {
+    "text_map": "text_map.json",
+    "objects_index": "objects_index.json",
+    "scan_report": "scan_report.md",
+    "qa_summary": "qa_summary.json",
+    "chunks_dir": "chunks/"
+  },
+  "object_counts": {
+    "tables_captioned": 62,
+    "active_table_objects": 59,
+    "excluded_tables": 3,
+    "figures_captioned": 71,
+    "formula_objects": 13,
+    "normative_relation_objects": 35,
+    "pending_registry_relations": 22
+  },
+  "extraction": {
+    "method": "PyMuPDF text/layout extraction, visual line clustering, paragraph reconstruction, geometric table filtering and figure-image association",
+    "ocr_used": false,
+    "visual_review": "all 103 pages reviewed via contact sheets; selected key pages rendered at high resolution",
+    "scan_timestamp_utc": "2026-12-24",
+    "targeted_visual_reconstruction_pages": [
+      13,
+      31,
+      33,
+      38,
+      56,
+      79,
+      88,
+      89
+    ],
+    "review_status": "machine_extracted_with_targeted_visual_reconstruction; pending canonical registry review, figure asset extraction, and full expert proofreading"
+  }
+}

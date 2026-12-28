@@ -1,0 +1,233 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-T11.4",
+    "number": "11.4",
+    "title": "Отклонения размеров плоских спиральных змеевиков",
+    "section": "11.3",
+    "source_clause": "11.3.2.1",
+    "row_count": 6,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг труб спирального змеевика t по линии расположения гребёнки",
+            "segments": [
+              {
+                "text": "Шаг труб спирального змеевика ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " по линии расположения гребёнки",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3",
+            "segments": [
+              {
+                "text": "±3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Шаг труб посередине между гребёнками t1",
+            "segments": [
+              {
+                "text": "Шаг труб посередине между гребёнками ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5",
+            "segments": [
+              {
+                "text": "±5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Диаметр спирального змеевика по осям наружного витка вблизи гребёнки D",
+            "segments": [
+              {
+                "text": "Диаметр спирального змеевика по осям наружного витка вблизи гребёнки ",
+                "marks": {}
+              },
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±12",
+            "segments": [
+              {
+                "text": "±12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Диаметр спирального змеевика по осям наружного витка в промежутке между гребёнками D1",
+            "segments": [
+              {
+                "text": "Диаметр спирального змеевика по осям наружного витка в промежутке между гребёнками ",
+                "marks": {}
+              },
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±16",
+            "segments": [
+              {
+                "text": "±16",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Отклонение межтрубных гребёнок от плоскости плаза",
+            "segments": [
+              {
+                "text": "Отклонение межтрубных гребёнок от плоскости плаза",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

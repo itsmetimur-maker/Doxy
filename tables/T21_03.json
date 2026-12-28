@@ -1,0 +1,141 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T21.3",
+    "number": "21.3",
+    "title": "Предельные отклонения габаритных размеров змеевиков пароперегревателей и промежуточных пароперегревателей",
+    "section": "21",
+    "source_clause": "21.2.3",
+    "row_count": 4,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения",
+            "segments": [
+              {
+                "text": "Предельные отклонения",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "L, L₁, L₂ при длине змеевика: \nдо 8 м включительно; \nсвыше 8 м",
+            "segments": [
+              {
+                "text": "L, L₁, L₂ при длине змеевика: \nдо 8 м включительно; \nсвыше 8 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±9; \n±12",
+            "segments": [
+              {
+                "text": "±9; \n±12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Б при ширине змеевика: \nдо 1,5 м включительно; \nсвыше 1,5 м",
+            "segments": [
+              {
+                "text": "Б при ширине змеевика: \nдо 1,5 м включительно; \nсвыше 1,5 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±6; \n±10",
+            "segments": [
+              {
+                "text": "±6; \n±10",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Б₁",
+            "segments": [
+              {
+                "text": "Б₁",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5",
+            "segments": [
+              {
+                "text": "±5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

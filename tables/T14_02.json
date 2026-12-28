@@ -1,0 +1,179 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T14.2",
+    "number": "14.2",
+    "title": "Наружные диаметры, толщина стенки, допуски и материал труб (рекомендуемая)",
+    "section": "14",
+    "source_clause": "14.2.3",
+    "row_count": 3,
+    "column_count": 5,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Наименование поверхности нагрева",
+            "segments": [
+              {
+                "text": "Наименование поверхности нагрева",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Наружный диаметр и толщина стенки трубы",
+            "segments": [
+              {
+                "text": "Наружный диаметр и толщина стенки трубы",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Толщина ребра",
+            "segments": [
+              {
+                "text": "Толщина ребра",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Допуск на шаг труб",
+            "segments": [
+              {
+                "text": "Допуск на шаг труб",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Материал труб",
+            "segments": [
+              {
+                "text": "Материал труб",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Экономайзер",
+            "segments": [
+              {
+                "text": "Экономайзер",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "28x4, 32x4, 32x5, 32x6",
+            "segments": [
+              {
+                "text": "28x4, 32x4, 32x5, 32x6",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "до 3",
+            "segments": [
+              {
+                "text": "до 3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,0",
+            "segments": [
+              {
+                "text": "±2,0",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "data",
+            "text": "Сталь 20",
+            "segments": [
+              {
+                "text": "Сталь 20",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "42x4",
+            "segments": [
+              {
+                "text": "42x4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "(Измененная редакция, Изм. N 1)",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

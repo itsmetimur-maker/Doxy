@@ -1,0 +1,805 @@
+{
+    "schema":  "tka.table.v3",
+    "schema_version":  3,
+    "document":  {
+                     "designation":  "СТО ЦКТИ 10.002-2007"
+                 },
+    "table":  {
+                  "id":  "СТО-ЦКТИ-10-002-2007-T9.1",
+                  "number":  "9.1",
+                  "title":  "Области применения способов раздачи концов труб",
+                  "section":  "9",
+                  "source_clause":  "9.3.2",
+                  "row_count":  11,
+                  "column_count":  5,
+                  "header_row_count":  1,
+                  "rows":  [
+                               {
+                                   "kind":  "header",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "header",
+                                                     "text":  "Сталь",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Сталь",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "header",
+                                                     "text":  "Способ раздачи",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Способ раздачи",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "header",
+                                                     "text":  "Наружный диаметр трубы, мм\n(не более)",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Наружный диаметр трубы, мм\n(не более)",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "header",
+                                                     "text":  "Толщина стенки трубы, мм\n(не более)",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Толщина стенки трубы, мм\n(не более)",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "header",
+                                                     "text":  "Раздача, %\n(не более)",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Раздача ",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  ", %\n(не более)",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Углеродистая",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Углеродистая",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ],
+                                                     "rowspan":  2
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Вхолодную",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Вхолодную",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "83",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "83",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "6",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "6",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "6",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "6",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "С нагревом",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "С нагревом",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "84-200\n300",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "84-200\n300",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "8\n20",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "8\n20",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "4\n10",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "4\n10",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Низколегированная (теплоустойчивая)",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Низколегированная (теплоустойчивая)",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ],
+                                                     "rowspan":  2
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Вхолодную",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Вхолодную",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "100",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "100",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "8",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "8",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "4",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "4",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "С нагревом",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "С нагревом",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "100",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "100",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "8",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "8",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "10",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "10",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Низколегированная (конструкционная)",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Низколегированная (конструкционная)",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ],
+                                                     "rowspan":  2
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Вхолодную",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Вхолодную",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "200",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "200",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "8",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "8",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "4",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "4",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "С нагревом",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "С нагревом",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "300",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "300",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "20",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "20",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "10",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "10",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Аустенитная",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Аустенитная",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ],
+                                                     "rowspan":  2
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Вхолодную",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Вхолодную",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "83",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "83",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "6",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "6",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "6",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "6",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "С нагревом",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "С нагревом",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "84-100",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "84-100",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "10",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "10",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "4",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "4",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Мартенсито-ферритная",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Мартенсито-ферритная",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Вхолодную",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Вхолодную",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "100",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "100",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "6",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "6",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 },
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "4",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "4",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                 }
+                                             ]
+                               },
+                               {
+                                   "kind":  "data",
+                                   "cells":  [
+                                                 {
+                                                     "kind":  "data",
+                                                     "text":  "Примечание - Процент раздачи подсчитывают по формуле α=100(D2-D1)/D1\n, где D1 и D2 - внутренний диаметр трубы соответственно до и после раздачи.",
+                                                     "segments":  [
+                                                                      {
+                                                                          "text":  "Примечание - Процент раздачи подсчитывают по формуле ",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "α",
+                                                                          "marks":  {
+                                                                                        "italic":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "=100(D",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "2",
+                                                                          "marks":  {
+                                                                                        "sub":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "-D",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "1",
+                                                                          "marks":  {
+                                                                                        "sub":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  ")/D",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "1",
+                                                                          "marks":  {
+                                                                                        "sub":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "\n, где D",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "1 ",
+                                                                          "marks":  {
+                                                                                        "sub":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "и D",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  "2",
+                                                                          "marks":  {
+                                                                                        "sub":  true
+                                                                                    }
+                                                                      },
+                                                                      {
+                                                                          "text":  " - внутренний диаметр трубы соответственно до и после раздачи.",
+                                                                          "marks":  {
+
+                                                                                    }
+                                                                      }
+                                                                  ],
+                                                     "colspan":  5,
+                                                     "merge_backup":  {
+                                                                          "version":  1,
+                                                                          "rows":  1,
+                                                                          "cols":  5,
+                                                                          "cells":  [
+                                                                                        {
+                                                                                            "r":  0,
+                                                                                            "c":  0,
+                                                                                            "rowspan":  1,
+                                                                                            "colspan":  1,
+                                                                                            "kind":  "data",
+                                                                                            "text":  "",
+                                                                                            "segments":  [
+
+                                                                                                         ]
+                                                                                        },
+                                                                                        {
+                                                                                            "r":  0,
+                                                                                            "c":  1,
+                                                                                            "rowspan":  1,
+                                                                                            "colspan":  1,
+                                                                                            "kind":  "data",
+                                                                                            "text":  "",
+                                                                                            "segments":  [
+
+                                                                                                         ]
+                                                                                        },
+                                                                                        {
+                                                                                            "r":  0,
+                                                                                            "c":  2,
+                                                                                            "rowspan":  1,
+                                                                                            "colspan":  1,
+                                                                                            "kind":  "data",
+                                                                                            "text":  "",
+                                                                                            "segments":  [
+
+                                                                                                         ]
+                                                                                        },
+                                                                                        {
+                                                                                            "r":  0,
+                                                                                            "c":  3,
+                                                                                            "rowspan":  1,
+                                                                                            "colspan":  1,
+                                                                                            "kind":  "data",
+                                                                                            "text":  "",
+                                                                                            "segments":  [
+
+                                                                                                         ]
+                                                                                        },
+                                                                                        {
+                                                                                            "r":  0,
+                                                                                            "c":  4,
+                                                                                            "rowspan":  1,
+                                                                                            "colspan":  1,
+                                                                                            "kind":  "data",
+                                                                                            "text":  "",
+                                                                                            "segments":  [
+
+                                                                                                         ]
+                                                                                        }
+                                                                                    ]
+                                                                      }
+                                                 }
+                                             ]
+                               }
+                           ],
+                  "notes":  "Примечание - Процент раздачи подсчитывают по формуле α=100(D2-D1)/D1\n, где D1 и D2 - внутренний диаметр трубы соответственно до и после раздачи.",
+                  "review":  {
+                                 "status":  "source_verified",
+                                 "structure_verified":  true,
+                                 "values_verified":  true,
+                                 "source_crosscheck":  true
+                             }
+              },
+    "provenance":  {
+                       "representation":  "manually_editable_table",
+                       "cell_text_preserved":  true,
+                       "formatting":  [
+                                          "italic",
+                                          "bold",
+                                          "subscript",
+                                          "superscript"
+                                      ],
+                       "cell_semantics":  "per_cell_th_td",
+                       "merged_cells":  {
+                                            "encoding":  "rowspan_colspan",
+                                            "merge_reversible":  true
+                                        }
+                   }
+}

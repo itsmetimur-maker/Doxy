@@ -1,0 +1,296 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T13.3",
+    "number": "13.3",
+    "title": "Предельные отклонения размеров коллектора",
+    "section": "13.3",
+    "source_clause": "13.3.5",
+    "row_count": 8,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между осями подвижных и неподвижных опор L1 и ушей коллектора L2:",
+            "segments": [
+              {
+                "text": "Расстояние между осями подвижных и неподвижных опор ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " и ушей коллектора ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ":",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n",
+            "segments": [
+              {
+                "text": "\n",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "до 3000 включ.",
+            "segments": [
+              {
+                "text": "до 3000 включ.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±4,0",
+            "segments": [
+              {
+                "text": "±4,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 3000",
+            "segments": [
+              {
+                "text": "свыше 3000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5,0",
+            "segments": [
+              {
+                "text": "±5,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между осью отверстия уха и наружной поверхностью коллектора h",
+            "segments": [
+              {
+                "text": "Расстояние между осью отверстия уха и наружной поверхностью коллектора ",
+                "marks": {}
+              },
+              {
+                "text": "h",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3,0",
+            "segments": [
+              {
+                "text": "±3,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора L3 для штуцеров наружным диаметром:",
+            "segments": [
+              {
+                "text": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора ",
+                "marks": {}
+              },
+              {
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " для штуцеров наружным диаметром:",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "\n",
+            "segments": [
+              {
+                "text": "\n",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "до 108 включ.",
+            "segments": [
+              {
+                "text": "до 108 включ.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±2,0",
+            "segments": [
+              {
+                "text": "±2,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "свыше 108",
+            "segments": [
+              {
+                "text": "свыше 108",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±5,0",
+            "segments": [
+              {
+                "text": "±5,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

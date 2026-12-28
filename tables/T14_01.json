@@ -1,0 +1,551 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T14.1",
+    "number": "14.1",
+    "title": "Рекомендуемые номинальные диаметры и шаги труб в панелях",
+    "section": "14",
+    "source_clause": "14.2.2",
+    "row_count": 12,
+    "column_count": 6,
+    "header_row_count": 2,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Номинальный наружный диаметр труб, мм",
+            "segments": [
+              {
+                "text": "Номинальный наружный диаметр труб, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Номинальная толщина стенки трубы, мм",
+            "segments": [
+              {
+                "text": "Номинальная толщина стенки трубы, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Шаг труб, мм",
+            "segments": [
+              {
+                "text": "Шаг труб, мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Толщина ребра (полосы), мм",
+            "segments": [
+              {
+                "text": "Толщина ребра (полосы), мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Материал",
+            "segments": [
+              {
+                "text": "Материал",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "трубы",
+            "segments": [
+              {
+                "text": "трубы",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "полосы",
+            "segments": [
+              {
+                "text": "полосы",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "28",
+            "segments": [
+              {
+                "text": "28",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–6,0",
+            "segments": [
+              {
+                "text": "3,0–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "42; 66; 90",
+            "segments": [
+              {
+                "text": "42; 66; 90",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "1,5–6,0",
+            "segments": [
+              {
+                "text": "1,5–6,0",
+                "marks": {}
+              }
+            ],
+            "rowspan": 9
+          },
+          {
+            "kind": "data",
+            "text": "20, 20ПВ, 15ХМ, 12Х1МФ, 10CrMo9-10, 13CrMo4-5",
+            "segments": [
+              {
+                "text": "20, 20ПВ, 15ХМ, 12Х1МФ, 10CrMo9-10, 13CrMo4-5",
+                "marks": {}
+              }
+            ],
+            "rowspan": 9
+          },
+          {
+            "kind": "data",
+            "text": "15ХМ, 13CrMo4-5, 10CrMo9-10, 12Х1МФ, P265GH, 09Г2С",
+            "segments": [
+              {
+                "text": "15ХМ, 13CrMo4-5, 10CrMo9-10, 12Х1МФ, P265GH, 09Г2С",
+                "marks": {}
+              }
+            ],
+            "rowspan": 9
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–8,0",
+            "segments": [
+              {
+                "text": "3,0–8,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "46; 48; 52; 70; 72; 92",
+            "segments": [
+              {
+                "text": "46; 48; 52; 70; 72; 92",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "36",
+            "segments": [
+              {
+                "text": "36",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–8,0",
+            "segments": [
+              {
+                "text": "3,0–8,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "56",
+            "segments": [
+              {
+                "text": "56",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–6,0",
+            "segments": [
+              {
+                "text": "3,0–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50, 60, 75, 100",
+            "segments": [
+              {
+                "text": "50, 60, 75, 100",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "42",
+            "segments": [
+              {
+                "text": "42",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–6,0",
+            "segments": [
+              {
+                "text": "3,0–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80; 104",
+            "segments": [
+              {
+                "text": "80; 104",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–5,0",
+            "segments": [
+              {
+                "text": "3,0–5,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "64; 70; 80, 88; 112",
+            "segments": [
+              {
+                "text": "64; 70; 80, 88; 112",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–6,0",
+            "segments": [
+              {
+                "text": "3,0–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75, 100",
+            "segments": [
+              {
+                "text": "75, 100",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,0–6,0",
+            "segments": [
+              {
+                "text": "3,0–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80; 100; 122",
+            "segments": [
+              {
+                "text": "80; 100; 122",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "76",
+            "segments": [
+              {
+                "text": "76",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3,5–6,0",
+            "segments": [
+              {
+                "text": "3,5–6,0",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "102",
+            "segments": [
+              {
+                "text": "102",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Примечания:\n1. В конструкциях, образованных оребренной трубой с гладкой, шаг между трубами устанавливает разработчик конструкторской документации.\n2. Номинальные диаметры труб и толщины их стенок устанавливает разработчик конструкторской документации.",
+            "segments": [
+              {
+                "text": "Примечания:\n1. В конструкциях, образованных оребренной трубой с гладкой, шаг между трубами устанавливает разработчик конструкторской документации.\n2. Номинальные диаметры труб и толщины их стенок устанавливает разработчик конструкторской документации.",
+                "marks": {}
+              }
+            ],
+            "colspan": 6,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 6,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 2,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 3,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 4,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 5,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "notes": "Примечания:\n1. В конструкциях, образованных оребренной трубой с гладкой, шаг между трубами устанавливает разработчик конструкторской документации.\n2. Номинальные диаметры труб и толщины их стенок устанавливает разработчик конструкторской документации.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

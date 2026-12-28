@@ -1,0 +1,476 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T23.3",
+    "number": "23.3",
+    "title": "Объем неразрушающего контроля гибов трубопроводов в пределах котла",
+    "section": "23",
+    "source_clause": "23.5.8",
+    "row_count": 10,
+    "column_count": 4,
+    "header_row_count": 4,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Виды контроля",
+            "segments": [
+              {
+                "text": "Виды контроля",
+                "marks": {}
+              }
+            ],
+            "rowspan": 4
+          },
+          {
+            "kind": "header",
+            "text": "Объем контроля, от партии, шт",
+            "segments": [
+              {
+                "text": "Объем контроля, от партии, шт",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "100",
+            "segments": [
+              {
+                "text": "100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Группа изделий оборудования",
+            "segments": [
+              {
+                "text": "Группа изделий оборудования",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "I",
+            "segments": [
+              {
+                "text": "I",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "II",
+            "segments": [
+              {
+                "text": "II",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "III",
+            "segments": [
+              {
+                "text": "III",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Визуальный (РД 03-606)",
+            "segments": [
+              {
+                "text": "Визуальный (РД 03-606)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100%",
+            "segments": [
+              {
+                "text": "100%",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Измерение относительной овальности (РД 03-606)",
+            "segments": [
+              {
+                "text": "Измерение относительной овальности (РД 03-606)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50%",
+            "segments": [
+              {
+                "text": "50%",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "15%, но не менее двух гибов",
+            "segments": [
+              {
+                "text": "15%, но не менее двух гибов",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее двух гибов",
+            "segments": [
+              {
+                "text": "не менее двух гибов",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Измерение высоты волнистости (РД 03-606)",
+            "segments": [
+              {
+                "text": "Измерение высоты волнистости (РД 03-606)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "не менее двух гибов",
+            "segments": [
+              {
+                "text": "не менее двух гибов",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Толщинометрия",
+            "segments": [
+              {
+                "text": "Толщинометрия",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "15%, но не менее двух гибов",
+            "segments": [
+              {
+                "text": "15%, но не менее двух гибов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "15%, но не менее двух гибов",
+                  "segments": [
+                    {
+                      "text": "15%, но не менее двух гибов",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 2,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "kind": "data",
+            "text": "10%, но не менее двух гибов",
+            "segments": [
+              {
+                "text": "10%, но не менее двух гибов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "10%, но не менее двух гибов",
+                  "segments": [
+                    {
+                      "text": "10%, но не менее двух гибов",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 2,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "kind": "data",
+            "text": "не менее двух гибов",
+            "segments": [
+              {
+                "text": "не менее двух гибов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 3,
+              "cols": 1,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "не менее двух гибов",
+                  "segments": [
+                    {
+                      "text": "не менее двух гибов",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 1,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 2,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "\n",
+                  "segments": [
+                    {
+                      "text": "\n",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Дефектоскопия наружной поверхности (вихретоковая, магнитопорошковая по ГОСТ 21105, И № 23 СД-80 или капиллярная по ГОСТ 18442, ОСТ 108.004.101)",
+            "segments": [
+              {
+                "text": "Дефектоскопия наружной поверхности (вихретоковая, магнитопорошковая по ГОСТ 21105, И № 23 СД-80 или капиллярная по ГОСТ 18442, ОСТ 108.004.101)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Ультразвуковая дефектоскопия (ГОСТ 17410, ОСТ 108.885.01)",
+            "segments": [
+              {
+                "text": "Ультразвуковая дефектоскопия (ГОСТ 17410, ОСТ 108.885.01)",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "Измененная редакция, Изм. № 1.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

@@ -1,0 +1,3287 @@
+{
+  "schema": "tka.table.v3",
+  "document": {
+    "id": "STO-CKTI-10.002-2007",
+    "title": "СТО ЦКТИ 10.002-2007",
+    "source_file": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf"
+  },
+  "table": {
+    "id": "STO-CKTI-10.002-2007-T3_1",
+    "number": "3.1",
+    "title": "Условные обозначения",
+    "section": "3",
+    "source_clause": "3.3",
+    "caption_source_text": "Таблица 3.1",
+    "header_row_count": 1,
+    "column_count": 3,
+    "row_count": 25,
+    "columns": [
+      {
+        "id": "c01",
+        "index": 0,
+        "header_path": [
+          {
+            "text": "Условные обозначения",
+            "cell_id": "STO-CKTI-10.002-2007-T3_1-R01-C01"
+          }
+        ],
+        "label": "Условные обозначения"
+      },
+      {
+        "id": "c02",
+        "index": 1,
+        "header_path": [
+          {
+            "text": "Наименование",
+            "cell_id": "STO-CKTI-10.002-2007-T3_1-R01-C02"
+          }
+        ],
+        "label": "Наименование"
+      },
+      {
+        "id": "c03",
+        "index": 2,
+        "header_path": [
+          {
+            "text": "Единица измерения",
+            "cell_id": "STO-CKTI-10.002-2007-T3_1-R01-C03"
+          }
+        ],
+        "label": "Единица измерения"
+      }
+    ],
+    "rows": [
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW01",
+        "row_index": 0,
+        "group": "thead",
+        "kind": "header",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R01-C01",
+            "kind": "header",
+            "text": "Условные обозначения",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Условные обозначения",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 0,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R01-C02",
+            "kind": "header",
+            "text": "Наименование",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наименование",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 0,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R01-C03",
+            "kind": "header",
+            "text": "Единица измерения",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Единица измерения",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 0,
+            "column_start": 2,
+            "normalized": null
+          }
+        ]
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW02",
+        "row_index": 1,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R02-C01",
+            "kind": "data",
+            "text": "p",
+            "segments": [
+              {
+                "type": "text",
+                "text": "p",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 1,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R02-C02",
+            "kind": "data",
+            "text": "Рабочее давление",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Рабочее давление",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 1,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R02-C03",
+            "kind": "data",
+            "text": "МПа",
+            "segments": [
+              {
+                "type": "text",
+                "text": "МПа",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 1,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 7,
+        "source_printed_page": 7
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW03",
+        "row_index": 2,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R03-C01",
+            "kind": "data",
+            "text": "pₕ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "p",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "h",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 2,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R03-C02",
+            "kind": "data",
+            "text": "Значение пробного давления при гидравлическом испытании",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Значение пробного давления при гидравлическом испытании",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 2,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R03-C03",
+            "kind": "data",
+            "text": "МПа",
+            "segments": [
+              {
+                "type": "text",
+                "text": "МПа",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 2,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW04",
+        "row_index": 3,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R04-C01",
+            "kind": "data",
+            "text": "Dₐ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 3,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R04-C02",
+            "kind": "data",
+            "text": "Наружный диаметр коллектора, трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наружный диаметр коллектора, трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 3,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R04-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 3,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW05",
+        "row_index": 4,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R05-C01",
+            "kind": "data",
+            "text": "D",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 4,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R05-C02",
+            "kind": "data",
+            "text": "Внутренний диаметр коллектора, трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Внутренний диаметр коллектора, трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 4,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R05-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 4,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW06",
+        "row_index": 5,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R06-C01",
+            "kind": "data",
+            "text": "Dₐmax",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "max",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 5,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R06-C02",
+            "kind": "data",
+            "text": "Наибольший наружный диаметр, измеренный в одном сечении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наибольший наружный диаметр, измеренный в одном сечении",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 5,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R06-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 5,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW07",
+        "row_index": 6,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R07-C01",
+            "kind": "data",
+            "text": "Dₐmin",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "min",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 6,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R07-C02",
+            "kind": "data",
+            "text": "Наименьший наружный диаметр, измеренный в одном сечении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наименьший наружный диаметр, измеренный в одном сечении",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 6,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R07-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 6,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW08",
+        "row_index": 7,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R08-C01",
+            "kind": "data",
+            "text": "Dₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 7,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R08-C02",
+            "kind": "data",
+            "text": "Диаметр контрольного шара",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Диаметр контрольного шара",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 7,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R08-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 7,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW09",
+        "row_index": 8,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R09-C01",
+            "kind": "data",
+            "text": "d, d₁, d₂",
+            "segments": [
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 8,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R09-C02",
+            "kind": "data",
+            "text": "Диаметры отверстий",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Диаметры отверстий",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 8,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R09-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 8,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW10",
+        "row_index": 9,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R10-C01",
+            "kind": "data",
+            "text": "dₐₛ, dₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "as",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 9,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R10-C02",
+            "kind": "data",
+            "text": "Наружный и внутренний диаметр штуцера",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наружный и внутренний диаметр штуцера",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 9,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R10-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 9,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW11",
+        "row_index": 10,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R11-C01",
+            "kind": "data",
+            "text": "l₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 10,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R11-C02",
+            "kind": "data",
+            "text": "Расстояние между краем стыкового сварного шва обечайки, днища и центром ближайшего к нему отверстия",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между краем стыкового сварного шва обечайки, днища и центром ближайшего к нему отверстия",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 10,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R11-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 10,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW12",
+        "row_index": 11,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R12-C01",
+            "kind": "data",
+            "text": "l₃",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 11,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R12-C02",
+            "kind": "data",
+            "text": "Расстояние между краем углового сварного шва приварки штуцера и краем ближайшего стыкового сварного шва обечайки, днища",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между краем углового сварного шва приварки штуцера и краем ближайшего стыкового сварного шва обечайки, днища",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 11,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R12-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 11,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW13",
+        "row_index": 12,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R13-C01",
+            "kind": "data",
+            "text": "l_R",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "R",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 12,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R13-C02",
+            "kind": "data",
+            "text": "Расстояние между центрами двух соседних отверстий в окружном направлении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между центрами двух соседних отверстий в окружном направлении",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 12,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R13-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 12,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW14",
+        "row_index": 13,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R14-C01",
+            "kind": "data",
+            "text": "L₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 13,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R14-C02",
+            "kind": "data",
+            "text": "Расстояние между осями соседних стыковых сварных швов",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между осями соседних стыковых сварных швов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 13,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R14-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 13,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW15",
+        "row_index": 14,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R15-C01",
+            "kind": "data",
+            "text": "L₂",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 14,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R15-C02",
+            "kind": "data",
+            "text": "Расстояние от начала гиба до оси поперечного сварного шва",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние от начала гиба до оси поперечного сварного шва",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 14,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R15-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 14,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW16",
+        "row_index": 15,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R16-C01",
+            "kind": "data",
+            "text": "L₃",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 15,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R16-C02",
+            "kind": "data",
+            "text": "Расстояние от наружной поверхности элемента до оси поперечного шва",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние от наружной поверхности элемента до оси поперечного шва",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 15,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R16-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 15,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW17",
+        "row_index": 16,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R17-C01",
+            "kind": "data",
+            "text": "R",
+            "segments": [
+              {
+                "type": "text",
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 16,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R17-C02",
+            "kind": "data",
+            "text": "Радиус гиба трубы по нейтральной образующей",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Радиус гиба трубы по нейтральной образующей",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 16,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R17-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 16,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW18",
+        "row_index": 17,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R18-C01",
+            "kind": "data",
+            "text": "tэ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "э",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 17,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R18-C02",
+            "kind": "data",
+            "text": "Шаг труб в экране",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Шаг труб в экране",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 17,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R18-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 17,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW19",
+        "row_index": 18,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R19-C01",
+            "kind": "data",
+            "text": "n",
+            "segments": [
+              {
+                "type": "text",
+                "text": "n",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 18,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R19-C02",
+            "kind": "data",
+            "text": "Количество продольных рядов шипов на 1 м трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Количество продольных рядов шипов на 1 м трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 18,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R19-C03",
+            "kind": "data",
+            "text": "шт.",
+            "segments": [
+              {
+                "type": "text",
+                "text": "шт.",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 18,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW20",
+        "row_index": 19,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R20-C01",
+            "kind": "data",
+            "text": "m",
+            "segments": [
+              {
+                "type": "text",
+                "text": "m",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 19,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R20-C02",
+            "kind": "data",
+            "text": "Количество шипов на 1 м² экрана",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Количество шипов на 1 м² экрана",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 19,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R20-C03",
+            "kind": "data",
+            "text": "шт.",
+            "segments": [
+              {
+                "type": "text",
+                "text": "шт.",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 19,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW21",
+        "row_index": 20,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R21-C01",
+            "kind": "data",
+            "text": "fш",
+            "segments": [
+              {
+                "type": "text",
+                "text": "f",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "ш",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 20,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R21-C02",
+            "kind": "data",
+            "text": "Плотность шипования экрана",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Плотность шипования экрана",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 20,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R21-C03",
+            "kind": "data",
+            "text": "%",
+            "segments": [
+              {
+                "type": "text",
+                "text": "%",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 20,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW22",
+        "row_index": 21,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R22-C01",
+            "kind": "data",
+            "text": "Δ(Dₐ₋)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Δ(Dₐ₋)",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 21,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R22-C02",
+            "kind": "data",
+            "text": "Минусовой допуск на наружный диаметр трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Минусовой допуск на наружный диаметр трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 21,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R22-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 21,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW23",
+        "row_index": 22,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R23-C01",
+            "kind": "data",
+            "text": "Δ(S₊)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Δ(S₊)",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 22,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R23-C02",
+            "kind": "data",
+            "text": "Плюсовой допуск на толщину стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Плюсовой допуск на толщину стенки трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 22,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R23-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 22,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW24",
+        "row_index": 23,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R24-C01",
+            "kind": "data",
+            "text": "b",
+            "segments": [
+              {
+                "type": "text",
+                "text": "b",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 23,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R24-C02",
+            "kind": "data",
+            "text": "Утонение стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Утонение стенки трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 23,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R24-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 23,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW25",
+        "row_index": 24,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R25-C01",
+            "kind": "data",
+            "text": "s₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 24,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R25-C02",
+            "kind": "data",
+            "text": "Толщина стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Толщина стенки трубы",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 24,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R25-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 24,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      },
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-ROW26",
+        "row_index": 25,
+        "group": "tbody",
+        "kind": "data",
+        "cells": [
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R26-C01",
+            "kind": "data",
+            "text": "sₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 25,
+            "column_start": 0,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R26-C02",
+            "kind": "data",
+            "text": "Толщина стенки штуцера",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Толщина стенки штуцера",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 25,
+            "column_start": 1,
+            "normalized": null
+          },
+          {
+            "id": "STO-CKTI-10.002-2007-T3_1-R26-C03",
+            "kind": "data",
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "rowspan": 1,
+            "colspan": 1,
+            "row_index": 25,
+            "column_start": 2,
+            "normalized": null
+          }
+        ],
+        "source_pdf_page": 8,
+        "source_printed_page": 8
+      }
+    ],
+    "records": [
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA01",
+        "source_row_index": 1,
+        "values": {
+          "c01": {
+            "text": "p",
+            "segments": [
+              {
+                "type": "text",
+                "text": "p",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R02-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Рабочее давление",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Рабочее давление",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R02-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "МПа",
+            "segments": [
+              {
+                "type": "text",
+                "text": "МПа",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R02-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA02",
+        "source_row_index": 2,
+        "values": {
+          "c01": {
+            "text": "pₕ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "p",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "h",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R03-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Значение пробного давления при гидравлическом испытании",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Значение пробного давления при гидравлическом испытании",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R03-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "МПа",
+            "segments": [
+              {
+                "type": "text",
+                "text": "МПа",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R03-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA03",
+        "source_row_index": 3,
+        "values": {
+          "c01": {
+            "text": "Dₐ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R04-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Наружный диаметр коллектора, трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наружный диаметр коллектора, трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R04-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R04-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA04",
+        "source_row_index": 4,
+        "values": {
+          "c01": {
+            "text": "D",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R05-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Внутренний диаметр коллектора, трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Внутренний диаметр коллектора, трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R05-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R05-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA05",
+        "source_row_index": 5,
+        "values": {
+          "c01": {
+            "text": "Dₐmax",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "max",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R06-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Наибольший наружный диаметр, измеренный в одном сечении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наибольший наружный диаметр, измеренный в одном сечении",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R06-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R06-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA06",
+        "source_row_index": 6,
+        "values": {
+          "c01": {
+            "text": "Dₐmin",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "a",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "min",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R07-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Наименьший наружный диаметр, измеренный в одном сечении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наименьший наружный диаметр, измеренный в одном сечении",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R07-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R07-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA07",
+        "source_row_index": 7,
+        "values": {
+          "c01": {
+            "text": "Dₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R08-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Диаметр контрольного шара",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Диаметр контрольного шара",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R08-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R08-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA08",
+        "source_row_index": 8,
+        "values": {
+          "c01": {
+            "text": "d, d₁, d₂",
+            "segments": [
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R09-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Диаметры отверстий",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Диаметры отверстий",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R09-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R09-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA09",
+        "source_row_index": 9,
+        "values": {
+          "c01": {
+            "text": "dₐₛ, dₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "as",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ", ",
+                "marks": {}
+              },
+              {
+                "type": "text",
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R10-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Наружный и внутренний диаметр штуцера",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Наружный и внутренний диаметр штуцера",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R10-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R10-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA10",
+        "source_row_index": 10,
+        "values": {
+          "c01": {
+            "text": "l₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R11-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние между краем стыкового сварного шва обечайки, днища и центром ближайшего к нему отверстия",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между краем стыкового сварного шва обечайки, днища и центром ближайшего к нему отверстия",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R11-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R11-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA11",
+        "source_row_index": 11,
+        "values": {
+          "c01": {
+            "text": "l₃",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R12-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние между краем углового сварного шва приварки штуцера и краем ближайшего стыкового сварного шва обечайки, днища",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между краем углового сварного шва приварки штуцера и краем ближайшего стыкового сварного шва обечайки, днища",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R12-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R12-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA12",
+        "source_row_index": 12,
+        "values": {
+          "c01": {
+            "text": "l_R",
+            "segments": [
+              {
+                "type": "text",
+                "text": "l",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "R",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R13-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние между центрами двух соседних отверстий в окружном направлении",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между центрами двух соседних отверстий в окружном направлении",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R13-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R13-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA13",
+        "source_row_index": 13,
+        "values": {
+          "c01": {
+            "text": "L₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R14-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние между осями соседних стыковых сварных швов",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние между осями соседних стыковых сварных швов",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R14-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R14-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA14",
+        "source_row_index": 14,
+        "values": {
+          "c01": {
+            "text": "L₂",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R15-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние от начала гиба до оси поперечного сварного шва",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние от начала гиба до оси поперечного сварного шва",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R15-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R15-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA15",
+        "source_row_index": 15,
+        "values": {
+          "c01": {
+            "text": "L₃",
+            "segments": [
+              {
+                "type": "text",
+                "text": "L",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "3",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R16-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Расстояние от наружной поверхности элемента до оси поперечного шва",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Расстояние от наружной поверхности элемента до оси поперечного шва",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R16-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R16-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA16",
+        "source_row_index": 16,
+        "values": {
+          "c01": {
+            "text": "R",
+            "segments": [
+              {
+                "type": "text",
+                "text": "R",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R17-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Радиус гиба трубы по нейтральной образующей",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Радиус гиба трубы по нейтральной образующей",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R17-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R17-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA17",
+        "source_row_index": 17,
+        "values": {
+          "c01": {
+            "text": "tэ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "э",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R18-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Шаг труб в экране",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Шаг труб в экране",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R18-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R18-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA18",
+        "source_row_index": 18,
+        "values": {
+          "c01": {
+            "text": "n",
+            "segments": [
+              {
+                "type": "text",
+                "text": "n",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R19-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Количество продольных рядов шипов на 1 м трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Количество продольных рядов шипов на 1 м трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R19-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "шт.",
+            "segments": [
+              {
+                "type": "text",
+                "text": "шт.",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R19-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA19",
+        "source_row_index": 19,
+        "values": {
+          "c01": {
+            "text": "m",
+            "segments": [
+              {
+                "type": "text",
+                "text": "m",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R20-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Количество шипов на 1 м² экрана",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Количество шипов на 1 м² экрана",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R20-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "шт.",
+            "segments": [
+              {
+                "type": "text",
+                "text": "шт.",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R20-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA20",
+        "source_row_index": 20,
+        "values": {
+          "c01": {
+            "text": "fш",
+            "segments": [
+              {
+                "type": "text",
+                "text": "f",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "ш",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R21-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Плотность шипования экрана",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Плотность шипования экрана",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R21-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "%",
+            "segments": [
+              {
+                "type": "text",
+                "text": "%",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R21-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA21",
+        "source_row_index": 21,
+        "values": {
+          "c01": {
+            "text": "Δ(Dₐ₋)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Δ(Dₐ₋)",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R22-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Минусовой допуск на наружный диаметр трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Минусовой допуск на наружный диаметр трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R22-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R22-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA22",
+        "source_row_index": 22,
+        "values": {
+          "c01": {
+            "text": "Δ(S₊)",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Δ(S₊)",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R23-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Плюсовой допуск на толщину стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Плюсовой допуск на толщину стенки трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R23-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R23-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA23",
+        "source_row_index": 23,
+        "values": {
+          "c01": {
+            "text": "b",
+            "segments": [
+              {
+                "type": "text",
+                "text": "b",
+                "marks": {
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R24-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Утонение стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Утонение стенки трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R24-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R24-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA24",
+        "source_row_index": 24,
+        "values": {
+          "c01": {
+            "text": "s₁",
+            "segments": [
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "1",
+                "marks": {
+                  "sub": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R25-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Толщина стенки трубы",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Толщина стенки трубы",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R25-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R25-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      },
+      {
+        "row_id": "STO-CKTI-10.002-2007-T3_1-DATA25",
+        "source_row_index": 25,
+        "values": {
+          "c01": {
+            "text": "sₛ",
+            "segments": [
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "s",
+                "marks": {
+                  "sub": true,
+                  "italic": true
+                }
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R26-C01",
+            "inherited_from_rowspan": false
+          },
+          "c02": {
+            "text": "Толщина стенки штуцера",
+            "segments": [
+              {
+                "type": "text",
+                "text": "Толщина стенки штуцера",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R26-C02",
+            "inherited_from_rowspan": false
+          },
+          "c03": {
+            "text": "мм",
+            "segments": [
+              {
+                "type": "text",
+                "text": "мм",
+                "marks": {}
+              }
+            ],
+            "normalized": null,
+            "source_cell_id": "STO-CKTI-10.002-2007-T3_1-R26-C03",
+            "inherited_from_rowspan": false
+          }
+        }
+      }
+    ],
+    "notes": [
+      {
+        "id": "STO-CKTI-10.002-2007-T3_1-NOTE01",
+        "text": "(Измененная редакция, Изм. N 1)",
+        "segments": [
+          {
+            "type": "text",
+            "text": "(Измененная редакция, Изм. N 1)",
+            "marks": {}
+          }
+        ],
+        "source": "following_editorial_note",
+        "source_printed_page": 8
+      }
+    ],
+    "source": {
+      "file_name": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+      "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "printed_pages": [
+        7,
+        8
+      ],
+      "edition": "Текстовая компиляция СТО с изменениями № 1–5, как указано в заголовке PDF"
+    },
+    "quality": {
+      "transcription_status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": "visually_checked_against_uploaded_pdf_pages_7_8",
+      "issues": [
+        "Таблица 3.1 продолжается с печатной страницы 7 на страницу 8; заголовок таблицы на странице 7, строка p также на странице 7.",
+        "В строке «Плюсовой допуск на толщину стенки трубы» символ визуально прочитан как заглавная S: Δ(S₊). Сохранено начертание источника, не нормализовано к s.",
+        "tэ и fш набраны с кириллическими нижними индексами э и ш соответственно.",
+        "Обозначение расстояния между центрами отверстий набрано как l с прописным подстрочным R (l_R), а не как строчная r."
+      ]
+    }
+  }
+}

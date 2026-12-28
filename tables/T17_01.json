@@ -1,0 +1,956 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T17.1",
+    "number": "17.1",
+    "title": "Рекомендуемые сварочные материалы, предназначенные для сварки труб мембранных панелей экранов",
+    "section": "17",
+    "source_clause": "17.7.2",
+    "row_count": 13,
+    "column_count": 7,
+    "header_row_count": 3,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Марка стали свариваемых элементов",
+            "segments": [
+              {
+                "text": "Марка стали свариваемых элементов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2,
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Способ сварки",
+            "segments": [
+              {
+                "text": "Способ сварки",
+                "marks": {}
+              }
+            ],
+            "colspan": 5
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Ручная электродуговая сварка",
+            "segments": [
+              {
+                "text": "Ручная электродуговая сварка",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Автоматическая электродуговая сварка под флюсом",
+            "segments": [
+              {
+                "text": "Автоматическая электродуговая сварка под флюсом",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Аргонодуговая сварка",
+            "segments": [
+              {
+                "text": "Аргонодуговая сварка",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Дуговая сварка в защитном газе (с добавлением в CO2 до 25% Ar, или 80% Ar и 20% CO2)",
+            "segments": [
+              {
+                "text": "Дуговая сварка в защитном газе (с добавлением в CO",
+                "marks": {}
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " до 25% Ar, или 80% Ar и 20% CO",
+                "marks": {}
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ")",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Труб",
+            "segments": [
+              {
+                "text": "Труб",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Полос",
+            "segments": [
+              {
+                "text": "Полос",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "электродов",
+            "segments": [
+              {
+                "text": "электродов",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "проволоки",
+            "segments": [
+              {
+                "text": "проволоки",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "флюса",
+            "segments": [
+              {
+                "text": "флюса",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "проволоки",
+            "segments": [
+              {
+                "text": "проволоки",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "проволоки",
+            "segments": [
+              {
+                "text": "проволоки",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "20, 20ПВ",
+            "segments": [
+              {
+                "text": "20, 20ПВ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20\nP265GH",
+            "segments": [
+              {
+                "text": "20\nP265GH",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э42А\nЭ46А\nЭ50А",
+            "segments": [
+              {
+                "text": "Э42А\nЭ46А\nЭ50А",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08А\nСв-08Г2\nСв-08ГА\nOK Autrod 12.22",
+            "segments": [
+              {
+                "text": "Св-08А\nСв-08Г2\nСв-08ГА\nOK Autrod 12.22",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ОСЦ-45\nОСЦ-45М\nАН-348А\nLincoln-780\nOK Flux 10.81",
+            "segments": [
+              {
+                "text": "ОСЦ-45\nОСЦ-45М\nАН-348А\nLincoln-780\nOK Flux 10.81",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ГС\nOK Tigrod 12.64",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ГС\nOK Tigrod 12.64",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nOK AristoRod 12.50",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nOK AristoRod 12.50",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "15ХМ",
+            "segments": [
+              {
+                "text": "15ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20\nP265GH",
+            "segments": [
+              {
+                "text": "20\nP265GH",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А",
+            "segments": [
+              {
+                "text": "Э50А",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08Г2С\nСв-08ГА\nOK Autrod 12.24",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08Г2С\nСв-08ГА\nOK Autrod 12.24",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+            "segments": [
+              {
+                "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "15ХМ",
+            "segments": [
+              {
+                "text": "15ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "15ХМ",
+            "segments": [
+              {
+                "text": "15ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А\nЭ-09Х1М",
+            "segments": [
+              {
+                "text": "Э50А\nЭ-09Х1М",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2\nСв-10Г2\nСв-08ГА\nOK Autrod 12.24",
+            "segments": [
+              {
+                "text": "Св-08Г2\nСв-10Г2\nСв-08ГА\nOK Autrod 12.24",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+            "segments": [
+              {
+                "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "15ХМ",
+            "segments": [
+              {
+                "text": "15ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12ХМ",
+            "segments": [
+              {
+                "text": "12ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А",
+            "segments": [
+              {
+                "text": "Э50А",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2\nСв-08ГА\nOK Autrod 12.24",
+            "segments": [
+              {
+                "text": "Св-08Г2\nСв-08ГА\nOK Autrod 12.24",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+            "segments": [
+              {
+                "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.81",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х1МФ-ПВ, 12Х1МФ, 12Х1МФ+",
+            "segments": [
+              {
+                "text": "12Х1МФ-ПВ, 12Х1МФ, 12Х1МФ+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ",
+            "segments": [
+              {
+                "text": "12Х1МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э-09Х1М\nЭ50А-Ф\nОК 76.18\nОК 76.16",
+            "segments": [
+              {
+                "text": "Э-09Х1М\nЭ50А-Ф\nОК 76.18\nОК 76.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+            "segments": [
+              {
+                "text": "ФВТ-1, ФЦ-11\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "",
+            "segments": []
+          },
+          {
+            "kind": "data",
+            "text": "",
+            "segments": []
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 12Х1МФ-ПВ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 12Х1МФ-ПВ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20\nP265GH",
+            "segments": [
+              {
+                "text": "20\nP265GH",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А\nЭ50А-Ф",
+            "segments": [
+              {
+                "text": "Э50А\nЭ50А-Ф",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08ГА\nOK Autrod 12.22\nOK Autrod 12.24",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08ГА\nOK Autrod 12.22\nOK Autrod 12.24",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1\nLincoln-780\nOK Flux 10.81",
+            "segments": [
+              {
+                "text": "ФВТ-1\nLincoln-780\nOK Flux 10.81",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ГС\nOK Tigrod 12.64",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ГС\nOK Tigrod 12.64",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nOK AristoRod 12.50",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nOK AristoRod 12.50",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "12Х1МФ, 12Х1МФ-ПВ",
+            "segments": [
+              {
+                "text": "12Х1МФ, 12Х1МФ-ПВ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12ХМ",
+            "segments": [
+              {
+                "text": "12ХМ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16",
+            "segments": [
+              {
+                "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+            "segments": [
+              {
+                "text": "ФВТ-1\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+            "segments": [
+              {
+                "text": "Св-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10CrMo9-10, 10CrMo9-10+",
+            "segments": [
+              {
+                "text": "10CrMo9-10, 10CrMo9-10+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ\n12ХМ\n10CrMo9-10",
+            "segments": [
+              {
+                "text": "12Х1МФ\n12ХМ\n10CrMo9-10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16\nОК 76.28",
+            "segments": [
+              {
+                "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16\nОК 76.28",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC\nOK Autrod 13.20 SC",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC\nOK Autrod 13.20 SC",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+            "segments": [
+              {
+                "text": "ФВТ-1\nLincoln-780\nOK Flux 10.63\nOK Flux 10.62",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16\nOK Tigrod 13.22",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08ХГСМА\nOK Tigrod 13.12\nOK Tigrod 13.16\nOK Tigrod 13.22",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10CrMo9-10+12Х1МФ, 13CrMo4-5+12Х1МФ, 12Х1МФ-ПВ",
+            "segments": [
+              {
+                "text": "10CrMo9-10+12Х1МФ, 13CrMo4-5+12Х1МФ, 12Х1МФ-ПВ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12Х1МФ\n10CrMo9-10\n13CrMo4-5",
+            "segments": [
+              {
+                "text": "12Х1МФ\n10CrMo9-10\n13CrMo4-5",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16\nОК 76.28",
+            "segments": [
+              {
+                "text": "Э50А-Ф\nЭ-09Х1М\nОК 76.18\nОК 76.16\nОК 76.28",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC\nOK Autrod 13.20 SC",
+            "segments": [
+              {
+                "text": "Св-10Г2\nСв-08ГА\nСв-08ХМ\nOK Autrod 13.10 SC\nOK Autrod 13.20 SC",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "ФВТ-1, ФЦ-11\nLincoln-780\nLincoln-888\nOK Flux 10.63\nOK Flux 10.62",
+            "segments": [
+              {
+                "text": "ФВТ-1, ФЦ-11\nLincoln-780\nLincoln-888\nOK Flux 10.63\nOK Flux 10.62",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "",
+            "segments": []
+          },
+          {
+            "kind": "data",
+            "text": "Св-08ХМ\nСв-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12\nOK AristoRod 13.22",
+            "segments": [
+              {
+                "text": "Св-08ХМ\nСв-08Г2С\nСв-08ХГСМА\nOK AristoRod 13.12\nOK AristoRod 13.22",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Примечание — Согласно требованиям РД 03-615 при наличии Свидетельства о производственной аттестации технологии сварки можно использовать и другие сварочные материалы (сварочную проволоку, флюсы) после получения разрешения территориального органа Ростехнадзора на применение данной технологии сварки.\n(Измененная редакция, Изм. № 2).",
+            "segments": [
+              {
+                "text": "Примечание — Согласно требованиям РД 03-615 при наличии Свидетельства о производственной аттестации технологии сварки можно использовать и другие сварочные материалы (сварочную проволоку, флюсы) после получения разрешения территориального органа Ростехнадзора на применение данной технологии сварки.\n(Измененная редакция, Изм. № 2).",
+                "marks": {}
+              }
+            ],
+            "colspan": 7,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 7,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 2,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 3,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 4,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 5,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                },
+                {
+                  "r": 0,
+                  "c": 6,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "data",
+                  "text": "",
+                  "segments": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "notes": "Примечание — Согласно требованиям РД 03-615 при наличии Свидетельства о производственной аттестации технологии сварки можно использовать и другие сварочные материалы (сварочную проволоку, флюсы) после получения разрешения территориального органа Ростехнадзора на применение данной технологии сварки.\n(Измененная редакция, Изм. № 2).",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

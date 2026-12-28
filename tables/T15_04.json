@@ -1,0 +1,4501 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T15.4",
+    "number": "15.4",
+    "title": "Схемы шипования труб мембранного экрана",
+    "section": "15",
+    "source_clause": "15.3.1",
+    "row_count": 46,
+    "column_count": 9,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Обозначение шипования труб мембранного экрана",
+            "segments": [
+              {
+                "text": "Обозначение шипования труб мембранного экрана",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Da, мм",
+            "segments": [
+              {
+                "text": "D",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "a",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "tэ, мм",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "э",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "dш, мм",
+            "segments": [
+              {
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "ш",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "n, шт.",
+            "segments": [
+              {
+                "text": "n",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": ", шт.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "tш, мм",
+            "segments": [
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "ш",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", мм",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "n1тр, шт.",
+            "segments": [
+              {
+                "text": "n",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1тр",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", шт.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "n1м2, шт.",
+            "segments": [
+              {
+                "text": "n",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "1м2",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", шт.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "fш, %",
+            "segments": [
+              {
+                "text": "f",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "ш",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": ", %",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/46-10-2-20П*",
+            "segments": [
+              {
+                "text": "32/46-10-2-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "46",
+            "segments": [
+              {
+                "text": "46",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100",
+            "segments": [
+              {
+                "text": "100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3260",
+            "segments": [
+              {
+                "text": "3260",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,6",
+            "segments": [
+              {
+                "text": "25,6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/46-10-2-25П*",
+            "segments": [
+              {
+                "text": "32/46-10-2-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "46",
+            "segments": [
+              {
+                "text": "46",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2600",
+            "segments": [
+              {
+                "text": "2600",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20,4",
+            "segments": [
+              {
+                "text": "20,4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/46-10-3-16",
+            "segments": [
+              {
+                "text": "32/46-10-3-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "188",
+            "segments": [
+              {
+                "text": "188",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4087",
+            "segments": [
+              {
+                "text": "4087",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32,1",
+            "segments": [
+              {
+                "text": "32,1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/46-10-3-20",
+            "segments": [
+              {
+                "text": "32/46-10-3-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3260",
+            "segments": [
+              {
+                "text": "3260",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,6",
+            "segments": [
+              {
+                "text": "25,6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/46-10-3-25",
+            "segments": [
+              {
+                "text": "32/46-10-3-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2600",
+            "segments": [
+              {
+                "text": "2600",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20,4",
+            "segments": [
+              {
+                "text": "20,4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/48-10-2-20П*",
+            "segments": [
+              {
+                "text": "32/48-10-2-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100",
+            "segments": [
+              {
+                "text": "100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3125",
+            "segments": [
+              {
+                "text": "3125",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,5",
+            "segments": [
+              {
+                "text": "24,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/48-10-2-25П*",
+            "segments": [
+              {
+                "text": "32/48-10-2-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "19,6",
+            "segments": [
+              {
+                "text": "19,6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/48-10-3-16",
+            "segments": [
+              {
+                "text": "32/48-10-3-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "188",
+            "segments": [
+              {
+                "text": "188",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3917",
+            "segments": [
+              {
+                "text": "3917",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30,1",
+            "segments": [
+              {
+                "text": "30,1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/48-10-3-20",
+            "segments": [
+              {
+                "text": "32/48-10-3-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3125",
+            "segments": [
+              {
+                "text": "3125",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,5",
+            "segments": [
+              {
+                "text": "24,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "32/48-10-3-25",
+            "segments": [
+              {
+                "text": "32/48-10-3-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32",
+            "segments": [
+              {
+                "text": "32",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "48",
+            "segments": [
+              {
+                "text": "48",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2600",
+            "segments": [
+              {
+                "text": "2600",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20,4",
+            "segments": [
+              {
+                "text": "20,4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "36/50-10-2-20П*",
+            "segments": [
+              {
+                "text": "36/50-10-2-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "36",
+            "segments": [
+              {
+                "text": "36",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100",
+            "segments": [
+              {
+                "text": "100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3000",
+            "segments": [
+              {
+                "text": "3000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28,5",
+            "segments": [
+              {
+                "text": "28,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "36/50-10-2-25П*",
+            "segments": [
+              {
+                "text": "36/50-10-2-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "36",
+            "segments": [
+              {
+                "text": "36",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "18,8",
+            "segments": [
+              {
+                "text": "18,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "36/50-10-3-25",
+            "segments": [
+              {
+                "text": "36/50-10-3-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "36",
+            "segments": [
+              {
+                "text": "36",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "18,8",
+            "segments": [
+              {
+                "text": "18,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/50-10-2-20П*",
+            "segments": [
+              {
+                "text": "38/50-10-2-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "100",
+            "segments": [
+              {
+                "text": "100",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3000",
+            "segments": [
+              {
+                "text": "3000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "23,5",
+            "segments": [
+              {
+                "text": "23,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/50-10-2-25П*",
+            "segments": [
+              {
+                "text": "38/50-10-2-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2",
+            "segments": [
+              {
+                "text": "2",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "18,8",
+            "segments": [
+              {
+                "text": "18,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/50-10-3-16",
+            "segments": [
+              {
+                "text": "38/50-10-3-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "188",
+            "segments": [
+              {
+                "text": "188",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3760",
+            "segments": [
+              {
+                "text": "3760",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "29,5",
+            "segments": [
+              {
+                "text": "29,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/50-10-3-20",
+            "segments": [
+              {
+                "text": "38/50-10-3-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3000",
+            "segments": [
+              {
+                "text": "3000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "23,5",
+            "segments": [
+              {
+                "text": "23,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/50-10-3-25",
+            "segments": [
+              {
+                "text": "38/50-10-3-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "18,8",
+            "segments": [
+              {
+                "text": "18,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "38/60-10-3-20",
+            "segments": [
+              {
+                "text": "38/60-10-3-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "38",
+            "segments": [
+              {
+                "text": "38",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "19,5",
+            "segments": [
+              {
+                "text": "19,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-10-3-20",
+            "segments": [
+              {
+                "text": "50/70-10-3-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2850",
+            "segments": [
+              {
+                "text": "2850",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "22,3",
+            "segments": [
+              {
+                "text": "22,3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-10-3-25П*",
+            "segments": [
+              {
+                "text": "50/70-10-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2550",
+            "segments": [
+              {
+                "text": "2550",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20,0",
+            "segments": [
+              {
+                "text": "20,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-12-3-20П*",
+            "segments": [
+              {
+                "text": "50/70-12-3-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2850",
+            "segments": [
+              {
+                "text": "2850",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "22,5",
+            "segments": [
+              {
+                "text": "22,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-12-3-25П*",
+            "segments": [
+              {
+                "text": "50/70-12-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2290",
+            "segments": [
+              {
+                "text": "2290",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,8",
+            "segments": [
+              {
+                "text": "25,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-10-4-16",
+            "segments": [
+              {
+                "text": "50/70-10-4-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "250",
+            "segments": [
+              {
+                "text": "250",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3570",
+            "segments": [
+              {
+                "text": "3570",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28,0",
+            "segments": [
+              {
+                "text": "28,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-10-4-20",
+            "segments": [
+              {
+                "text": "50/70-10-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2857",
+            "segments": [
+              {
+                "text": "2857",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "22,4",
+            "segments": [
+              {
+                "text": "22,4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-12-4-20",
+            "segments": [
+              {
+                "text": "50/70-12-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2857",
+            "segments": [
+              {
+                "text": "2857",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "32,3",
+            "segments": [
+              {
+                "text": "32,3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/70-12-4-25",
+            "segments": [
+              {
+                "text": "50/70-12-4-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "70",
+            "segments": [
+              {
+                "text": "70",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "160",
+            "segments": [
+              {
+                "text": "160",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2290",
+            "segments": [
+              {
+                "text": "2290",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25,8",
+            "segments": [
+              {
+                "text": "25,8",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/75-10-3-20П*",
+            "segments": [
+              {
+                "text": "50/75-10-3-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2650",
+            "segments": [
+              {
+                "text": "2650",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "23,5",
+            "segments": [
+              {
+                "text": "23,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/75-12-3-20П*",
+            "segments": [
+              {
+                "text": "50/75-12-3-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2650",
+            "segments": [
+              {
+                "text": "2650",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "33,0",
+            "segments": [
+              {
+                "text": "33,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/75-12-3-25П*",
+            "segments": [
+              {
+                "text": "50/75-12-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30,0",
+            "segments": [
+              {
+                "text": "30,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "50/75-12-4-25",
+            "segments": [
+              {
+                "text": "50/75-12-4-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "50",
+            "segments": [
+              {
+                "text": "50",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "160",
+            "segments": [
+              {
+                "text": "160",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2140",
+            "segments": [
+              {
+                "text": "2140",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,0",
+            "segments": [
+              {
+                "text": "24,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-10-3-25П*",
+            "segments": [
+              {
+                "text": "57/75-10-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "21,2",
+            "segments": [
+              {
+                "text": "21,2",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-12-3-25П*",
+            "segments": [
+              {
+                "text": "57/75-12-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2400",
+            "segments": [
+              {
+                "text": "2400",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,0",
+            "segments": [
+              {
+                "text": "24,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-10-4-16",
+            "segments": [
+              {
+                "text": "57/75-10-4-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "250",
+            "segments": [
+              {
+                "text": "250",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3333",
+            "segments": [
+              {
+                "text": "3333",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "26,1",
+            "segments": [
+              {
+                "text": "26,1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-10-4-20",
+            "segments": [
+              {
+                "text": "57/75-10-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2667",
+            "segments": [
+              {
+                "text": "2667",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20,9",
+            "segments": [
+              {
+                "text": "20,9",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-12-4-20",
+            "segments": [
+              {
+                "text": "57/75-12-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2667",
+            "segments": [
+              {
+                "text": "2667",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30,1",
+            "segments": [
+              {
+                "text": "30,1",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "57/75-12-4-25",
+            "segments": [
+              {
+                "text": "57/75-12-4-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "57",
+            "segments": [
+              {
+                "text": "57",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "75",
+            "segments": [
+              {
+                "text": "75",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "160",
+            "segments": [
+              {
+                "text": "160",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2130",
+            "segments": [
+              {
+                "text": "2130",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,0",
+            "segments": [
+              {
+                "text": "24,0",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-10-3-30П*",
+            "segments": [
+              {
+                "text": "60/80-10-3-30П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "30",
+            "segments": [
+              {
+                "text": "30",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "19,6",
+            "segments": [
+              {
+                "text": "19,6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-10-3-25П*",
+            "segments": [
+              {
+                "text": "60/80-10-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2250",
+            "segments": [
+              {
+                "text": "2250",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "17,5",
+            "segments": [
+              {
+                "text": "17,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-12-3-20П*",
+            "segments": [
+              {
+                "text": "60/80-12-3-20П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "150",
+            "segments": [
+              {
+                "text": "150",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28,2",
+            "segments": [
+              {
+                "text": "28,2",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-12-3-25П*",
+            "segments": [
+              {
+                "text": "60/80-12-3-25П*",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3",
+            "segments": [
+              {
+                "text": "3",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "120",
+            "segments": [
+              {
+                "text": "120",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2000",
+            "segments": [
+              {
+                "text": "2000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "22,5",
+            "segments": [
+              {
+                "text": "22,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-10-4-16",
+            "segments": [
+              {
+                "text": "60/80-10-4-16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "16",
+            "segments": [
+              {
+                "text": "16",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "250",
+            "segments": [
+              {
+                "text": "250",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "3125",
+            "segments": [
+              {
+                "text": "3125",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "24,5",
+            "segments": [
+              {
+                "text": "24,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-10-4-20",
+            "segments": [
+              {
+                "text": "60/80-10-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "10",
+            "segments": [
+              {
+                "text": "10",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "19,6",
+            "segments": [
+              {
+                "text": "19,6",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-12-4-20",
+            "segments": [
+              {
+                "text": "60/80-12-4-20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "20",
+            "segments": [
+              {
+                "text": "20",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "200",
+            "segments": [
+              {
+                "text": "200",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2500",
+            "segments": [
+              {
+                "text": "2500",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "28,3",
+            "segments": [
+              {
+                "text": "28,3",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "60/80-12-4-25",
+            "segments": [
+              {
+                "text": "60/80-12-4-25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "60",
+            "segments": [
+              {
+                "text": "60",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "80",
+            "segments": [
+              {
+                "text": "80",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "12",
+            "segments": [
+              {
+                "text": "12",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "4",
+            "segments": [
+              {
+                "text": "4",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "25",
+            "segments": [
+              {
+                "text": "25",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "160",
+            "segments": [
+              {
+                "text": "160",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "2000",
+            "segments": [
+              {
+                "text": "2000",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "22,5",
+            "segments": [
+              {
+                "text": "22,5",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "* Один ряд шипов приварен к проставке.\n(Измененная редакция, Изм. № 1).\n\nКонтрольные замечания по исходному PDF (значения сохранены без исправления): в строках 32/48-10-2-20П* и 32/48-10-2-25П* обозначение содержит «-2-», при этом в столбце n указано 3; в строке 50/70-10-3-25П* обозначение содержит «-25», при этом в столбце tш напечатано 20. Эти расхождения требуют проверки по утвержденному экземпляру.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

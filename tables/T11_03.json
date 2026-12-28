@@ -1,0 +1,122 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-T11.3",
+    "number": "11.3",
+    "title": "Отклонения размеров отдельных труб поверхностей нагрева различных конфигураций",
+    "section": "11.2",
+    "source_clause": "11.2.5",
+    "row_count": 3,
+    "column_count": 2,
+    "header_row_count": 1,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Размеры",
+            "segments": [
+              {
+                "text": "Размеры",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Предельные отклонения, мм",
+            "segments": [
+              {
+                "text": "Предельные отклонения, мм",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Длина труб:\nдо 10 м включ.\nсвыше 10 м",
+            "segments": [
+              {
+                "text": "Длина труб:\nдо 10 м включ.\nсвыше 10 м",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3\n±4",
+            "segments": [
+              {
+                "text": "±3\n±4",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "L, Б, В на расстоянии 200 мм от гиба",
+            "segments": [
+              {
+                "text": "L, Б, В",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " на расстоянии 200 мм от гиба",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "±3, но не более 5 мм по всей длине",
+            "segments": [
+              {
+                "text": "±3, но не более 5 мм по всей длине",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

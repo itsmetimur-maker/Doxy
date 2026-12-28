@@ -1,0 +1,849 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T6.2",
+    "number": "6.2",
+    "title": "Вид испытаний и контроля труб для коллекторов и трубопроводов",
+    "section": "6",
+    "source_clause": "6.1.7",
+    "row_count": 17,
+    "column_count": 4,
+    "header_row_count": 3,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Вид испытаний и контроля труб для\nколлекторов и трубопроводов",
+            "segments": [
+              {
+                "text": "Вид испытаний и контроля труб для\nколлекторов и трубопроводов",
+                "marks": {}
+              }
+            ],
+            "rowspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Объем испытаний контроля",
+            "segments": [
+              {
+                "text": "Объем испытаний контроля",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Группа изделий оборудования",
+            "segments": [
+              {
+                "text": "Группа изделий оборудования",
+                "marks": {}
+              }
+            ],
+            "colspan": 3,
+            "merge_backup": {
+              "version": 1,
+              "rows": 1,
+              "cols": 3,
+              "cells": [
+                {
+                  "r": 0,
+                  "c": 0,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "header",
+                  "text": "I",
+                  "segments": [
+                    {
+                      "text": "I",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 0,
+                  "c": 1,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "header",
+                  "text": "II",
+                  "segments": [
+                    {
+                      "text": "II",
+                      "marks": {}
+                    }
+                  ]
+                },
+                {
+                  "r": 0,
+                  "c": 2,
+                  "rowspan": 1,
+                  "colspan": 1,
+                  "kind": "header",
+                  "text": "III",
+                  "segments": [
+                    {
+                      "text": "III",
+                      "marks": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "",
+            "segments": []
+          },
+          {
+            "kind": "header",
+            "text": "I",
+            "segments": [
+              {
+                "text": "I",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "II",
+            "segments": [
+              {
+                "text": "II",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "III",
+            "segments": [
+              {
+                "text": "III",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Визуальный контроль качества поверхности труб по РД 03-606",
+            "segments": [
+              {
+                "text": "Визуальный контроль качества поверхности труб по РД 03-606",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Измерительный контроль: наружный диаметр, толщина стенки, разностенность, кривизна, овальность по РД 03-606, ТУ 14-ЗР-55",
+            "segments": [
+              {
+                "text": "Измерительный контроль: наружный диаметр, толщина стенки, разностенность, кривизна, овальность по РД 03-606, ТУ 14-ЗР-55",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Контроль химического состава по ГОСТ 12344 и др.",
+            "segments": [
+              {
+                "text": "Контроль химического состава по ГОСТ 12344 и др.",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
+            "segments": [
+              {
+                "text": "Испытание на растяжение при комнатной температуре ",
+                "marks": {}
+              },
+              {
+                "text": "σ",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "В",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ", σ",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "0,2 ",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": ", δ, ψ",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " по ГОСТ 10006",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Испытание на ударный изгиб при комнатной температуре по ГОСТ 9454",
+            "segments": [
+              {
+                "text": "Испытание на ударный изгиб при комнатной температуре по ГОСТ 9454",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Технологические испытания: сплющивание или изгиб по ГОСТ 8695, ГОСТ 3728, ГОСТ 14019",
+            "segments": [
+              {
+                "text": "Технологические испытания: сплющивание или изгиб по ГОСТ 8695, ГОСТ 3728, ГОСТ 14019",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Контроль микроструктуры сталей по ТУ 14-ЗР-55",
+            "segments": [
+              {
+                "text": "Контроль микроструктуры сталей по ТУ 14-ЗР-55",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Контроль макроструктуры по ГОСТ 10243",
+            "segments": [
+              {
+                "text": "Контроль макроструктуры по ГОСТ 10243",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Испытание на растяжение при повышенных температурах σ0,2 по ГОСТ 9651",
+            "segments": [
+              {
+                "text": "Испытание на растяжение при повышенных температурах σ",
+                "marks": {}
+              },
+              {
+                "text": "0,2",
+                "marks": {
+                  "sub": true
+                }
+              },
+              {
+                "text": " по ГОСТ 9651",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "УК на выявление продольных дефектов по ТУ 14-ЗР-55",
+            "segments": [
+              {
+                "text": "УК на выявление продольных дефектов по ТУ 14-ЗР-55",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Испытание гидравлическим давлением по ГОСТ 3845",
+            "segments": [
+              {
+                "text": "Испытание гидравлическим давлением по ГОСТ 3845",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Испытание на твёрдость по ГОСТ 9012",
+            "segments": [
+              {
+                "text": "Испытание на твёрдость по ГОСТ 9012",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "УК на выявление дефектов типа «расслоение» для горячепрессованных редуцированных труб, изготовленных из непрерывно литой заготовки по ТУ 14-ЗР-55",
+            "segments": [
+              {
+                "text": "УК на выявление дефектов типа «расслоение» для горячепрессованных редуцированных труб, изготовленных из непрерывно литой заготовки по ТУ 14-ЗР-55",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "Контроль загрязнённости неметаллическими включениями по ГОСТ 1778",
+            "segments": [
+              {
+                "text": "Контроль загрязнённости неметаллическими включениями по ГОСТ 1778",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "+",
+            "segments": [
+              {
+                "text": "+",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "--",
+            "segments": [
+              {
+                "text": "--",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}

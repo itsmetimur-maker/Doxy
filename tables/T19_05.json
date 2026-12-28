@@ -1,0 +1,184 @@
+﻿{
+  "schema": "tka.table.v3",
+  "schema_version": 3,
+  "document": {
+    "designation": "СТО ЦКТИ 10.002-2007"
+  },
+  "table": {
+    "id": "СТО-ЦКТИ-10-002-2007-T19.5",
+    "number": "19.5",
+    "title": "Температура выдержки при высоких отпусках",
+    "section": "19",
+    "source_clause": "19.6.2.1",
+    "row_count": 4,
+    "column_count": 4,
+    "header_row_count": 2,
+    "rows": [
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Сочетание марок сталей сваренных элементов",
+            "segments": [
+              {
+                "text": "Сочетание марок сталей сваренных элементов",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          },
+          {
+            "kind": "header",
+            "text": "Температура выдержки при высоких отпусках, °С",
+            "segments": [
+              {
+                "text": "Температура выдержки при высоких отпусках, °С",
+                "marks": {}
+              }
+            ],
+            "colspan": 2
+          }
+        ]
+      },
+      {
+        "kind": "header",
+        "cells": [
+          {
+            "kind": "header",
+            "text": "Марка стали одной детали",
+            "segments": [
+              {
+                "text": "Марка стали одной детали",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Марка стали другой детали",
+            "segments": [
+              {
+                "text": "Марка стали другой детали",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Промежуточных",
+            "segments": [
+              {
+                "text": "Промежуточных",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "header",
+            "text": "Окончательных",
+            "segments": [
+              {
+                "text": "Окончательных",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х9МФБ-Ш, 10Х9МФБ, 12Х11В2МФ",
+            "segments": [
+              {
+                "text": "10Х9МФБ-Ш, 10Х9МФБ, 12Х11В2МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "15Х1М1Ф, 20ХМФЛ, 15Х1МФЛ, 12Х1МФ",
+            "segments": [
+              {
+                "text": "15Х1М1Ф, 20ХМФЛ, 15Х1МФЛ, 12Х1МФ",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "720–740",
+            "segments": [
+              {
+                "text": "720–740",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "730–750",
+            "segments": [
+              {
+                "text": "730–750",
+                "marks": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "data",
+        "cells": [
+          {
+            "kind": "data",
+            "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+            "segments": [
+              {
+                "text": "10Х13Г12БС2Н2Д2 (ДИ-59)",
+                "marks": {}
+              }
+            ]
+          },
+          {
+            "kind": "data",
+            "text": "по технологии, разработанной специализированной организацией",
+            "segments": [
+              {
+                "text": "по технологии, разработанной специализированной организацией",
+                "marks": {}
+              }
+            ],
+            "colspan": 3
+          }
+        ]
+      }
+    ],
+    "notes": "Измененная редакция, Изм. № 1.",
+    "review": {
+      "status": "source_verified",
+      "structure_verified": true,
+      "values_verified": true,
+      "source_crosscheck": true
+    }
+  },
+  "provenance": {
+    "representation": "manually_editable_table",
+    "cell_text_preserved": true,
+    "formatting": [
+      "italic",
+      "bold",
+      "subscript",
+      "superscript"
+    ],
+    "cell_semantics": "per_cell_th_td",
+    "merged_cells": {
+      "encoding": "rowspan_colspan",
+      "merge_reversible": true
+    }
+  }
+}
