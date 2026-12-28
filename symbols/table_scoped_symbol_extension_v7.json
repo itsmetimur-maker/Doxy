@@ -27,14 +27,14 @@
     "table_folder": "tables/",
     "table_groups": 6,
     "table_files_referenced": 26,
-    "candidate_entry_count": 67,
+    "candidate_entry_count": 73,
     "locator_precision": "exact_table_row_cell_for_matched_candidates",
-    "table_cell_occurrence_record_count": 116,
-    "unique_table_cell_count": 86,
-    "matched_candidate_count": 67,
+    "table_cell_occurrence_record_count": 121,
+    "unique_table_cell_count": 91,
+    "matched_candidate_count": 73,
     "unlocated_candidate_count": 0,
     "unlocated_candidate_ids": [],
-    "limitation": "Exact locators are created only where notation was found in the referenced table JSON. Unlocated candidates remain unresolved. Semantic meanings and units are not assigned automatically."
+    "limitation": "Точные локаторы по проверенным кандидатам; значения назначены только по подтвержденным контекстам. Не исчерпывающий индекс."
   },
   "rules": {
     "no_global_replacement": true,
@@ -132,7 +132,12 @@
         "Δr",
         "ΔR",
         "c",
-        "ΔD"
+        "ΔD",
+        "L₁",
+        "L₂",
+        "h",
+        "h₁",
+        "k"
       ],
       "context_note": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы."
     },
@@ -165,7 +170,8 @@
         "ΔC",
         "t₃",
         "Δt",
-        "ΔL"
+        "ΔL",
+        "Da"
       ],
       "context_note": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями."
     },
@@ -253,10 +259,10 @@
         ],
         "locator_precision": "exact_table_row_cell"
       },
-      "meaning": null,
-      "unit": null,
+      "meaning": "Временное сопротивление при растяжении",
+      "unit": "МПа",
       "category": "table_local_candidate",
-      "semantic_status": "not_assigned",
+      "semantic_status": "verified_in_referenced_test_standards",
       "base_dictionary_relation": "no_exact_notation_match_identified",
       "source": {
         "type": "existing_tka_table_json",
@@ -276,7 +282,20 @@
           "U+0412"
         ],
         "case_sensitive": true,
-        "script_sensitive": true
+        "script_sensitive": true,
+        "display_segments": [
+          {
+            "text": "σ",
+            "marks": {}
+          },
+          {
+            "text": "В",
+            "marks": {
+              "sub": true
+            }
+          }
+        ],
+        "display_note": "Unicode не содержит подстрочной кириллической В; хранить исходные кодовые точки и структурную разметку, а не заменять латиницей."
       },
       "notes": "Обозначения механических свойств и результатов испытаний; значения не переопределяются здесь.",
       "matches": [
@@ -286,11 +305,11 @@
           "table_file": "T06_01.json",
           "table_id": "STO-CKTI-10.002-2007-T6_1",
           "source_clause": "6.1.7",
-          "source_pdf_page": 14,
+          "source_pdf_page": 15,
           "source_pdf_pages": [
-            14
+            15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -306,7 +325,19 @@
           "match_offset_unit": "UTF-16 code units",
           "match_count": 1,
           "match_method": "segment_markup_rendering",
-          "table_review_status": "source_verified"
+          "table_review_status": "source_verified",
+          "notation_segments": [
+            {
+              "text": "σ",
+              "marks": {}
+            },
+            {
+              "text": "В",
+              "marks": {
+                "sub": true
+              }
+            }
+          ]
         },
         {
           "notation": "σВ",
@@ -318,7 +349,7 @@
           "source_pdf_pages": [
             15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -334,7 +365,19 @@
           "match_offset_unit": "UTF-16 code units",
           "match_count": 1,
           "match_method": "segment_markup_rendering",
-          "table_review_status": "source_verified"
+          "table_review_status": "source_verified",
+          "notation_segments": [
+            {
+              "text": "σ",
+              "marks": {}
+            },
+            {
+              "text": "В",
+              "marks": {
+                "sub": true
+              }
+            }
+          ]
         },
         {
           "notation": "σВ",
@@ -344,10 +387,9 @@
           "source_clause": "6.1.7",
           "source_pdf_page": 16,
           "source_pdf_pages": [
-            16,
-            17
+            16
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -355,20 +397,38 @@
           "cell_index_kind": "row.cells_array_index",
           "cell_id": null,
           "cell_kind": "data",
-          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
-          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
+          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
           "match_offsets": [
             50
           ],
           "match_offset_unit": "UTF-16 code units",
           "match_count": 1,
           "match_method": "segment_markup_rendering",
-          "table_review_status": "source_verified"
+          "table_review_status": "source_verified",
+          "notation_segments": [
+            {
+              "text": "σ",
+              "marks": {}
+            },
+            {
+              "text": "В",
+              "marks": {
+                "sub": true
+              }
+            }
+          ]
         }
       ],
       "match_count": 3,
       "matched_token_count": 3,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_source": {
+        "references": [
+          "ГОСТ 10006-80"
+        ],
+        "scope": "Только обозначения испытаний по таблицам 6.1–6.3; применимость/действие НД не подтверждались."
+      }
     },
     {
       "id": "table-symbol:tables_6_1_to_6_3:02",
@@ -389,10 +449,10 @@
         ],
         "locator_precision": "exact_table_row_cell"
       },
-      "meaning": null,
-      "unit": null,
+      "meaning": "Условный предел текучести при остаточной деформации 0,2 %",
+      "unit": "МПа",
       "category": "table_local_candidate",
-      "semantic_status": "not_assigned",
+      "semantic_status": "verified_in_referenced_test_standards",
       "base_dictionary_relation": "no_exact_notation_match_identified",
       "source": {
         "type": "existing_tka_table_json",
@@ -424,11 +484,11 @@
           "table_file": "T06_01.json",
           "table_id": "STO-CKTI-10.002-2007-T6_1",
           "source_clause": "6.1.7",
-          "source_pdf_page": 14,
+          "source_pdf_page": 15,
           "source_pdf_pages": [
-            14
+            15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -452,11 +512,11 @@
           "table_file": "T06_01.json",
           "table_id": "STO-CKTI-10.002-2007-T6_1",
           "source_clause": "6.1.7",
-          "source_pdf_page": 14,
+          "source_pdf_page": 15,
           "source_pdf_pages": [
-            14
+            15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 9,
           "row_index_base": 0,
           "cell_index": 0,
@@ -484,7 +544,7 @@
           "source_pdf_pages": [
             15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -508,11 +568,11 @@
           "table_file": "T06_02.json",
           "table_id": "STO-CKTI-10.002-2007-T6_2",
           "source_clause": "6.1.7",
-          "source_pdf_page": 15,
+          "source_pdf_page": 16,
           "source_pdf_pages": [
-            15
+            16
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 11,
           "row_index_base": 0,
           "cell_index": 0,
@@ -538,10 +598,9 @@
           "source_clause": "6.1.7",
           "source_pdf_page": 16,
           "source_pdf_pages": [
-            16,
-            17
+            16
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -549,8 +608,8 @@
           "cell_index_kind": "row.cells_array_index",
           "cell_id": null,
           "cell_kind": "data",
-          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
-          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
+          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
           "match_offsets": [
             54
           ],
@@ -567,10 +626,9 @@
           "source_clause": "6.1.7",
           "source_pdf_page": 16,
           "source_pdf_pages": [
-            16,
-            17
+            16
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 11,
           "row_index_base": 0,
           "cell_index": 0,
@@ -591,7 +649,14 @@
       ],
       "match_count": 6,
       "matched_token_count": 6,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_source": {
+        "references": [
+          "ГОСТ 10006-80",
+          "ГОСТ 9651-84"
+        ],
+        "scope": "Только обозначения испытаний по таблицам 6.1–6.3; применимость/действие НД не подтверждались."
+      }
     },
     {
       "id": "table-symbol:tables_6_1_to_6_3:03",
@@ -612,10 +677,10 @@
         ],
         "locator_precision": "exact_table_row_cell"
       },
-      "meaning": null,
-      "unit": null,
+      "meaning": "Относительное удлинение после разрыва",
+      "unit": "%",
       "category": "table_local_candidate",
-      "semantic_status": "not_assigned",
+      "semantic_status": "verified_in_referenced_test_standards",
       "base_dictionary_relation": "no_exact_notation_match_identified",
       "source": {
         "type": "existing_tka_table_json",
@@ -644,11 +709,11 @@
           "table_file": "T06_01.json",
           "table_id": "STO-CKTI-10.002-2007-T6_1",
           "source_clause": "6.1.7",
-          "source_pdf_page": 14,
+          "source_pdf_page": 15,
           "source_pdf_pages": [
-            14
+            15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -676,7 +741,7 @@
           "source_pdf_pages": [
             15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -702,10 +767,9 @@
           "source_clause": "6.1.7",
           "source_pdf_page": 16,
           "source_pdf_pages": [
-            16,
-            17
+            16
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -713,8 +777,8 @@
           "cell_index_kind": "row.cells_array_index",
           "cell_id": null,
           "cell_kind": "data",
-          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
-          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
+          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
           "match_offsets": [
             61
           ],
@@ -726,7 +790,13 @@
       ],
       "match_count": 3,
       "matched_token_count": 3,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_source": {
+        "references": [
+          "ГОСТ 10006-80"
+        ],
+        "scope": "Только обозначения испытаний по таблицам 6.1–6.3; применимость/действие НД не подтверждались."
+      }
     },
     {
       "id": "table-symbol:tables_6_1_to_6_3:04",
@@ -741,15 +811,14 @@
           "6.3"
         ],
         "matched_table_numbers": [
-          "6.2",
-          "6.3"
+          "6.2"
         ],
         "locator_precision": "exact_table_row_cell"
       },
-      "meaning": null,
-      "unit": null,
+      "meaning": "Относительное сужение после разрыва",
+      "unit": "%",
       "category": "table_local_candidate",
-      "semantic_status": "not_assigned",
+      "semantic_status": "verified_in_referenced_test_standards",
       "base_dictionary_relation": "no_exact_notation_match_identified",
       "source": {
         "type": "existing_tka_table_json",
@@ -782,36 +851,7 @@
           "source_pdf_pages": [
             15
           ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-          "row_index": 6,
-          "row_index_base": 0,
-          "cell_index": 0,
-          "cell_index_base": 0,
-          "cell_index_kind": "row.cells_array_index",
-          "cell_id": null,
-          "cell_kind": "data",
-          "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
-          "rendered_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
-          "match_offsets": [
-            64
-          ],
-          "match_offset_unit": "UTF-16 code units",
-          "match_count": 1,
-          "match_method": "segment_markup_rendering",
-          "table_review_status": "source_verified"
-        },
-        {
-          "notation": "ψ",
-          "table_number": "6.3",
-          "table_file": "T06_03.json",
-          "table_id": "STO-CKTI-10.002-2007-T6_3",
-          "source_clause": "6.1.7",
-          "source_pdf_page": 16,
-          "source_pdf_pages": [
-            16,
-            17
-          ],
-          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "source_page_precision": "row_page_visually_verified",
           "row_index": 6,
           "row_index_base": 0,
           "cell_index": 0,
@@ -830,9 +870,15 @@
           "table_review_status": "source_verified"
         }
       ],
-      "match_count": 2,
-      "matched_token_count": 2,
-      "membership_status": "table_cells_located"
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located",
+      "semantic_source": {
+        "references": [
+          "ГОСТ 10006-80"
+        ],
+        "scope": "Только обозначения испытаний по таблицам 6.1–6.3; применимость/действие НД не подтверждались."
+      }
     },
     {
       "id": "table-symbol:tables_11_2_to_11_6:01",
@@ -970,7 +1016,8 @@
       ],
       "match_count": 3,
       "matched_token_count": 3,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_scope_note": "Не объединять значения L между таблицами или внутри группы без подтверждения конкретной ячейки/рисунка; meaning и unit оставлены без общего назначения."
     },
     {
       "id": "table-symbol:tables_11_2_to_11_6:02",
@@ -1884,10 +1931,10 @@
           "cell_index_kind": "row.cells_array_index",
           "cell_id": null,
           "cell_kind": "header",
-          "raw_cell_text": "Отклонение от прямолинейности оси f",
-          "rendered_cell_text": "Отклонение от прямолинейности оси f",
+          "raw_cell_text": "Общее отклонение от прямолинейности оси f",
+          "rendered_cell_text": "Общее отклонение от прямолинейности оси f",
           "match_offsets": [
-            34
+            40
           ],
           "match_offset_unit": "UTF-16 code units",
           "match_count": 1,
@@ -2957,7 +3004,8 @@
       ],
       "match_count": 2,
       "matched_token_count": 2,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_scope_note": "Не объединять значения L между таблицами или внутри группы без подтверждения конкретной ячейки/рисунка; meaning и unit оставлены без общего назначения."
     },
     {
       "id": "table-symbol:tables_14_4_to_14_5:04",
@@ -4848,7 +4896,8 @@
       ],
       "match_count": 1,
       "matched_token_count": 1,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_scope_note": "Не объединять значения L между таблицами или внутри группы без подтверждения конкретной ячейки/рисунка; meaning и unit оставлены без общего назначения."
     },
     {
       "id": "table-symbol:tables_15_3_to_15_5:04",
@@ -5169,7 +5218,8 @@
       ],
       "match_count": 4,
       "matched_token_count": 4,
-      "membership_status": "table_cells_located"
+      "membership_status": "table_cells_located",
+      "semantic_scope_note": "Не объединять значения L между таблицами или внутри группы без подтверждения конкретной ячейки/рисунка; meaning и unit оставлены без общего назначения."
     },
     {
       "id": "table-symbol:tables_21_1_and_21_7_to_21_10:02",
@@ -6962,6 +7012,516 @@
       "matched_token_count": 1,
       "membership_status": "table_cells_located",
       "notation_correction_note": "Table 21.10 screenshot and figure 21.15 show B-shaped glyph, not Б. Latin B (U+0042) explicitly selected by user; image alone cannot identify alphabet."
+    },
+    {
+      "id": "table-symbol:tables_14_4_to_14_5:19",
+      "notation": "Da",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_14_4_to_14_5",
+        "section": "14",
+        "candidate_table_numbers": [
+          "14.4",
+          "14.5"
+        ],
+        "matched_table_numbers": [
+          "14.5"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": null,
+      "unit": null,
+      "category": "table_local_candidate",
+      "semantic_status": "not_assigned",
+      "base_dictionary_relation": "no_exact_notation_match_identified",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T14_04.json",
+          "T14_05.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "located_in_existing_table_json; table_review_status_preserved"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0044",
+          "U+0061"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Размерные обозначения элементов и пакетов поверхностей нагрева. Кириллическая Б и латинская B являются разными обозначениями.",
+      "matches": [
+        {
+          "notation": "Da",
+          "table_number": "14.5",
+          "table_file": "T14_05.json",
+          "table_id": "STO-CKTI-10.002-2007-T14_5",
+          "source_clause": "14.6.2",
+          "source_pdf_page": 52,
+          "source_pdf_pages": [
+            52
+          ],
+          "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+          "row_index": 0,
+          "row_index_base": 0,
+          "cell_index": 1,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "header",
+          "raw_cell_text": "Da",
+          "rendered_cell_text": "Da",
+          "match_offsets": [
+            0
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located",
+      "notation_correction_note": "User-provided table 14.5 screenshot and figure 14.15 show Da on baseline. Preserved existing Latin D and a code points; not merged with table 11.2 or Dₐ dictionary record."
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:11",
+      "notation": "L₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ],
+        "matched_table_numbers": [
+          "13.3"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": "Расстояние между осями подвижных и неподвижных опор",
+      "unit": "мм",
+      "category": "table_local_candidate",
+      "semantic_status": "verified_in_table_context",
+      "base_dictionary_relation": "context_specific_do_not_merge",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "source_pdf_page_40_visually_verified"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "matches": [
+        {
+          "notation": "L₁",
+          "table_number": "13.3",
+          "table_file": "T13_03.json",
+          "table_id": "STO-CKTI-10.002-2007-T13_3",
+          "source_clause": "13.3.5",
+          "source_pdf_page": 40,
+          "source_pdf_pages": [
+            40
+          ],
+          "source_page_precision": "row_page_visually_verified",
+          "row_index": 1,
+          "row_index_base": 0,
+          "cell_index": 0,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "data",
+          "raw_cell_text": "Расстояние между осями подвижных и неподвижных опор L1 и ушей коллектора L2:",
+          "rendered_cell_text": "Расстояние между осями подвижных и неподвижных опор L₁ и ушей коллектора L₂:",
+          "match_offsets": [
+            52
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:12",
+      "notation": "L₂",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ],
+        "matched_table_numbers": [
+          "13.3"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": "Расстояние между осями ушей коллектора",
+      "unit": "мм",
+      "category": "table_local_candidate",
+      "semantic_status": "verified_in_table_context",
+      "base_dictionary_relation": "context_specific_do_not_merge",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "source_pdf_page_40_visually_verified"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+004C",
+          "U+2082"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "matches": [
+        {
+          "notation": "L₂",
+          "table_number": "13.3",
+          "table_file": "T13_03.json",
+          "table_id": "STO-CKTI-10.002-2007-T13_3",
+          "source_clause": "13.3.5",
+          "source_pdf_page": 40,
+          "source_pdf_pages": [
+            40
+          ],
+          "source_page_precision": "row_page_visually_verified",
+          "row_index": 1,
+          "row_index_base": 0,
+          "cell_index": 0,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "data",
+          "raw_cell_text": "Расстояние между осями подвижных и неподвижных опор L1 и ушей коллектора L2:",
+          "rendered_cell_text": "Расстояние между осями подвижных и неподвижных опор L₁ и ушей коллектора L₂:",
+          "match_offsets": [
+            73
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:13",
+      "notation": "h",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ],
+        "matched_table_numbers": [
+          "13.3"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": "Расстояние между осью отверстия уха и наружной поверхностью коллектора",
+      "unit": "мм",
+      "category": "table_local_candidate",
+      "semantic_status": "verified_in_table_context",
+      "base_dictionary_relation": "context_specific_do_not_merge",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "source_pdf_page_40_visually_verified"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0068"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "matches": [
+        {
+          "notation": "h",
+          "table_number": "13.3",
+          "table_file": "T13_03.json",
+          "table_id": "STO-CKTI-10.002-2007-T13_3",
+          "source_clause": "13.3.5",
+          "source_pdf_page": 40,
+          "source_pdf_pages": [
+            40
+          ],
+          "source_page_precision": "row_page_visually_verified",
+          "row_index": 4,
+          "row_index_base": 0,
+          "cell_index": 0,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "data",
+          "raw_cell_text": "Расстояние между осью отверстия уха и наружной поверхностью коллектора h",
+          "rendered_cell_text": "Расстояние между осью отверстия уха и наружной поверхностью коллектора h",
+          "match_offsets": [
+            71
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:14",
+      "notation": "h₁",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ],
+        "matched_table_numbers": [
+          "13.3"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора",
+      "unit": "мм",
+      "category": "table_local_candidate",
+      "semantic_status": "verified_in_table_context",
+      "base_dictionary_relation": "context_specific_do_not_merge",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "source_pdf_page_40_visually_verified"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+0068",
+          "U+2081"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "matches": [
+        {
+          "notation": "h₁",
+          "table_number": "13.3",
+          "table_file": "T13_03.json",
+          "table_id": "STO-CKTI-10.002-2007-T13_3",
+          "source_clause": "13.3.5",
+          "source_pdf_page": 40,
+          "source_pdf_pages": [
+            40
+          ],
+          "source_page_precision": "row_page_visually_verified",
+          "row_index": 5,
+          "row_index_base": 0,
+          "cell_index": 0,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "data",
+          "raw_cell_text": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора h1 для штуцеров наружным диаметром:",
+          "rendered_cell_text": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора h₁ для штуцеров наружным диаметром:",
+          "match_offsets": [
+            88
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located"
+    },
+    {
+      "id": "table-symbol:tables_13_1_to_13_8:15",
+      "notation": "k",
+      "scope": {
+        "type": "table_group_candidate",
+        "group_id": "tables_13_1_to_13_8",
+        "section": "13",
+        "candidate_table_numbers": [
+          "13.1",
+          "13.2",
+          "13.3",
+          "13.4",
+          "13.5",
+          "13.6",
+          "13.7",
+          "13.8"
+        ],
+        "matched_table_numbers": [
+          "13.5"
+        ],
+        "locator_precision": "exact_table_row_cell"
+      },
+      "meaning": "Размер конца трубы, введенного в коллектор",
+      "unit": "мм",
+      "category": "table_local_candidate",
+      "semantic_status": "verified_in_table_context",
+      "base_dictionary_relation": "context_specific_do_not_merge",
+      "source": {
+        "type": "existing_tka_table_json",
+        "files": [
+          "T13_01.json",
+          "T13_02.json",
+          "T13_03.json",
+          "T13_04.json",
+          "T13_05.json",
+          "T13_06.json",
+          "T13_07.json",
+          "T13_08.json"
+        ],
+        "locator_precision": "exact_table_row_cell",
+        "verification_status": "source_pdf_page_40_visually_verified"
+      },
+      "notation_integrity": {
+        "normalization_applied": false,
+        "source_spelling_policy": "preserve_exact",
+        "unicode_code_points": [
+          "U+006B"
+        ],
+        "case_sensitive": true,
+        "script_sensitive": true,
+        "script_note": "В PDF графический знак формы k; латинская k принята как размерное обозначение, не как доказанная кодировка исходного PDF."
+      },
+      "notes": "Обозначения геометрических характеристик и отклонений; семантика каждой записи требует привязки к заголовку/примечанию конкретной таблицы.",
+      "matches": [
+        {
+          "notation": "k",
+          "table_number": "13.5",
+          "table_file": "T13_05.json",
+          "table_id": "STO-CKTI-10.002-2007-T13_5",
+          "source_clause": "13.3.9",
+          "source_pdf_page": 40,
+          "source_pdf_pages": [
+            40
+          ],
+          "source_page_precision": "row_page_visually_verified",
+          "row_index": 0,
+          "row_index_base": 0,
+          "cell_index": 1,
+          "cell_index_base": 0,
+          "cell_index_kind": "row.cells_array_index",
+          "cell_id": null,
+          "cell_kind": "header",
+          "raw_cell_text": "Отклонение размера k, мм",
+          "rendered_cell_text": "Отклонение размера k, мм",
+          "match_offsets": [
+            19
+          ],
+          "match_offset_unit": "UTF-16 code units",
+          "match_count": 1,
+          "match_method": "segment_markup_rendering",
+          "table_review_status": "source_verified"
+        }
+      ],
+      "match_count": 1,
+      "matched_token_count": 1,
+      "membership_status": "table_cells_located"
     }
   ],
   "integration_contract": {
@@ -7029,19 +7589,37 @@
       "previous_json_notation": "l₁",
       "resolved_notation": "l",
       "resolution": "User screenshot and figure 21.11 support unindexed italic Latin l. Preserve distinction from ℓ."
+    },
+    {
+      "id": "issue:sem-014-3-table-14-5-Da",
+      "status": "resolved_in_table_json_and_registries",
+      "table_number": "14.5",
+      "table_file": "T14_05.json",
+      "row_index": 0,
+      "cell_index": 1,
+      "source_pdf_page": 52,
+      "source_notation": "Da",
+      "previous_rendered_notation": "Dₐ",
+      "resolved_notation": "Da",
+      "resolution": "User-provided table screenshot and figure 14.15 show both letters on baseline. Existing raw Latin Da preserved; separate contextual candidate and occurrence added. Page 52 is inherited from existing table locators; figure is on page 51."
+    },
+    {
+      "id": "issue:stage4-coverage",
+      "status": "reviewed",
+      "details": "Таблицы 11.5 (стр.34) и 13.4 (стр.40) не содержат условных размерных обозначений из соответствующих групп; 13.3 и 13.5 дополнены локальными кандидатами."
     }
   ],
   "audit_summary": {
-    "candidate_entries": 67,
-    "candidates_with_exact_locators": 67,
+    "candidate_entries": 73,
+    "candidates_with_exact_locators": 73,
     "candidates_without_exact_locators": 0,
     "unlocated_candidate_ids": [],
     "table_files_scanned": 26,
-    "table_cell_occurrence_records": 116,
-    "unique_table_cells": 86,
-    "token_matches_in_cells": 119,
+    "table_cell_occurrence_records": 121,
+    "unique_table_cells": 91,
+    "token_matches_in_cells": 124,
     "empty_cell_scan_skips": 48,
-    "semantic_meanings_assigned": 0,
-    "units_assigned": 0
+    "semantic_meanings_assigned": 9,
+    "units_assigned": 9
   }
 }

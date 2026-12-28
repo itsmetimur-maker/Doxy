@@ -17,7 +17,7 @@
     "text_layer_characters_total": 289612,
     "formula_records_mapped": 13,
     "normative_relation_records_mapped": 13,
-    "occurrence_records": 79,
+    "occurrence_records": 75,
     "limitations": [
       "Некоторые индексы, формулы и обозначения находятся в векторных/графических объектах PDF и не извлекаются как обычный текст.",
       "Это начальный указатель по формулам и математическим соотношениям, а не исчерпывающий индекс всех вхождений в абзацах, таблицах и рисунках.",
@@ -125,7 +125,7 @@
     },
     {
       "id": "issue:relation-L-not-symbol",
-      "severity": "correction_required",
+      "severity": "resolved",
       "title": "В реестре соотношений ошибочно введён символ L",
       "source_notation": [
         "L"
@@ -137,7 +137,8 @@
           "printed_page": 21
         }
       ],
-      "recommendation": "В исправленном реестре хранить это как текстовое нормативное ограничение, не регистрировать L как обозначение."
+      "recommendation": "В исправленном реестре хранить это как текстовое нормативное ограничение, не регистрировать L как обозначение.",
+      "resolution": "Источник p.21 и реестр синхронизированы; L не добавлен."
     }
   ],
   "table_audit_plan": {
@@ -475,24 +476,13 @@
       "verification_basis": "formula_register_variables"
     },
     {
-      "id": "occurrence:0030",
-      "symbol_notation": "αmax",
-      "source_object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
-      "source_object_type": "formula",
-      "source_clause": "10.4.1",
-      "printed_page": 25,
-      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
-      "status": "mapped_to_dictionary_or_local_symbol",
-      "verification_basis": "formula_register_variables"
-    },
-    {
       "id": "occurrence:0031",
       "symbol_notation": "R",
       "source_object_id": "formula:sto-ckti-10-002-2007:10-4-table-10-4-01",
       "source_object_type": "formula",
       "source_clause": "10.4.1",
       "printed_page": 25,
-      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
+      "expression_or_context": "20 / (R/Dₐ), но не более 10",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "formula_register_variables"
     },
@@ -503,13 +493,13 @@
       "source_object_type": "formula",
       "source_clause": "10.4.1",
       "printed_page": 25,
-      "expression_or_context": "α = 20 / (R/Dₐ), но не более 10 %",
+      "expression_or_context": "20 / (R/Dₐ), но не более 10",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "formula_register_variables"
     },
     {
       "id": "occurrence:0033",
-      "symbol_notation": "Dmin",
+      "symbol_notation": "Dₘᵢₙ",
       "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
       "source_object_type": "formula",
       "source_clause": "11.1.2",
@@ -575,7 +565,7 @@
     },
     {
       "id": "occurrence:0039",
-      "symbol_notation": "Dmin",
+      "symbol_notation": "Dₘᵢₙ",
       "source_object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
       "source_object_type": "formula",
       "source_clause": "11.1.2, 11.1.3, 11.1.4",
@@ -827,46 +817,13 @@
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
     {
-      "id": "occurrence:0062",
-      "symbol_notation": "s",
-      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
-      "source_object_type": "normative_relation",
-      "source_clause": "10.3.1",
-      "printed_page": 21,
-      "expression_or_context": "s ≥ 0,1Dₐ",
-      "status": "mapped_to_dictionary_or_local_symbol",
-      "verification_basis": "manual_mapping_against_uploaded_pdf"
-    },
-    {
       "id": "occurrence:0063",
       "symbol_notation": "Dₐ",
       "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
       "source_object_type": "normative_relation",
       "source_clause": "10.3.1",
       "printed_page": 21,
-      "expression_or_context": "s ≥ 0,1Dₐ",
-      "status": "mapped_to_dictionary_or_local_symbol",
-      "verification_basis": "manual_mapping_against_uploaded_pdf"
-    },
-    {
-      "id": "occurrence:0064",
-      "symbol_notation": "R",
-      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
-      "source_object_type": "normative_relation",
-      "source_clause": "10.3.1",
-      "printed_page": 21,
-      "expression_or_context": "s ≥ 0,1Dₐ",
-      "status": "mapped_to_dictionary_or_local_symbol",
-      "verification_basis": "manual_mapping_against_uploaded_pdf"
-    },
-    {
-      "id": "occurrence:0065",
-      "symbol_notation": "s",
-      "source_object_id": "relation:sto-ckti-10-002-2007:10-3-1-02",
-      "source_object_type": "normative_relation",
-      "source_clause": "10.3.1",
-      "printed_page": 21,
-      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "expression_or_context": "с номинальной толщиной стенки не менее 0,1 Dₐ",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
@@ -877,7 +834,7 @@
       "source_object_type": "normative_relation",
       "source_clause": "10.3.1",
       "printed_page": 21,
-      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "expression_or_context": "1,0 < R/Dₐ < 1,7",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
@@ -888,7 +845,7 @@
       "source_object_type": "normative_relation",
       "source_clause": "10.3.1",
       "printed_page": 21,
-      "expression_or_context": "1,0 ≤ R/Dₐ ≤ 1,7",
+      "expression_or_context": "1,0 < R/Dₐ < 1,7",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
@@ -899,7 +856,7 @@
       "source_object_type": "normative_relation",
       "source_clause": "10.3.1",
       "printed_page": 21,
-      "expression_or_context": "Длина прямого участка между гибами должна быть не менее 2 Dₐ.",
+      "expression_or_context": "Длина прямого участка между гибами должно быть не менее 2 Dₐ.",
       "status": "mapped_to_dictionary_or_local_symbol",
       "verification_basis": "manual_mapping_against_uploaded_pdf"
     },
@@ -1030,11 +987,11 @@
       "source_object_id": "STO-CKTI-10.002-2007-T6_1",
       "source_object_type": "table",
       "source_clause": "6.1.7",
-      "printed_page": 14,
+      "printed_page": 15,
       "source_pdf_pages": [
-        14
+        15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂, δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1057,7 +1014,19 @@
       "match_offset_unit": "UTF-16 code units",
       "table_review_status": "source_verified",
       "candidate_id": "table-symbol:tables_6_1_to_6_3:01",
-      "candidate_group_id": "tables_6_1_to_6_3"
+      "candidate_group_id": "tables_6_1_to_6_3",
+      "notation_segments": [
+        {
+          "text": "σ",
+          "marks": {}
+        },
+        {
+          "text": "В",
+          "marks": {
+            "sub": true
+          }
+        }
+      ]
     },
     {
       "id": "occurrence:0081",
@@ -1069,7 +1038,7 @@
       "source_pdf_pages": [
         15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1092,7 +1061,19 @@
       "match_offset_unit": "UTF-16 code units",
       "table_review_status": "source_verified",
       "candidate_id": "table-symbol:tables_6_1_to_6_3:01",
-      "candidate_group_id": "tables_6_1_to_6_3"
+      "candidate_group_id": "tables_6_1_to_6_3",
+      "notation_segments": [
+        {
+          "text": "σ",
+          "marks": {}
+        },
+        {
+          "text": "В",
+          "marks": {
+            "sub": true
+          }
+        }
+      ]
     },
     {
       "id": "occurrence:0082",
@@ -1102,11 +1083,10 @@
       "source_clause": "6.1.7",
       "printed_page": 16,
       "source_pdf_pages": [
-        16,
-        17
+        16
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
       "match_method": "segment_markup_rendering",
@@ -1120,7 +1100,7 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "data",
-      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
+      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
       "match_count": 1,
       "match_offsets": [
         50
@@ -1128,7 +1108,19 @@
       "match_offset_unit": "UTF-16 code units",
       "table_review_status": "source_verified",
       "candidate_id": "table-symbol:tables_6_1_to_6_3:01",
-      "candidate_group_id": "tables_6_1_to_6_3"
+      "candidate_group_id": "tables_6_1_to_6_3",
+      "notation_segments": [
+        {
+          "text": "σ",
+          "marks": {}
+        },
+        {
+          "text": "В",
+          "marks": {
+            "sub": true
+          }
+        }
+      ]
     },
     {
       "id": "occurrence:0083",
@@ -1136,11 +1128,11 @@
       "source_object_id": "STO-CKTI-10.002-2007-T6_1",
       "source_object_type": "table",
       "source_clause": "6.1.7",
-      "printed_page": 14,
+      "printed_page": 15,
       "source_pdf_pages": [
-        14
+        15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂, δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1171,11 +1163,11 @@
       "source_object_id": "STO-CKTI-10.002-2007-T6_1",
       "source_object_type": "table",
       "source_clause": "6.1.7",
-      "printed_page": 14,
+      "printed_page": 15,
       "source_pdf_pages": [
-        14
+        15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при повышенных температурах σ₀,₂ по ГОСТ 9651",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1210,7 +1202,7 @@
       "source_pdf_pages": [
         15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1241,11 +1233,11 @@
       "source_object_id": "STO-CKTI-10.002-2007-T6_2",
       "source_object_type": "table",
       "source_clause": "6.1.7",
-      "printed_page": 15,
+      "printed_page": 16,
       "source_pdf_pages": [
-        15
+        16
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при повышенных температурах σ₀,₂ по ГОСТ 9651",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1278,11 +1270,10 @@
       "source_clause": "6.1.7",
       "printed_page": 16,
       "source_pdf_pages": [
-        16,
-        17
+        16
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
       "match_method": "segment_markup_rendering",
@@ -1296,7 +1287,7 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "data",
-      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
+      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
       "match_count": 1,
       "match_offsets": [
         54
@@ -1314,10 +1305,9 @@
       "source_clause": "6.1.7",
       "printed_page": 16,
       "source_pdf_pages": [
-        16,
-        17
+        16
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при повышенных температурах σ₀,₂ по ГОСТ 9651",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1348,11 +1338,11 @@
       "source_object_id": "STO-CKTI-10.002-2007-T6_1",
       "source_object_type": "table",
       "source_clause": "6.1.7",
-      "printed_page": 14,
+      "printed_page": 15,
       "source_pdf_pages": [
-        14
+        15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂, δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1387,7 +1377,7 @@
       "source_pdf_pages": [
         15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1420,11 +1410,10 @@
       "source_clause": "6.1.7",
       "printed_page": 16,
       "source_pdf_pages": [
-        16,
-        17
+        16
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
       "match_method": "segment_markup_rendering",
@@ -1438,7 +1427,7 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "data",
-      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
+      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ по ГОСТ 10006",
       "match_count": 1,
       "match_offsets": [
         61
@@ -1458,7 +1447,7 @@
       "source_pdf_pages": [
         15
       ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "source_page_precision": "row_page_visually_verified",
       "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
@@ -1466,42 +1455,6 @@
       "table_number": "6.2",
       "table_file": "T06_02.json",
       "table_id": "STO-CKTI-10.002-2007-T6_2",
-      "row_index": 6,
-      "row_index_base": 0,
-      "cell_index": 0,
-      "cell_index_base": 0,
-      "cell_index_kind": "row.cells_array_index",
-      "cell_id": null,
-      "cell_kind": "data",
-      "raw_cell_text": "Испытание на растяжение при комнатной температуре σВ, σ0,2 , δ, ψ по ГОСТ 10006",
-      "match_count": 1,
-      "match_offsets": [
-        64
-      ],
-      "match_offset_unit": "UTF-16 code units",
-      "table_review_status": "source_verified",
-      "candidate_id": "table-symbol:tables_6_1_to_6_3:04",
-      "candidate_group_id": "tables_6_1_to_6_3"
-    },
-    {
-      "id": "occurrence:0093",
-      "symbol_notation": "ψ",
-      "source_object_id": "STO-CKTI-10.002-2007-T6_3",
-      "source_object_type": "table",
-      "source_clause": "6.1.7",
-      "printed_page": 16,
-      "source_pdf_pages": [
-        16,
-        17
-      ],
-      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Испытание на растяжение при комнатной температуре σВ, σ₀,₂ , δ, ψ по ГОСТ 10006",
-      "status": "mapped_to_table_cell",
-      "verification_basis": "table_json_segment_markup",
-      "match_method": "segment_markup_rendering",
-      "table_number": "6.3",
-      "table_file": "T06_03.json",
-      "table_id": "STO-CKTI-10.002-2007-T6_3",
       "row_index": 6,
       "row_index_base": 0,
       "cell_index": 0,
@@ -2093,7 +2046,7 @@
         38
       ],
       "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
-      "expression_or_context": "Отклонение от прямолинейности оси f",
+      "expression_or_context": "Общее отклонение от прямолинейности оси f",
       "status": "mapped_to_table_cell",
       "verification_basis": "table_json_segment_markup",
       "match_method": "segment_markup_rendering",
@@ -2107,10 +2060,10 @@
       "cell_index_kind": "row.cells_array_index",
       "cell_id": null,
       "cell_kind": "header",
-      "raw_cell_text": "Отклонение от прямолинейности оси f",
+      "raw_cell_text": "Общее отклонение от прямолинейности оси f",
       "match_count": 1,
       "match_offsets": [
-        34
+        40
       ],
       "match_offset_unit": "UTF-16 code units",
       "table_review_status": "source_verified",
@@ -5091,6 +5044,216 @@
       "table_review_status": "source_verified",
       "candidate_id": "table-symbol:tables_15_3_to_15_5:02",
       "candidate_group_id": "tables_15_3_to_15_5"
+    },
+    {
+      "id": "occurrence:0196",
+      "symbol_notation": "Da",
+      "source_object_id": "STO-CKTI-10.002-2007-T14_5",
+      "source_object_type": "table",
+      "source_clause": "14.6.2",
+      "printed_page": 52,
+      "source_pdf_pages": [
+        52
+      ],
+      "source_page_precision": "table_object_pages; row_page_not_separately_tagged",
+      "expression_or_context": "Da",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "user_supplied_table_screenshot_and_figure_crosscheck",
+      "match_method": "segment_markup_rendering",
+      "table_number": "14.5",
+      "table_file": "T14_05.json",
+      "table_id": "STO-CKTI-10.002-2007-T14_5",
+      "row_index": 0,
+      "row_index_base": 0,
+      "cell_index": 1,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "header",
+      "raw_cell_text": "Da",
+      "match_count": 1,
+      "match_offsets": [
+        0
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_14_4_to_14_5:19",
+      "candidate_group_id": "tables_14_4_to_14_5"
+    },
+    {
+      "id": "occurrence:0197",
+      "symbol_notation": "L₁",
+      "source_object_id": "STO-CKTI-10.002-2007-T13_3",
+      "source_object_type": "table",
+      "source_clause": "13.3.5",
+      "printed_page": 40,
+      "source_pdf_pages": [
+        40
+      ],
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Расстояние между осями подвижных и неподвижных опор L₁ и ушей коллектора L₂:",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "table_json_segment_markup",
+      "match_method": "segment_markup_rendering",
+      "table_number": "13.3",
+      "table_file": "T13_03.json",
+      "table_id": "STO-CKTI-10.002-2007-T13_3",
+      "row_index": 1,
+      "row_index_base": 0,
+      "cell_index": 0,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "data",
+      "raw_cell_text": "Расстояние между осями подвижных и неподвижных опор L1 и ушей коллектора L2:",
+      "match_count": 1,
+      "match_offsets": [
+        52
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_13_1_to_13_8:11",
+      "candidate_group_id": "tables_13_1_to_13_8"
+    },
+    {
+      "id": "occurrence:0198",
+      "symbol_notation": "L₂",
+      "source_object_id": "STO-CKTI-10.002-2007-T13_3",
+      "source_object_type": "table",
+      "source_clause": "13.3.5",
+      "printed_page": 40,
+      "source_pdf_pages": [
+        40
+      ],
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Расстояние между осями подвижных и неподвижных опор L₁ и ушей коллектора L₂:",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "table_json_segment_markup",
+      "match_method": "segment_markup_rendering",
+      "table_number": "13.3",
+      "table_file": "T13_03.json",
+      "table_id": "STO-CKTI-10.002-2007-T13_3",
+      "row_index": 1,
+      "row_index_base": 0,
+      "cell_index": 0,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "data",
+      "raw_cell_text": "Расстояние между осями подвижных и неподвижных опор L1 и ушей коллектора L2:",
+      "match_count": 1,
+      "match_offsets": [
+        73
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_13_1_to_13_8:12",
+      "candidate_group_id": "tables_13_1_to_13_8"
+    },
+    {
+      "id": "occurrence:0199",
+      "symbol_notation": "h",
+      "source_object_id": "STO-CKTI-10.002-2007-T13_3",
+      "source_object_type": "table",
+      "source_clause": "13.3.5",
+      "printed_page": 40,
+      "source_pdf_pages": [
+        40
+      ],
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Расстояние между осью отверстия уха и наружной поверхностью коллектора h",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "table_json_segment_markup",
+      "match_method": "segment_markup_rendering",
+      "table_number": "13.3",
+      "table_file": "T13_03.json",
+      "table_id": "STO-CKTI-10.002-2007-T13_3",
+      "row_index": 4,
+      "row_index_base": 0,
+      "cell_index": 0,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "data",
+      "raw_cell_text": "Расстояние между осью отверстия уха и наружной поверхностью коллектора h",
+      "match_count": 1,
+      "match_offsets": [
+        71
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_13_1_to_13_8:13",
+      "candidate_group_id": "tables_13_1_to_13_8"
+    },
+    {
+      "id": "occurrence:0200",
+      "symbol_notation": "h₁",
+      "source_object_id": "STO-CKTI-10.002-2007-T13_3",
+      "source_object_type": "table",
+      "source_clause": "13.3.5",
+      "printed_page": 40,
+      "source_pdf_pages": [
+        40
+      ],
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора h₁ для штуцеров наружным диаметром:",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "table_json_segment_markup",
+      "match_method": "segment_markup_rendering",
+      "table_number": "13.3",
+      "table_file": "T13_03.json",
+      "table_id": "STO-CKTI-10.002-2007-T13_3",
+      "row_index": 5,
+      "row_index_base": 0,
+      "cell_index": 0,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "data",
+      "raw_cell_text": "Расстояние между плоскостью фланца или торца штуцера и наружной поверхностью коллектора h1 для штуцеров наружным диаметром:",
+      "match_count": 1,
+      "match_offsets": [
+        88
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_13_1_to_13_8:14",
+      "candidate_group_id": "tables_13_1_to_13_8"
+    },
+    {
+      "id": "occurrence:0201",
+      "symbol_notation": "k",
+      "source_object_id": "STO-CKTI-10.002-2007-T13_5",
+      "source_object_type": "table",
+      "source_clause": "13.3.9",
+      "printed_page": 40,
+      "source_pdf_pages": [
+        40
+      ],
+      "source_page_precision": "row_page_visually_verified",
+      "expression_or_context": "Отклонение размера k, мм",
+      "status": "mapped_to_table_cell",
+      "verification_basis": "table_json_segment_markup",
+      "match_method": "segment_markup_rendering",
+      "table_number": "13.5",
+      "table_file": "T13_05.json",
+      "table_id": "STO-CKTI-10.002-2007-T13_5",
+      "row_index": 0,
+      "row_index_base": 0,
+      "cell_index": 1,
+      "cell_index_base": 0,
+      "cell_index_kind": "row.cells_array_index",
+      "cell_id": null,
+      "cell_kind": "header",
+      "raw_cell_text": "Отклонение размера k, мм",
+      "match_count": 1,
+      "match_offsets": [
+        19
+      ],
+      "match_offset_unit": "UTF-16 code units",
+      "table_review_status": "source_verified",
+      "candidate_id": "table-symbol:tables_13_1_to_13_8:15",
+      "candidate_group_id": "tables_13_1_to_13_8"
     }
   ]
 }

@@ -1,4 +1,4 @@
-{
+﻿{
   "schema": "tka.table.v3",
   "schema_version": 3,
   "document": {
@@ -41,8 +41,7 @@
               {
                 "text": "a",
                 "marks": {
-                  "italic": true,
-                  "sub": true
+                  "italic": true
                 }
               }
             ]
