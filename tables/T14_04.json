@@ -216,9 +216,33 @@
                 "marks": {}
               },
               {
-                "text": "d1-d2",
+                "text": "d",
                 "marks": {
                   "italic": true
+                }
+              },
+              {
+                "text": "1",
+                "marks": {
+                  "italic": true,
+                  "sub": true
+                }
+              },
+              {
+                "text": "-",
+                "marks": {}
+              },
+              {
+                "text": "d",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": "2",
+                "marks": {
+                  "italic": true,
+                  "sub": true
                 }
               },
               {
