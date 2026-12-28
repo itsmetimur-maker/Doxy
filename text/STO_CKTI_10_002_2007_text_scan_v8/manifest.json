@@ -27,7 +27,8 @@
     "text_block_count": 1113,
     "source_pages": 103,
     "version": "v8",
-    "stage5_audit": "targeted_text_corrections_and_followup"
+    "stage5_audit": "targeted_text_corrections_and_followup",
+    "stage6_link_index": "objects_index.json: document_markers, table_id_aliases, table_cross_references"
   },
   "support_files": {
     "text_map": "text_map.json",
@@ -43,7 +44,8 @@
     "figures_captioned": 71,
     "formula_objects": 13,
     "normative_relation_objects": 35,
-    "pending_registry_relations": 0
+    "pending_registry_relations": 0,
+    "document_markers": 354
   },
   "extraction": {
     "method": "PyMuPDF text/layout extraction, visual line clustering, paragraph reconstruction, geometric table filtering and figure-image association",

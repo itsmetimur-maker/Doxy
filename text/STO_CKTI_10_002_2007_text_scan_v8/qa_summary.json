@@ -9,9 +9,9 @@
   "standalone_relation_markers": 2,
   "inline_reference_counts": {
     "TABLE": 74,
-    "FIGURE": 88,
-    "FORMULA": 1,
-    "RELATION": 24
+    "FIGURE": 99,
+    "RELATION": 24,
+    "FORMULA": 1
   },
   "active_table_captions_left_as_text": [],
   "figure_captions_left_as_text": [],
@@ -24,7 +24,7 @@
     "17.4",
     "6.4"
   ],
-  "inline_object_markers": 31,
+  "inline_object_markers": 48,
   "residual_empty_math_artifacts": 0,
   "formula_expression_images_replaced": true,
   "review_status": "stage5_followup_source_fidelity_checked; expert proofreading not certified",
@@ -97,5 +97,16 @@
       "18.2.1: original wording preserved."
     ],
     "remaining": "stage 5 source fidelity targeted audit; full expert proofreading is not certified; stage 6 rendering and relationship validation remain."
+  },
+  "stage6_link_audit": {
+    "document_markers": 354,
+    "resolved_markers": 354,
+    "inline_figure_references_added": 11,
+    "map_missing_references_added": 12,
+    "map_modes_aligned": 4,
+    "canonical_table_aliases": 59,
+    "table_note_references": 3,
+    "recovered_symbol_pngs": 6,
+    "status": "static_cross_object_link_audit_completed; runtime integration and official validity not verified"
   }
 }

@@ -43,7 +43,8 @@
           "columns_detected": 5,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "STO-CKTI-10.002-2007-T3_1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T3_2",
@@ -109,7 +110,8 @@
           "columns_detected": 4,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "STO-CKTI-10.002-2007-T3_2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T6_1",
@@ -163,7 +165,8 @@
           "columns_detected": 6,
           "association_method": "continuation_visually_verified"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T6.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T6_2",
@@ -217,7 +220,8 @@
           "columns_detected": 6,
           "association_method": "continuation_visually_verified"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T6.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T6_3",
@@ -271,7 +275,8 @@
           "columns_detected": 6,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T6.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T6_4",
@@ -340,7 +345,8 @@
           "kind": "nested_object",
           "source_clause": "9.3.2"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T9.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T10_1",
@@ -382,7 +388,8 @@
           "columns_detected": 9,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T10.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T10_2",
@@ -436,7 +443,8 @@
           "columns_detected": 11,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T10.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T10_3",
@@ -490,7 +498,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T10.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T10_4",
@@ -549,7 +558,8 @@
           "kind": "nested_object",
           "source_clause": "10.4.1"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T10.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T10_5",
@@ -603,7 +613,8 @@
           "columns_detected": 8,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T10.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_1",
@@ -645,7 +656,8 @@
           "columns_detected": 4,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T11.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_2",
@@ -687,7 +699,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-T11.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_3",
@@ -729,7 +742,8 @@
           "columns_detected": 2,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-T11.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_4",
@@ -771,7 +785,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-T11.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_5",
@@ -813,7 +828,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-T11.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T11_6",
@@ -855,7 +871,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T11.6"
     },
     {
       "id": "STO-CKTI-10.002-2007-T12_1",
@@ -897,7 +914,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T12.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_1",
@@ -939,7 +957,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_2",
@@ -981,7 +1000,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_3",
@@ -1023,7 +1043,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_4",
@@ -1065,7 +1086,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_5",
@@ -1107,7 +1129,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_6",
@@ -1149,7 +1172,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.6"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_7",
@@ -1191,7 +1215,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.7"
     },
     {
       "id": "STO-CKTI-10.002-2007-T13_8",
@@ -1233,7 +1258,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T13.8"
     },
     {
       "id": "STO-CKTI-10.002-2007-T14_1",
@@ -1275,7 +1301,8 @@
           "columns_detected": 6,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T14.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T14_2",
@@ -1329,7 +1356,8 @@
           "columns_detected": 5,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T14.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T14_3",
@@ -1371,7 +1399,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T14.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T14_4",
@@ -1413,7 +1442,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T14.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T14_5",
@@ -1455,7 +1485,8 @@
           "columns_detected": 16,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T14.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T15_1",
@@ -1497,7 +1528,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T15.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T15_2",
@@ -1556,7 +1588,8 @@
           "columns_detected": 9,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T15.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T15_4",
@@ -1598,7 +1631,8 @@
           "columns_detected": 9,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T15.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T15_5",
@@ -1652,7 +1686,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T15.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T17_1",
@@ -1706,7 +1741,8 @@
           "columns_detected": 9,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T17.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T17_4",
@@ -1801,7 +1837,8 @@
           "columns_detected": 11,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T18.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T18_2",
@@ -1843,7 +1880,8 @@
           "columns_detected": 6,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T18.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T19_1",
@@ -1885,7 +1923,8 @@
           "columns_detected": 5,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T19.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T19_2",
@@ -1939,7 +1978,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T19.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T19_3",
@@ -1993,7 +2033,8 @@
           "columns_detected": 5,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T19.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T19_4",
@@ -2035,7 +2076,8 @@
           "columns_detected": 6,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T19.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T19_5",
@@ -2077,7 +2119,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T19.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T20_1",
@@ -2119,7 +2162,8 @@
           "columns_detected": 3,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T20.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_1",
@@ -2161,7 +2205,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_2",
@@ -2203,7 +2248,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_3",
@@ -2245,7 +2291,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_4",
@@ -2287,7 +2334,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_5",
@@ -2341,7 +2389,8 @@
           "columns_detected": 4,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_6",
@@ -2383,7 +2432,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.6"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_7",
@@ -2425,7 +2475,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "STO-CKTI-10.002-2007-T21_7"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_8",
@@ -2467,7 +2518,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.8"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_9",
@@ -2521,7 +2573,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.9"
     },
     {
       "id": "STO-CKTI-10.002-2007-T21_10",
@@ -2563,7 +2616,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T21.10"
     },
     {
       "id": "STO-CKTI-10.002-2007-T23_1",
@@ -2605,7 +2659,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T23.1"
     },
     {
       "id": "STO-CKTI-10.002-2007-T23_2",
@@ -2647,7 +2702,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T23.2"
     },
     {
       "id": "STO-CKTI-10.002-2007-T23_3",
@@ -2689,7 +2745,8 @@
           "columns_detected": 4,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T23.3"
     },
     {
       "id": "STO-CKTI-10.002-2007-T23_4",
@@ -2731,7 +2788,8 @@
           "columns_detected": 2,
           "association_method": "same_page_caption"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T23.4"
     },
     {
       "id": "STO-CKTI-10.002-2007-T23_5",
@@ -2785,7 +2843,8 @@
           "columns_detected": 5,
           "association_method": "continuation_inferred"
         }
-      ]
+      ],
+      "native_table_id": "СТО-ЦКТИ-10-002-2007-T23.5"
     },
     {
       "id": "STO-CKTI-10.002-2007-F5_1",
@@ -5732,7 +5791,9 @@
           "page": 24,
           "source_bbox_pt": null,
           "kind": "standalone_marker",
-          "note": "Пункт 10.4.1; формула после вводного предложения."
+          "note": "Пункт 10.4.1; формула после вводного предложения.",
+          "marker_mode": "OBJECT",
+          "document_line": 535
         }
       ]
     },
@@ -5756,7 +5817,9 @@
             83.33
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0002"
+          "block_id": "text_p025_b0002",
+          "marker_mode": "OBJECT",
+          "document_line": 546
         }
       ]
     },
@@ -5780,7 +5843,9 @@
             127.28
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0003"
+          "block_id": "text_p025_b0003",
+          "marker_mode": "OBJECT",
+          "document_line": 549
         }
       ]
     },
@@ -5804,7 +5869,9 @@
             171.22
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0004"
+          "block_id": "text_p025_b0004",
+          "marker_mode": "OBJECT",
+          "document_line": 552
         }
       ]
     },
@@ -5828,7 +5895,9 @@
             215.17
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0005"
+          "block_id": "text_p025_b0005",
+          "marker_mode": "OBJECT",
+          "document_line": 555
         }
       ]
     },
@@ -5852,7 +5921,22 @@
             294.07
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0006"
+          "block_id": "text_p025_b0006",
+          "marker_mode": "OBJECT",
+          "document_line": 557
+        },
+        {
+          "page": 25,
+          "source_bbox_pt": [
+            23.47,
+            399.93,
+            570.97,
+            440.88
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p025_b0011",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 569
         }
       ]
     },
@@ -5876,7 +5960,9 @@
             339.01
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0008"
+          "block_id": "text_p025_b0008",
+          "marker_mode": "OBJECT",
+          "document_line": 562
         }
       ]
     },
@@ -5912,7 +5998,9 @@
             530.77
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0013"
+          "block_id": "text_p028_b0013",
+          "marker_mode": "OBJECT",
+          "document_line": 676
         }
       ]
     },
@@ -5936,7 +6024,9 @@
             530.77
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0013"
+          "block_id": "text_p028_b0013",
+          "marker_mode": "OBJECT",
+          "document_line": 676
         },
         {
           "page": 28,
@@ -5947,7 +6037,9 @@
             577.71
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0014"
+          "block_id": "text_p028_b0014",
+          "marker_mode": "OBJECT",
+          "document_line": 679
         },
         {
           "page": 28,
@@ -5958,7 +6050,9 @@
             739.5
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0016"
+          "block_id": "text_p028_b0016",
+          "marker_mode": "OBJECT",
+          "document_line": 686
         },
         {
           "page": 46,
@@ -5970,7 +6064,9 @@
           ],
           "kind": "inline_object_marker",
           "block_id": "text_p046_b0005",
-          "note": "Повторное использование выражения диаметра контрольного шара."
+          "note": "Повторное использование выражения диаметра контрольного шара.",
+          "marker_mode": "OBJECT",
+          "document_line": 1141
         }
       ]
     },
@@ -5994,7 +6090,16 @@
             577.71
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0014"
+          "block_id": "text_p028_b0014",
+          "marker_mode": "OBJECT",
+          "document_line": 679
+        },
+        {
+          "page": 29,
+          "source_bbox_pt": null,
+          "kind": "standalone_marker",
+          "marker_mode": "OBJECT",
+          "document_line": 699
         }
       ]
     },
@@ -6013,7 +6118,9 @@
           "page": 54,
           "source_bbox_pt": null,
           "kind": "standalone_marker",
-          "note": "Пункт 15.3.1; формула в верхней части страницы."
+          "note": "Пункт 15.3.1; формула в верхней части страницы.",
+          "marker_mode": "OBJECT",
+          "document_line": 1342
         }
       ]
     },
@@ -6047,7 +6154,9 @@
             638.13
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p011_b0008"
+          "block_id": "text_p011_b0008",
+          "marker_mode": "OBJECT",
+          "document_line": 179
         }
       ]
     },
@@ -6070,7 +6179,9 @@
             659.1
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p011_b0009"
+          "block_id": "text_p011_b0009",
+          "marker_mode": "OBJECT",
+          "document_line": 182
         }
       ]
     },
@@ -6093,7 +6204,9 @@
             682.57
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p011_b0010"
+          "block_id": "text_p011_b0010",
+          "marker_mode": "OBJECT",
+          "document_line": 185
         }
       ]
     },
@@ -6116,7 +6229,9 @@
             706.05
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p011_b0011"
+          "block_id": "text_p011_b0011",
+          "marker_mode": "OBJECT",
+          "document_line": 187
         }
       ]
     },
@@ -6139,7 +6254,9 @@
             486.82
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p021_b0011"
+          "block_id": "text_p021_b0011",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 476
         }
       ]
     },
@@ -6162,7 +6279,9 @@
             486.82
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p021_b0011"
+          "block_id": "text_p021_b0011",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 476
         }
       ]
     },
@@ -6185,7 +6304,9 @@
             486.82
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p021_b0011"
+          "block_id": "text_p021_b0011",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 476
         }
       ]
     },
@@ -6208,7 +6329,9 @@
             531.77
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p021_b0012"
+          "block_id": "text_p021_b0012",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 478
         }
       ]
     },
@@ -6231,7 +6354,9 @@
             569.72
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p025_b0013"
+          "block_id": "text_p025_b0013",
+          "marker_mode": "OBJECT",
+          "document_line": 573
         }
       ]
     },
@@ -6265,7 +6390,9 @@
             530.77
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p028_b0013"
+          "block_id": "text_p028_b0013",
+          "marker_mode": "OBJECT",
+          "document_line": 676
         }
       ]
     },
@@ -6288,7 +6415,9 @@
             378.96
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p029_b0005"
+          "block_id": "text_p029_b0005",
+          "marker_mode": "OBJECT",
+          "document_line": 706
         }
       ]
     },
@@ -6306,12 +6435,14 @@
           "page": 13,
           "source_bbox_pt": [
             23.47,
-            53.87,
+            43.38,
             571.49,
             76.34
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0002"
+          "block_id": "text_p013_b0001",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 227
         }
       ],
       "verification_note": "Сверено с исходным PDF, стр. 13: обозначение L₁, а не t₂. Статус оставлен pending_registry_review до экспертного утверждения.",
@@ -6336,7 +6467,9 @@
             270.6
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0004"
+          "block_id": "text_p013_b0004",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 234
         }
       ],
       "verification_note": "Сверено с исходным PDF, стр. 13: общий критерий относится к L₂, L₃ и L₄; для L₂ в тексте указано исключение для отдельных типов отводов. Статус оставлен pending_registry_review до экспертного утверждения.",
@@ -6361,7 +6494,9 @@
             402.43
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0006"
+          "block_id": "text_p013_b0006",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 238
         }
       ],
       "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки.",
@@ -6386,7 +6521,22 @@
             614.66
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0007"
+          "block_id": "text_p013_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 240
+        },
+        {
+          "page": 13,
+          "source_bbox_pt": [
+            23.47,
+            413.91,
+            571.57,
+            614.66
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p013_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 240
         }
       ],
       "verification_note": "Сверено с исходным PDF, стр. 13: в пункте 5.2.7.5 напечатана строчная латинская l₁, а не прописная L₁. Статус оставлен pending_registry_review до экспертного утверждения.",
@@ -6411,7 +6561,9 @@
             614.66
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0007"
+          "block_id": "text_p013_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 240
         }
       ],
       "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки.",
@@ -6436,7 +6588,9 @@
             614.66
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0007"
+          "block_id": "text_p013_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 240
         }
       ],
       "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки.",
@@ -6461,7 +6615,9 @@
             614.66
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0007"
+          "block_id": "text_p013_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 240
         }
       ],
       "verification_note": "Текст/условие сопоставлены с исходной страницей PDF; объект ещё не включён в основной реестр formulas JSON и требует отдельной экспертной проверки.",
@@ -6486,7 +6642,9 @@
             703.55
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p013_b0009"
+          "block_id": "text_p013_b0009",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 244
         }
       ],
       "verification_note": "Сверено с исходным PDF, стр. 13–14: п. 5.2.7.7 требует расстояние не менее трёх толщин стенки в зоне шва привариваемой детали; рисунок 5.4 конкретизирует условие как l₃ ≥ max(3·k₂; 3·sₛ₂) при (s₂ > s₁; k₂ > k₁). Предыдущее сокращение l₃ ≥ 3·S было недостаточно точным. Статус available_registry означает включение в реестр после визуальной сверки, а не экспертное утверждение.",
@@ -6511,7 +6669,9 @@
             167.22
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p031_b0002"
+          "block_id": "text_p031_b0002",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 752
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6536,7 +6696,22 @@
             256.11
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p031_b0007"
+          "block_id": "text_p031_b0007",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 758
+        },
+        {
+          "page": 88,
+          "source_bbox_pt": [
+            23.47,
+            574.21,
+            571.18,
+            607.17
+          ],
+          "kind": "inline_object_marker",
+          "block_id": "text_p088_b0006",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2265
         }
       ],
       "verification_note": "В источнике после ±0,01 множитель не указан; сохранено как напечатано. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6561,7 +6736,9 @@
             290.07
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p031_b0009"
+          "block_id": "text_p031_b0009",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 760
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6586,7 +6763,9 @@
             413.91
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p031_b0013"
+          "block_id": "text_p031_b0013",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 766
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6611,7 +6790,9 @@
             448.87
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p031_b0015"
+          "block_id": "text_p031_b0015",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 768
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 31. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6636,7 +6817,9 @@
             508.8
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p033_b0012"
+          "block_id": "text_p033_b0012",
+          "marker_mode": "OBJECT",
+          "document_line": 813
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 33; печатная запись — ±4,5n мм. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6661,7 +6844,9 @@
             115.29
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p079_b0003"
+          "block_id": "text_p079_b0003",
+          "marker_mode": "OBJECT",
+          "document_line": 2073
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 79. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6686,7 +6871,9 @@
             138.26
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p079_b0004"
+          "block_id": "text_p079_b0004",
+          "marker_mode": "OBJECT",
+          "document_line": 2075
         }
       ],
       "verification_note": "Визуально сверено с PDF, стр. 79. Объект не добавлен в основной JSON-реестр и требует экспертного утверждения.",
@@ -6711,7 +6898,9 @@
             644.12
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p038_b0006"
+          "block_id": "text_p038_b0006",
+          "marker_mode": "OBJECT",
+          "document_line": 949
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 38: в пункте 13.3.4 напечатано IT16/2. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6736,7 +6925,9 @@
             452.86
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p088_b0005"
+          "block_id": "text_p088_b0005",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2260
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6761,7 +6952,9 @@
             452.86
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p088_b0005"
+          "block_id": "text_p088_b0005",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2260
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6786,7 +6979,9 @@
             452.86
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p088_b0005"
+          "block_id": "text_p088_b0005",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2260
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6811,7 +7006,9 @@
             607.17
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p088_b0006"
+          "block_id": "text_p088_b0006",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2265
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 88. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6836,7 +7033,9 @@
             692.06
           ],
           "kind": "inline_object_marker",
-          "block_id": "text_p089_b0001"
+          "block_id": "text_p089_b0001",
+          "marker_mode": "OBJECT_REF",
+          "document_line": 2271
         }
       ],
       "verification_note": "Визуально сверено с исходным PDF, стр. 89. Объект не включён в основной JSON-реестр и требует экспертного утверждения.",
@@ -6853,5 +7052,5770 @@
       "RELATION"
     ],
     "pending_registry_status": "pending_registry_review"
+  },
+  "document_markers": [
+    {
+      "page": 7,
+      "document_line": 70,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T3_1",
+      "block_id": "text_p007_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        703.55,
+        392.35,
+        713.04
+      ]
+    },
+    {
+      "page": 7,
+      "document_line": 73,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T3_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        745.5,
+        70.1,
+        754.98
+      ]
+    },
+    {
+      "page": 8,
+      "document_line": 78,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T3_2",
+      "block_id": "text_p008_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        672.09,
+        541.66,
+        681.58
+      ]
+    },
+    {
+      "page": 8,
+      "document_line": 81,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T3_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        714.04,
+        70.1,
+        723.52
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 170,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_1",
+      "block_id": "text_p011_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        326.02,
+        571.47,
+        346.0
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 173,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        495.31,
+        320.29,
+        504.8
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 179,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-01",
+      "block_id": "text_p011_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        579.21,
+        570.97,
+        638.13
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 182,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-02",
+      "block_id": "text_p011_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        649.62,
+        171.13,
+        659.1
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 185,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-03",
+      "block_id": "text_p011_b0010",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        673.09,
+        534.67,
+        682.57
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 187,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-4-1-04",
+      "block_id": "text_p011_b0011",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        696.56,
+        323.94,
+        706.05
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 194,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_2",
+      "block_id": "text_p011_b0014",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        761.56,
+        537.67,
+        771.55
+      ]
+    },
+    {
+      "page": 11,
+      "document_line": 196,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_2",
+      "block_id": "text_p011_b0015",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        782.53,
+        317.95,
+        792.52
+      ]
+    },
+    {
+      "page": 12,
+      "document_line": 199,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_2",
+      "block_id": "text_p012_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        42.97,
+        213.08,
+        52.95
+      ]
+    },
+    {
+      "page": 12,
+      "document_line": 202,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        375.96,
+        320.29,
+        385.45
+      ]
+    },
+    {
+      "page": 12,
+      "document_line": 212,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_2",
+      "block_id": "text_p012_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        523.86,
+        571.49,
+        545.25
+      ]
+    },
+    {
+      "page": 12,
+      "document_line": 224,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_3",
+      "block_id": "text_p012_b0012",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        787.44,
+        497.72,
+        796.93
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 227,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-4-01",
+      "block_id": "text_p013_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        43.38,
+        571.49,
+        76.34
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 230,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        214.17,
+        320.29,
+        223.65
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 234,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-4-02",
+      "block_id": "text_p013_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        248.12,
+        571.57,
+        270.6
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 238,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-4-03",
+      "block_id": "text_p013_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        298.56,
+        571.85,
+        402.43
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-5-01",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_4",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-5-01",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-5-02",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-5-03",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 5,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 240,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-5-04",
+      "block_id": "text_p013_b0007",
+      "block_marker_ordinal": 6,
+      "source_bbox_pt": [
+        23.47,
+        413.91,
+        571.57,
+        614.66
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 244,
+      "page_marker_ordinal": 11,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:5-2-7-7-01",
+      "block_id": "text_p013_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        647.12,
+        571.57,
+        703.55
+      ]
+    },
+    {
+      "page": 13,
+      "document_line": 244,
+      "page_marker_ordinal": 12,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_4",
+      "block_id": "text_p013_b0009",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        647.12,
+        571.57,
+        703.55
+      ]
+    },
+    {
+      "page": 14,
+      "document_line": 251,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F5_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        183.7,
+        320.29,
+        193.19
+      ]
+    },
+    {
+      "page": 14,
+      "document_line": 270,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        669.09,
+        70.1,
+        678.58
+      ]
+    },
+    {
+      "page": 15,
+      "document_line": 292,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        549.24,
+        70.1,
+        558.73
+      ]
+    },
+    {
+      "page": 16,
+      "document_line": 297,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_1",
+      "block_id": "text_p016_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        223.65,
+        573.76,
+        379.96
+      ]
+    },
+    {
+      "page": 16,
+      "document_line": 297,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_2",
+      "block_id": "text_p016_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        223.65,
+        573.76,
+        379.96
+      ]
+    },
+    {
+      "page": 16,
+      "document_line": 297,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_3",
+      "block_id": "text_p016_b0002",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        223.65,
+        573.76,
+        379.96
+      ]
+    },
+    {
+      "page": 16,
+      "document_line": 300,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T6_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        412.41,
+        70.1,
+        421.9
+      ]
+    },
+    {
+      "page": 18,
+      "document_line": 373,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F9_1",
+      "block_id": "text_p018_b0016",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        688.57,
+        571.07,
+        729.52
+      ]
+    },
+    {
+      "page": 19,
+      "document_line": 393,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F9_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        350.49,
+        320.29,
+        359.98
+      ]
+    },
+    {
+      "page": 19,
+      "document_line": 423,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F9_2",
+      "block_id": "text_p019_b0019",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        759.48,
+        570.49,
+        789.94
+      ]
+    },
+    {
+      "page": 20,
+      "document_line": 427,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F9_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        274.65,
+        147.25,
+        320.29,
+        156.74
+      ]
+    },
+    {
+      "page": 20,
+      "document_line": 429,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T9_1",
+      "block_id": "text_p020_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        168.22,
+        475.25,
+        198.69
+      ]
+    },
+    {
+      "page": 20,
+      "document_line": 432,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T9_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        231.15,
+        280.98,
+        240.63
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 476,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:10-3-1-01",
+      "block_id": "text_p021_b0011",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        571.5,
+        486.82
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 476,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_1",
+      "block_id": "text_p021_b0011",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        571.5,
+        486.82
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 476,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:10-3-1-02",
+      "block_id": "text_p021_b0011",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        571.5,
+        486.82
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 476,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:10-3-1-03",
+      "block_id": "text_p021_b0011",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        571.5,
+        486.82
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 478,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:10-3-2-01",
+      "block_id": "text_p021_b0012",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        499.81,
+        511.7,
+        531.77
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 478,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_2",
+      "block_id": "text_p021_b0012",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        499.81,
+        511.7,
+        531.77
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 478,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_3",
+      "block_id": "text_p021_b0012",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        39.95,
+        499.81,
+        511.7,
+        531.77
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 478,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_1",
+      "block_id": "text_p021_b0012",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        39.95,
+        499.81,
+        511.7,
+        531.77
+      ]
+    },
+    {
+      "page": 21,
+      "document_line": 481,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        564.22,
+        142.62,
+        573.71
+      ]
+    },
+    {
+      "page": 22,
+      "document_line": 497,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        436.39,
+        142.62,
+        445.87
+      ]
+    },
+    {
+      "page": 23,
+      "document_line": 501,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        65.85,
+        361.85,
+        75.34
+      ]
+    },
+    {
+      "page": 24,
+      "document_line": 517,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        240.13,
+        322.54,
+        249.62
+      ]
+    },
+    {
+      "page": 24,
+      "document_line": 535,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-1-01",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": null
+    },
+    {
+      "page": 24,
+      "document_line": 537,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p024_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        529.77,
+        571.47,
+        617.66
+      ]
+    },
+    {
+      "page": 24,
+      "document_line": 537,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_4",
+      "block_id": "text_p024_b0009",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        529.77,
+        571.47,
+        617.66
+      ]
+    },
+    {
+      "page": 24,
+      "document_line": 540,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        787.44,
+        322.54,
+        796.93
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 546,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-01",
+      "block_id": "text_p025_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        83.39,
+        73.84,
+        319.94,
+        83.33
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 549,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-02",
+      "block_id": "text_p025_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        82.4,
+        117.79,
+        387.86,
+        127.28
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 552,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-03",
+      "block_id": "text_p025_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        83.39,
+        161.73,
+        366.88,
+        171.22
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 555,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-04",
+      "block_id": "text_p025_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        72.41,
+        205.68,
+        401.34,
+        215.17
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 557,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "block_id": "text_p025_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        240.13,
+        576.62,
+        294.07
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 562,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-06",
+      "block_id": "text_p025_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        308.55,
+        215.08,
+        339.01
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 569,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:10-4-2-05",
+      "block_id": "text_p025_b0011",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        399.93,
+        570.97,
+        440.88
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 573,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_5",
+      "block_id": "text_p025_b0013",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        495.81,
+        570.76,
+        569.72
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 573,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:10-4-4-01",
+      "block_id": "text_p025_b0013",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        495.81,
+        570.76,
+        569.72
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 573,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_3",
+      "block_id": "text_p025_b0013",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        495.81,
+        570.76,
+        569.72
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 573,
+      "page_marker_ordinal": 11,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_5",
+      "block_id": "text_p025_b0013",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        495.81,
+        570.76,
+        569.72
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 576,
+      "page_marker_ordinal": 12,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        699.06,
+        322.54,
+        708.54
+      ]
+    },
+    {
+      "page": 25,
+      "document_line": 579,
+      "page_marker_ordinal": 13,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        720.03,
+        276.86,
+        729.52
+      ]
+    },
+    {
+      "page": 26,
+      "document_line": 582,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_4",
+      "block_id": "text_p026_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        221.16,
+        571.97,
+        262.11
+      ]
+    },
+    {
+      "page": 26,
+      "document_line": 585,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        294.57,
+        243.68,
+        304.05
+      ]
+    },
+    {
+      "page": 26,
+      "document_line": 589,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_5",
+      "block_id": "text_p026_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        459.86,
+        571.47,
+        481.33
+      ]
+    },
+    {
+      "page": 26,
+      "document_line": 592,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        586.7,
+        323.44,
+        596.18
+      ]
+    },
+    {
+      "page": 26,
+      "document_line": 595,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        775.96,
+        322.54,
+        785.45
+      ]
+    },
+    {
+      "page": 27,
+      "document_line": 617,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p027_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        31.46,
+        396.94,
+        91.73,
+        406.42
+      ]
+    },
+    {
+      "page": 27,
+      "document_line": 629,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p027_b0015",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        31.46,
+        516.79,
+        91.73,
+        526.27
+      ]
+    },
+    {
+      "page": 27,
+      "document_line": 633,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p027_b0017",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        549.74,
+        571.49,
+        592.19
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 652,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p028_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        53.87,
+        411.33,
+        63.36
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 660,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F10_2",
+      "block_id": "text_p028_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        128.77,
+        571.63,
+        171.22
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 676,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-1-2-01",
+      "block_id": "text_p028_b0013",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        384.95,
+        571.5,
+        530.77
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 676,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-2-01",
+      "block_id": "text_p028_b0013",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        384.95,
+        571.5,
+        530.77
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 676,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "block_id": "text_p028_b0013",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        384.95,
+        571.5,
+        530.77
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 679,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_1",
+      "block_id": "text_p028_b0014",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        544.75,
+        571.13,
+        577.71
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 679,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "block_id": "text_p028_b0014",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        544.75,
+        571.13,
+        577.71
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 679,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "block_id": "text_p028_b0014",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        544.75,
+        571.13,
+        577.71
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 682,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        677.58,
+        322.54,
+        687.07
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 686,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "block_id": "text_p028_b0016",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        730.01,
+        246.04,
+        739.5
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 688,
+      "page_marker_ordinal": 11,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_1",
+      "block_id": "text_p028_b0017",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        753.48,
+        419.32,
+        762.97
+      ]
+    },
+    {
+      "page": 28,
+      "document_line": 691,
+      "page_marker_ordinal": 12,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        795.43,
+        276.21,
+        804.92
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 699,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-3-01",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": null
+    },
+    {
+      "page": 29,
+      "document_line": 706,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-1-01",
+      "block_id": "text_p029_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        328.02,
+        571.5,
+        378.96
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 709,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_2",
+      "block_id": "text_p029_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        390.44,
+        571.57,
+        410.42
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 712,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        526.27,
+        322.54,
+        535.76
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 716,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_3",
+      "block_id": "text_p029_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        610.16,
+        570.99,
+        630.14
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 719,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        759.48,
+        322.54,
+        768.97
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 721,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_4",
+      "block_id": "text_p029_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        780.45,
+        570.47,
+        800.43
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 721,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_5",
+      "block_id": "text_p029_b0009",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        780.45,
+        570.47,
+        800.43
+      ]
+    },
+    {
+      "page": 29,
+      "document_line": 721,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_2",
+      "block_id": "text_p029_b0009",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        780.45,
+        570.47,
+        800.43
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 726,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_6",
+      "block_id": "text_p030_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        74.84,
+        557.14,
+        84.33
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 726,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_3",
+      "block_id": "text_p030_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        74.84,
+        557.14,
+        84.33
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 729,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        238.14,
+        323.44,
+        247.62
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 732,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        401.93,
+        322.54,
+        411.42
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 735,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        422.9,
+        74.6,
+        432.39
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 740,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        700.55,
+        322.54,
+        710.04
+      ]
+    },
+    {
+      "page": 30,
+      "document_line": 745,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        785.45,
+        74.6,
+        794.93
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 750,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_7",
+      "block_id": "text_p031_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        136.76,
+        228.06,
+        146.25
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 752,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-1-01",
+      "block_id": "text_p031_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        157.74,
+        571.18,
+        167.22
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 756,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_8",
+      "block_id": "text_p031_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        225.65,
+        352.9,
+        235.14
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 758,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-2-01",
+      "block_id": "text_p031_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        246.62,
+        553.65,
+        256.11
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 760,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-2-02",
+      "block_id": "text_p031_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        280.58,
+        383.36,
+        290.07
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 764,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_9",
+      "block_id": "text_p031_b0012",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        383.45,
+        511.7,
+        392.94
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 766,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-3-01",
+      "block_id": "text_p031_b0013",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        404.42,
+        556.64,
+        413.91
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 768,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-3-02",
+      "block_id": "text_p031_b0015",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        439.38,
+        571.18,
+        448.87
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 774,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_7",
+      "block_id": "text_p031_b0020",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        609.17,
+        571.26,
+        642.13
+      ]
+    },
+    {
+      "page": 31,
+      "document_line": 774,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_8",
+      "block_id": "text_p031_b0020",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        609.17,
+        571.26,
+        642.13
+      ]
+    },
+    {
+      "page": 32,
+      "document_line": 778,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        309.55,
+        323.44,
+        319.03
+      ]
+    },
+    {
+      "page": 32,
+      "document_line": 780,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        573.71,
+        322.54,
+        583.2
+      ]
+    },
+    {
+      "page": 32,
+      "document_line": 785,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_9",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        773.96,
+        322.54,
+        783.45
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 804,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_10",
+      "block_id": "text_p033_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        221.16,
+        571.0,
+        241.13
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 804,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_4",
+      "block_id": "text_p033_b0008",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        221.16,
+        571.0,
+        241.13
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 807,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        273.59,
+        74.6,
+        283.08
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 813,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_10",
+      "block_id": "text_p033_b0011",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        473.84,
+        571.13,
+        483.33
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 813,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-3-2-2-01",
+      "block_id": "text_p033_b0012",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        486.82,
+        571.5,
+        508.8
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 815,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_5",
+      "block_id": "text_p033_b0013",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        520.28,
+        570.47,
+        529.77
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 823,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_11",
+      "block_id": "text_p033_b0018",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        604.17,
+        571.13,
+        613.66
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 823,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_6",
+      "block_id": "text_p033_b0018",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        604.17,
+        571.13,
+        613.66
+      ]
+    },
+    {
+      "page": 33,
+      "document_line": 826,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_10",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        741.0,
+        324.78,
+        750.49
+      ]
+    },
+    {
+      "page": 34,
+      "document_line": 830,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_11",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        268.91,
+        191.19,
+        325.69,
+        200.68
+      ]
+    },
+    {
+      "page": 34,
+      "document_line": 833,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_12",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        288.57,
+        324.78,
+        298.06
+      ]
+    },
+    {
+      "page": 34,
+      "document_line": 836,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        309.55,
+        74.6,
+        319.03
+      ]
+    },
+    {
+      "page": 34,
+      "document_line": 841,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T11_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        450.37,
+        74.6,
+        459.86
+      ]
+    },
+    {
+      "page": 34,
+      "document_line": 847,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F11_12",
+      "block_id": "text_p034_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        659.1,
+        570.49,
+        679.08
+      ]
+    },
+    {
+      "page": 35,
+      "document_line": 873,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T12_1",
+      "block_id": "text_p035_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        329.02,
+        571.76,
+        349.0
+      ]
+    },
+    {
+      "page": 35,
+      "document_line": 876,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T12_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        381.46,
+        74.6,
+        390.94
+      ]
+    },
+    {
+      "page": 36,
+      "document_line": 898,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_1",
+      "block_id": "text_p036_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        487.82,
+        571.99,
+        803.42
+      ]
+    },
+    {
+      "page": 36,
+      "document_line": 898,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_1",
+      "block_id": "text_p036_b0007",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        487.82,
+        571.99,
+        803.42
+      ]
+    },
+    {
+      "page": 37,
+      "document_line": 902,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        291.57,
+        322.54,
+        301.06
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 935,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_2",
+      "block_id": "text_p038_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        95.32,
+        572.0,
+        275.59
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 935,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_1",
+      "block_id": "text_p038_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        95.32,
+        572.0,
+        275.59
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 938,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        370.47,
+        322.54,
+        379.96
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 941,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        391.44,
+        255.87,
+        400.93
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 949,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:13-3-4-01",
+      "block_id": "text_p038_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        596.18,
+        572.07,
+        644.12
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 949,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_3",
+      "block_id": "text_p038_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        596.18,
+        572.07,
+        644.12
+      ]
+    },
+    {
+      "page": 38,
+      "document_line": 949,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_2",
+      "block_id": "text_p038_b0006",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        596.18,
+        572.07,
+        644.12
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 955,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        53.37,
+        322.54,
+        62.86
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 960,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        126.78,
+        315.09,
+        136.27
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 968,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_4",
+      "block_id": "text_p039_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        572.0,
+        482.33
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 968,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_3",
+      "block_id": "text_p039_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        430.89,
+        572.0,
+        482.33
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 973,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        651.62,
+        323.44,
+        661.1
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 976,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        771.47,
+        322.54,
+        780.95
+      ]
+    },
+    {
+      "page": 39,
+      "document_line": 978,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_4",
+      "block_id": "text_p039_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        789.94,
+        431.3,
+        799.43
+      ]
+    },
+    {
+      "page": 40,
+      "document_line": 983,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_5",
+      "block_id": "text_p040_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        106.3,
+        571.47,
+        127.77
+      ]
+    },
+    {
+      "page": 40,
+      "document_line": 983,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_5",
+      "block_id": "text_p040_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        106.3,
+        571.47,
+        127.77
+      ]
+    },
+    {
+      "page": 40,
+      "document_line": 986,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        160.23,
+        262.36,
+        169.72
+      ]
+    },
+    {
+      "page": 40,
+      "document_line": 993,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        384.45,
+        293.47,
+        393.94
+      ]
+    },
+    {
+      "page": 40,
+      "document_line": 1000,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        641.13,
+        310.8,
+        650.61
+      ]
+    },
+    {
+      "page": 41,
+      "document_line": 1021,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_6",
+      "block_id": "text_p041_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        273.59,
+        571.99,
+        461.35
+      ]
+    },
+    {
+      "page": 41,
+      "document_line": 1021,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_7",
+      "block_id": "text_p041_b0008",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        273.59,
+        571.99,
+        461.35
+      ]
+    },
+    {
+      "page": 41,
+      "document_line": 1021,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_8",
+      "block_id": "text_p041_b0008",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        273.59,
+        571.99,
+        461.35
+      ]
+    },
+    {
+      "page": 42,
+      "document_line": 1025,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        280.9,
+        524.77,
+        314.05,
+        534.26
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1031,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        193.76,
+        53.87,
+        401.19,
+        63.36
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1033,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_7",
+      "block_id": "text_p043_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        74.84,
+        571.13,
+        126.28
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1033,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_8",
+      "block_id": "text_p043_b0001",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        74.84,
+        571.13,
+        126.28
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1036,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        188.26,
+        306.05,
+        406.68,
+        315.54
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1038,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_6",
+      "block_id": "text_p043_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        327.02,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1038,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_7",
+      "block_id": "text_p043_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        327.02,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1038,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_8",
+      "block_id": "text_p043_b0002",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        327.02,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1041,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        380.46,
+        250.4,
+        389.95
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1045,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_7",
+      "block_id": "text_p043_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        486.32,
+        570.63,
+        527.27
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1045,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_7",
+      "block_id": "text_p043_b0004",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        486.32,
+        570.63,
+        527.27
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1048,
+      "page_marker_ordinal": 11,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        559.73,
+        74.6,
+        569.22
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1052,
+      "page_marker_ordinal": 12,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_6",
+      "block_id": "text_p043_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        666.1,
+        570.99,
+        686.07
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1052,
+      "page_marker_ordinal": 13,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F13_8",
+      "block_id": "text_p043_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        666.1,
+        570.99,
+        686.07
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1052,
+      "page_marker_ordinal": 14,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_8",
+      "block_id": "text_p043_b0006",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        666.1,
+        570.99,
+        686.07
+      ]
+    },
+    {
+      "page": 43,
+      "document_line": 1055,
+      "page_marker_ordinal": 15,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T13_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        718.53,
+        74.6,
+        728.02
+      ]
+    },
+    {
+      "page": 44,
+      "document_line": 1095,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_1",
+      "block_id": "text_p044_b0017",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        556.23,
+        570.49,
+        576.21
+      ]
+    },
+    {
+      "page": 44,
+      "document_line": 1098,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        608.66,
+        142.62,
+        618.15
+      ]
+    },
+    {
+      "page": 45,
+      "document_line": 1105,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_2",
+      "block_id": "text_p045_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        415.41,
+        570.49,
+        435.39
+      ]
+    },
+    {
+      "page": 45,
+      "document_line": 1114,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_3",
+      "block_id": "text_p045_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        583.2,
+        264.51,
+        592.69
+      ]
+    },
+    {
+      "page": 45,
+      "document_line": 1120,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_3",
+      "block_id": "text_p045_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        646.12,
+        461.26,
+        655.61
+      ]
+    },
+    {
+      "page": 45,
+      "document_line": 1123,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        688.07,
+        145.16,
+        697.56
+      ]
+    },
+    {
+      "page": 46,
+      "document_line": 1135,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        126.77,
+        422.18,
+        136.26
+      ]
+    },
+    {
+      "page": 46,
+      "document_line": 1141,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_4",
+      "block_id": "text_p046_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        472.84,
+        571.08,
+        526.77
+      ]
+    },
+    {
+      "page": 46,
+      "document_line": 1141,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:11-1-2-02",
+      "block_id": "text_p046_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        472.84,
+        571.08,
+        526.77
+      ]
+    },
+    {
+      "page": 46,
+      "document_line": 1156,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_1",
+      "block_id": "text_p046_b0012",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        747.99,
+        571.0,
+        791.44
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1161,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_2",
+      "block_id": "text_p047_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        64.36,
+        571.47,
+        105.31
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1161,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_3",
+      "block_id": "text_p047_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        64.36,
+        571.47,
+        105.31
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1164,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        219.66,
+        323.44,
+        229.15
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1167,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        338.01,
+        323.44,
+        347.5
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1170,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        452.37,
+        322.54,
+        461.86
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1174,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_4",
+      "block_id": "text_p047_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        494.31,
+        571.13,
+        503.8
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1176,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_5",
+      "block_id": "text_p047_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        515.29,
+        571.35,
+        535.26
+      ]
+    },
+    {
+      "page": 47,
+      "document_line": 1181,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        692.06,
+        323.44,
+        701.55
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1185,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        144.75,
+        322.54,
+        154.24
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1193,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_6",
+      "block_id": "text_p048_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        249.62,
+        571.47,
+        269.6
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1195,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_7",
+      "block_id": "text_p048_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        281.08,
+        571.57,
+        301.06
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1199,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_8",
+      "block_id": "text_p048_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        364.98,
+        571.99,
+        384.95
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1202,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        495.81,
+        323.44,
+        505.3
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1205,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        603.68,
+        323.44,
+        613.16
+      ]
+    },
+    {
+      "page": 48,
+      "document_line": 1208,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        703.05,
+        322.54,
+        712.54
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1222,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_4",
+      "block_id": "text_p049_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        63.86,
+        570.97,
+        83.83
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1222,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_9",
+      "block_id": "text_p049_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        63.86,
+        570.97,
+        83.83
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1224,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_10",
+      "block_id": "text_p049_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        95.32,
+        282.49,
+        104.81
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1233,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_9",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        531.27,
+        322.54,
+        540.76
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1236,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        552.24,
+        74.6,
+        561.73
+      ]
+    },
+    {
+      "page": 49,
+      "document_line": 1240,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_11",
+      "block_id": "text_p049_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        768.97,
+        571.43,
+        789.94
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1243,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_12",
+      "block_id": "text_p050_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        43.38,
+        570.13,
+        52.87
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1247,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_11",
+      "block_id": "text_p050_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        87.83,
+        415.82,
+        97.32
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1260,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_10",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        268.91,
+        365.98,
+        325.69,
+        375.47
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1263,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_11",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        268.91,
+        523.28,
+        325.69,
+        532.77
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1266,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_12",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        641.13,
+        324.78,
+        650.62
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1272,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_13",
+      "block_id": "text_p050_b0011",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        725.02,
+        570.97,
+        807.92
+      ]
+    },
+    {
+      "page": 50,
+      "document_line": 1272,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_14",
+      "block_id": "text_p050_b0011",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        725.02,
+        570.97,
+        807.92
+      ]
+    },
+    {
+      "page": 51,
+      "document_line": 1278,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_13",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        269.59,
+        324.78,
+        279.08
+      ]
+    },
+    {
+      "page": 51,
+      "document_line": 1283,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_14",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        440.88,
+        324.78,
+        450.37
+      ]
+    },
+    {
+      "page": 51,
+      "document_line": 1291,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_15",
+      "block_id": "text_p051_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        566.72,
+        570.58,
+        607.67
+      ]
+    },
+    {
+      "page": 51,
+      "document_line": 1291,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_5",
+      "block_id": "text_p051_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        566.72,
+        570.58,
+        607.67
+      ]
+    },
+    {
+      "page": 51,
+      "document_line": 1294,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F14_15",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        785.45,
+        324.78,
+        794.93
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1300,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        85.33,
+        74.6,
+        94.82
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1309,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_1",
+      "block_id": "text_p052_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        385.45,
+        571.07,
+        504.8
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1309,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_2",
+      "block_id": "text_p052_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        385.45,
+        571.07,
+        504.8
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1309,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_1",
+      "block_id": "text_p052_b0005",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        385.45,
+        571.07,
+        504.8
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1309,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_2",
+      "block_id": "text_p052_b0005",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        385.45,
+        571.07,
+        504.8
+      ]
+    },
+    {
+      "page": 52,
+      "document_line": 1314,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        679.58,
+        323.44,
+        689.07
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1320,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        193.69,
+        322.54,
+        203.18
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1325,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_1",
+      "block_id": "text_p053_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        235.64,
+        571.76,
+        255.61
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1328,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        288.07,
+        74.6,
+        297.56
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1332,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_1",
+      "block_id": "text_p053_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        531.77,
+        573.62,
+        625.15
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1332,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_2",
+      "block_id": "text_p053_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        531.77,
+        573.62,
+        625.15
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1334,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T14_1",
+      "block_id": "text_p053_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        636.63,
+        535.17,
+        688.07
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1339,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_1",
+      "block_id": "text_p053_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        720.53,
+        571.47,
+        797.93
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1339,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_3",
+      "block_id": "text_p053_b0008",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        720.53,
+        571.47,
+        797.93
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1339,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_4",
+      "block_id": "text_p053_b0008",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        720.53,
+        571.47,
+        797.93
+      ]
+    },
+    {
+      "page": 53,
+      "document_line": 1339,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_1",
+      "block_id": "text_p053_b0008",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        720.53,
+        571.47,
+        797.93
+      ]
+    },
+    {
+      "page": 54,
+      "document_line": 1342,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FORMULA",
+      "object_id": "formula:sto-ckti-10-002-2007:15-3-1-01",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": null
+    },
+    {
+      "page": 54,
+      "document_line": 1352,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_3",
+      "block_id": "text_p054_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        171.22,
+        570.97,
+        212.17
+      ]
+    },
+    {
+      "page": 54,
+      "document_line": 1352,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_3",
+      "block_id": "text_p054_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        171.22,
+        570.97,
+        212.17
+      ]
+    },
+    {
+      "page": 54,
+      "document_line": 1352,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_4",
+      "block_id": "text_p054_b0006",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        171.22,
+        570.97,
+        212.17
+      ]
+    },
+    {
+      "page": 55,
+      "document_line": 1366,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        256.11,
+        322.54,
+        265.6
+      ]
+    },
+    {
+      "page": 55,
+      "document_line": 1369,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        277.09,
+        74.6,
+        286.57
+      ]
+    },
+    {
+      "page": 56,
+      "document_line": 1379,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_4",
+      "block_id": "text_p056_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        84.83,
+        473.25,
+        94.32
+      ]
+    },
+    {
+      "page": 56,
+      "document_line": 1379,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_5",
+      "block_id": "text_p056_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        84.83,
+        473.25,
+        94.32
+      ]
+    },
+    {
+      "page": 56,
+      "document_line": 1381,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F15_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        230.65,
+        322.54,
+        240.13
+      ]
+    },
+    {
+      "page": 56,
+      "document_line": 1386,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        251.62,
+        74.6,
+        261.11
+      ]
+    },
+    {
+      "page": 57,
+      "document_line": 1392,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T15_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        166.72,
+        74.6,
+        176.21
+      ]
+    },
+    {
+      "page": 58,
+      "document_line": 1433,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T10_3",
+      "block_id": "text_p058_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        179.21,
+        571.99,
+        262.11
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1469,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_1",
+      "block_id": "text_p059_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        74.34,
+        571.63,
+        94.32
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1469,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_2",
+      "block_id": "text_p059_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        74.34,
+        571.63,
+        94.32
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1469,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_3",
+      "block_id": "text_p059_b0002",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        74.34,
+        571.63,
+        94.32
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1472,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        245.13,
+        323.44,
+        254.61
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1475,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        394.44,
+        323.44,
+        403.93
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1478,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        533.76,
+        322.54,
+        543.25
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1480,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_1",
+      "block_id": "text_p059_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        554.73,
+        571.97,
+        606.17
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1480,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_2",
+      "block_id": "text_p059_b0003",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        554.73,
+        571.97,
+        606.17
+      ]
+    },
+    {
+      "page": 59,
+      "document_line": 1480,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_3",
+      "block_id": "text_p059_b0003",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        554.73,
+        571.97,
+        606.17
+      ]
+    },
+    {
+      "page": 60,
+      "document_line": 1499,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F17_3",
+      "block_id": "text_p060_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        43.38,
+        571.26,
+        63.36
+      ]
+    },
+    {
+      "page": 60,
+      "document_line": 1518,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T17_1",
+      "block_id": "text_p060_b0010",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        263.6,
+        571.0,
+        325.52
+      ]
+    },
+    {
+      "page": 61,
+      "document_line": 1543,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T17_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        116.29,
+        491.36,
+        125.77
+      ]
+    },
+    {
+      "page": 63,
+      "document_line": 1584,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T18_1",
+      "block_id": "text_p063_b0014",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        601.68,
+        572.62,
+        621.65
+      ]
+    },
+    {
+      "page": 63,
+      "document_line": 1589,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T18_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        717.03,
+        228.42,
+        726.52
+      ]
+    },
+    {
+      "page": 66,
+      "document_line": 1603,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T18_1",
+      "block_id": "text_p066_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        470.84,
+        570.97,
+        490.81
+      ]
+    },
+    {
+      "page": 67,
+      "document_line": 1659,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T18_2",
+      "block_id": "text_p067_b0017",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        672.09,
+        573.07,
+        807.41
+      ]
+    },
+    {
+      "page": 68,
+      "document_line": 1663,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T18_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        74.34,
+        204.93,
+        83.83
+      ]
+    },
+    {
+      "page": 70,
+      "document_line": 1756,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_1",
+      "block_id": "text_p070_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        210.67,
+        462.26,
+        241.13
+      ]
+    },
+    {
+      "page": 70,
+      "document_line": 1758,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_2",
+      "block_id": "text_p070_b0010",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        252.62,
+        554.65,
+        262.11
+      ]
+    },
+    {
+      "page": 70,
+      "document_line": 1773,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        514.79,
+        356.39,
+        524.28
+      ]
+    },
+    {
+      "page": 71,
+      "document_line": 1793,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_3",
+      "block_id": "text_p071_b0009",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        313.54,
+        570.47,
+        333.52
+      ]
+    },
+    {
+      "page": 71,
+      "document_line": 1802,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        512.79,
+        314.17,
+        522.28
+      ]
+    },
+    {
+      "page": 72,
+      "document_line": 1808,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        181.71,
+        308.18,
+        191.2
+      ]
+    },
+    {
+      "page": 72,
+      "document_line": 1815,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_2",
+      "block_id": "text_p072_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        641.63,
+        572.35,
+        661.61
+      ]
+    },
+    {
+      "page": 73,
+      "document_line": 1839,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_4",
+      "block_id": "text_p073_b0008",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        221.66,
+        570.97,
+        273.09
+      ]
+    },
+    {
+      "page": 73,
+      "document_line": 1839,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_5",
+      "block_id": "text_p073_b0008",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        221.66,
+        570.97,
+        273.09
+      ]
+    },
+    {
+      "page": 73,
+      "document_line": 1842,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        305.55,
+        469.12,
+        315.04
+      ]
+    },
+    {
+      "page": 73,
+      "document_line": 1847,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T19_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        531.77,
+        258.89,
+        541.25
+      ]
+    },
+    {
+      "page": 77,
+      "document_line": 2017,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T20_1",
+      "block_id": "text_p077_b0010",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        347.0,
+        572.47,
+        450.87
+      ]
+    },
+    {
+      "page": 77,
+      "document_line": 2020,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T20_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        483.33,
+        413.05,
+        492.82
+      ]
+    },
+    {
+      "page": 78,
+      "document_line": 2049,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F20_1",
+      "block_id": "text_p078_b0014",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        462.86,
+        571.47,
+        506.3
+      ]
+    },
+    {
+      "page": 78,
+      "document_line": 2052,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F20_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        640.13,
+        322.54,
+        649.62
+      ]
+    },
+    {
+      "page": 79,
+      "document_line": 2073,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:20-6-4-01",
+      "block_id": "text_p079_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        105.8,
+        213.58,
+        115.29
+      ]
+    },
+    {
+      "page": 79,
+      "document_line": 2075,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:20-6-4-02",
+      "block_id": "text_p079_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        128.77,
+        273.0,
+        138.26
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2112,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_1",
+      "block_id": "text_p080_b0004",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        116.79,
+        571.34,
+        136.76
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2112,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_1",
+      "block_id": "text_p080_b0004",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        116.79,
+        571.34,
+        136.76
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2115,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        349.49,
+        322.54,
+        358.98
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2118,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        370.47,
+        74.6,
+        379.95
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2122,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_2",
+      "block_id": "text_p080_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        597.68,
+        571.34,
+        638.63
+      ]
+    },
+    {
+      "page": 80,
+      "document_line": 2122,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_2",
+      "block_id": "text_p080_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        597.68,
+        571.34,
+        638.63
+      ]
+    },
+    {
+      "page": 81,
+      "document_line": 2126,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        316.04,
+        322.54,
+        325.52
+      ]
+    },
+    {
+      "page": 81,
+      "document_line": 2129,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        337.01,
+        74.6,
+        346.5
+      ]
+    },
+    {
+      "page": 81,
+      "document_line": 2133,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_3",
+      "block_id": "text_p081_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        479.83,
+        572.0,
+        499.81
+      ]
+    },
+    {
+      "page": 81,
+      "document_line": 2133,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_3",
+      "block_id": "text_p081_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        479.83,
+        572.0,
+        499.81
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2137,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        376.46,
+        322.54,
+        385.95
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2140,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        397.43,
+        74.6,
+        406.92
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2144,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_4",
+      "block_id": "text_p082_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        566.72,
+        572.0,
+        586.7
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2144,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_5",
+      "block_id": "text_p082_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        566.72,
+        572.0,
+        586.7
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2144,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_4",
+      "block_id": "text_p082_b0002",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        566.72,
+        572.0,
+        586.7
+      ]
+    },
+    {
+      "page": 82,
+      "document_line": 2147,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        619.15,
+        74.6,
+        628.64
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2153,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        317.54,
+        323.44,
+        327.02
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2156,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        506.8,
+        322.54,
+        516.29
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2160,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_6",
+      "block_id": "text_p083_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        569.72,
+        571.47,
+        589.69
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2160,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_7",
+      "block_id": "text_p083_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        569.72,
+        571.47,
+        589.69
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2160,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_5",
+      "block_id": "text_p083_b0002",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        569.72,
+        571.47,
+        589.69
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2163,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        725.02,
+        322.54,
+        734.51
+      ]
+    },
+    {
+      "page": 83,
+      "document_line": 2166,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        746.0,
+        74.6,
+        755.48
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2173,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_7",
+      "block_id": "text_p084_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        164.73,
+        572.07,
+        184.7
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2175,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_8",
+      "block_id": "text_p084_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        196.19,
+        571.47,
+        231.64
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2178,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        271.16,
+        376.96,
+        323.44,
+        386.45
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2181,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        486.32,
+        322.54,
+        495.81
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2183,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_9",
+      "block_id": "text_p084_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        507.3,
+        570.84,
+        527.27
+      ]
+    },
+    {
+      "page": 84,
+      "document_line": 2183,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_6",
+      "block_id": "text_p084_b0003",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        507.3,
+        570.84,
+        527.27
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2187,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_9",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        272.41,
+        327.02,
+        322.54,
+        336.51
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2189,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_10",
+      "block_id": "text_p085_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        348.0,
+        571.97,
+        367.97
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2191,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_11",
+      "block_id": "text_p085_b0002",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        379.46,
+        533.67,
+        409.92
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2191,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_7",
+      "block_id": "text_p085_b0002",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        379.46,
+        533.67,
+        409.92
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2194,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_6",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        442.38,
+        74.6,
+        451.87
+      ]
+    },
+    {
+      "page": 85,
+      "document_line": 2199,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_10",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        268.91,
+        764.97,
+        325.69,
+        774.46
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2203,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_11",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        188.69,
+        324.78,
+        198.18
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2208,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_7",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        251.61,
+        74.6,
+        261.1
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2216,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_12",
+      "block_id": "text_p086_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        447.87,
+        516.2,
+        457.36
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2216,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_8",
+      "block_id": "text_p086_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        39.95,
+        447.87,
+        516.2,
+        457.36
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2219,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_12",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        605.66,
+        324.78,
+        615.15
+      ]
+    },
+    {
+      "page": 86,
+      "document_line": 2222,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_8",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        626.64,
+        74.6,
+        636.13
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2227,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_13",
+      "block_id": "text_p087_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        89.32,
+        464.76,
+        98.81
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2230,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_13",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        244.13,
+        324.78,
+        253.61
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2234,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_14",
+      "block_id": "text_p087_b0003",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        286.07,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2234,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_9",
+      "block_id": "text_p087_b0003",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        286.07,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2234,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_15",
+      "block_id": "text_p087_b0003",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        286.07,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2234,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_10",
+      "block_id": "text_p087_b0003",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        286.07,
+        570.63,
+        348.0
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2237,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_14",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        536.26,
+        324.78,
+        545.75
+      ]
+    },
+    {
+      "page": 87,
+      "document_line": 2240,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_9",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        557.23,
+        74.6,
+        566.72
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2246,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_15",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        162.23,
+        324.78,
+        171.72
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2251,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T21_10",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        225.15,
+        79.09,
+        234.64
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2260,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_16",
+      "block_id": "text_p088_b0005",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        407.92,
+        571.47,
+        452.86
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2260,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:21-3-1-01",
+      "block_id": "text_p088_b0005",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        407.92,
+        571.47,
+        452.86
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2260,
+      "page_marker_ordinal": 5,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:21-3-1-02",
+      "block_id": "text_p088_b0005",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        407.92,
+        571.47,
+        452.86
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2260,
+      "page_marker_ordinal": 6,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:21-3-1-03",
+      "block_id": "text_p088_b0005",
+      "block_marker_ordinal": 4,
+      "source_bbox_pt": [
+        23.47,
+        407.92,
+        571.47,
+        452.86
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2263,
+      "page_marker_ordinal": 7,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_16",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        553.23,
+        324.78,
+        562.72
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2265,
+      "page_marker_ordinal": 8,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:21-3-2-01",
+      "block_id": "text_p088_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        574.21,
+        571.18,
+        607.17
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2265,
+      "page_marker_ordinal": 9,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_17",
+      "block_id": "text_p088_b0006",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        574.21,
+        571.18,
+        607.17
+      ]
+    },
+    {
+      "page": 88,
+      "document_line": 2265,
+      "page_marker_ordinal": 10,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:11-2-6-2-01",
+      "block_id": "text_p088_b0006",
+      "block_marker_ordinal": 3,
+      "source_bbox_pt": [
+        23.47,
+        574.21,
+        571.18,
+        607.17
+      ]
+    },
+    {
+      "page": 89,
+      "document_line": 2269,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_17",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        270.16,
+        586.2,
+        324.78,
+        595.68
+      ]
+    },
+    {
+      "page": 89,
+      "document_line": 2271,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "RELATION",
+      "object_id": "relation:sto-ckti-10-002-2007:21-3-3-01",
+      "block_id": "text_p089_b0001",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        607.16,
+        571.13,
+        692.06
+      ]
+    },
+    {
+      "page": 89,
+      "document_line": 2271,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "FIGURE",
+      "object_id": "STO-CKTI-10.002-2007-F21_17",
+      "block_id": "text_p089_b0001",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        607.16,
+        571.13,
+        692.06
+      ]
+    },
+    {
+      "page": 92,
+      "document_line": 2363,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_1",
+      "block_id": "text_p092_b0006",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        158.24,
+        575.57,
+        272.59
+      ]
+    },
+    {
+      "page": 92,
+      "document_line": 2366,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_1",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        305.06,
+        251.38,
+        314.54
+      ]
+    },
+    {
+      "page": 92,
+      "document_line": 2368,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_2",
+      "block_id": "text_p092_b0007",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        478.84,
+        570.99,
+        540.75
+      ]
+    },
+    {
+      "page": 92,
+      "document_line": 2371,
+      "page_marker_ordinal": 4,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_2",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        573.21,
+        74.6,
+        582.7
+      ]
+    },
+    {
+      "page": 93,
+      "document_line": 2418,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_3",
+      "block_id": "text_p093_b0019",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        771.46,
+        570.62,
+        791.44
+      ]
+    },
+    {
+      "page": 93,
+      "document_line": 2418,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_4",
+      "block_id": "text_p093_b0019",
+      "block_marker_ordinal": 2,
+      "source_bbox_pt": [
+        23.47,
+        771.46,
+        570.62,
+        791.44
+      ]
+    },
+    {
+      "page": 94,
+      "document_line": 2422,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_3",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        53.87,
+        74.6,
+        63.36
+      ]
+    },
+    {
+      "page": 94,
+      "document_line": 2429,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_4",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        417.91,
+        74.6,
+        427.4
+      ]
+    },
+    {
+      "page": 97,
+      "document_line": 2573,
+      "page_marker_ordinal": 1,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_5",
+      "block_id": "text_p097_b0016",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        23.47,
+        462.36,
+        521.19,
+        471.85
+      ]
+    },
+    {
+      "page": 97,
+      "document_line": 2579,
+      "page_marker_ordinal": 2,
+      "marker_mode": "OBJECT_REF",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_5",
+      "block_id": "text_p097_b0019",
+      "block_marker_ordinal": 1,
+      "source_bbox_pt": [
+        39.95,
+        525.28,
+        372.38,
+        534.77
+      ]
+    },
+    {
+      "page": 97,
+      "document_line": 2590,
+      "page_marker_ordinal": 3,
+      "marker_mode": "OBJECT",
+      "object_type": "TABLE",
+      "object_id": "STO-CKTI-10.002-2007-T23_5",
+      "block_id": null,
+      "block_marker_ordinal": null,
+      "source_bbox_pt": [
+        23.47,
+        693.06,
+        74.6,
+        702.55
+      ]
+    }
+  ],
+  "table_id_aliases": {
+    "STO-CKTI-10.002-2007-T3_1": "STO-CKTI-10.002-2007-T3_1",
+    "STO-CKTI-10.002-2007-T3_2": "STO-CKTI-10.002-2007-T3_2",
+    "СТО-ЦКТИ-10-002-2007-T6.1": "STO-CKTI-10.002-2007-T6_1",
+    "СТО-ЦКТИ-10-002-2007-T6.2": "STO-CKTI-10.002-2007-T6_2",
+    "СТО-ЦКТИ-10-002-2007-T6.3": "STO-CKTI-10.002-2007-T6_3",
+    "СТО-ЦКТИ-10-002-2007-T9.1": "STO-CKTI-10.002-2007-T9_1",
+    "СТО-ЦКТИ-10-002-2007-T10.1": "STO-CKTI-10.002-2007-T10_1",
+    "СТО-ЦКТИ-10-002-2007-T10.2": "STO-CKTI-10.002-2007-T10_2",
+    "СТО-ЦКТИ-10-002-2007-T10.3": "STO-CKTI-10.002-2007-T10_3",
+    "СТО-ЦКТИ-10-002-2007-T10.4": "STO-CKTI-10.002-2007-T10_4",
+    "СТО-ЦКТИ-10-002-2007-T10.5": "STO-CKTI-10.002-2007-T10_5",
+    "СТО-ЦКТИ-10-002-2007-T11.1": "STO-CKTI-10.002-2007-T11_1",
+    "СТО-ЦКТИ-10-002-T11.2": "STO-CKTI-10.002-2007-T11_2",
+    "СТО-ЦКТИ-10-002-T11.3": "STO-CKTI-10.002-2007-T11_3",
+    "СТО-ЦКТИ-10-002-T11.4": "STO-CKTI-10.002-2007-T11_4",
+    "СТО-ЦКТИ-10-002-T11.5": "STO-CKTI-10.002-2007-T11_5",
+    "СТО-ЦКТИ-10-002-2007-T11.6": "STO-CKTI-10.002-2007-T11_6",
+    "СТО-ЦКТИ-10-002-2007-T12.1": "STO-CKTI-10.002-2007-T12_1",
+    "СТО-ЦКТИ-10-002-2007-T13.1": "STO-CKTI-10.002-2007-T13_1",
+    "СТО-ЦКТИ-10-002-2007-T13.2": "STO-CKTI-10.002-2007-T13_2",
+    "СТО-ЦКТИ-10-002-2007-T13.3": "STO-CKTI-10.002-2007-T13_3",
+    "СТО-ЦКТИ-10-002-2007-T13.4": "STO-CKTI-10.002-2007-T13_4",
+    "СТО-ЦКТИ-10-002-2007-T13.5": "STO-CKTI-10.002-2007-T13_5",
+    "СТО-ЦКТИ-10-002-2007-T13.6": "STO-CKTI-10.002-2007-T13_6",
+    "СТО-ЦКТИ-10-002-2007-T13.7": "STO-CKTI-10.002-2007-T13_7",
+    "СТО-ЦКТИ-10-002-2007-T13.8": "STO-CKTI-10.002-2007-T13_8",
+    "СТО-ЦКТИ-10-002-2007-T14.1": "STO-CKTI-10.002-2007-T14_1",
+    "СТО-ЦКТИ-10-002-2007-T14.2": "STO-CKTI-10.002-2007-T14_2",
+    "СТО-ЦКТИ-10-002-2007-T14.3": "STO-CKTI-10.002-2007-T14_3",
+    "СТО-ЦКТИ-10-002-2007-T14.4": "STO-CKTI-10.002-2007-T14_4",
+    "СТО-ЦКТИ-10-002-2007-T14.5": "STO-CKTI-10.002-2007-T14_5",
+    "СТО-ЦКТИ-10-002-2007-T15.1": "STO-CKTI-10.002-2007-T15_1",
+    "СТО-ЦКТИ-10-002-2007-T15.3": "STO-CKTI-10.002-2007-T15_3",
+    "СТО-ЦКТИ-10-002-2007-T15.4": "STO-CKTI-10.002-2007-T15_4",
+    "СТО-ЦКТИ-10-002-2007-T15.5": "STO-CKTI-10.002-2007-T15_5",
+    "СТО-ЦКТИ-10-002-2007-T17.1": "STO-CKTI-10.002-2007-T17_1",
+    "СТО-ЦКТИ-10-002-2007-T18.1": "STO-CKTI-10.002-2007-T18_1",
+    "СТО-ЦКТИ-10-002-2007-T18.2": "STO-CKTI-10.002-2007-T18_2",
+    "СТО-ЦКТИ-10-002-2007-T19.1": "STO-CKTI-10.002-2007-T19_1",
+    "СТО-ЦКТИ-10-002-2007-T19.2": "STO-CKTI-10.002-2007-T19_2",
+    "СТО-ЦКТИ-10-002-2007-T19.3": "STO-CKTI-10.002-2007-T19_3",
+    "СТО-ЦКТИ-10-002-2007-T19.4": "STO-CKTI-10.002-2007-T19_4",
+    "СТО-ЦКТИ-10-002-2007-T19.5": "STO-CKTI-10.002-2007-T19_5",
+    "СТО-ЦКТИ-10-002-2007-T20.1": "STO-CKTI-10.002-2007-T20_1",
+    "СТО-ЦКТИ-10-002-2007-T21.1": "STO-CKTI-10.002-2007-T21_1",
+    "СТО-ЦКТИ-10-002-2007-T21.2": "STO-CKTI-10.002-2007-T21_2",
+    "СТО-ЦКТИ-10-002-2007-T21.3": "STO-CKTI-10.002-2007-T21_3",
+    "СТО-ЦКТИ-10-002-2007-T21.4": "STO-CKTI-10.002-2007-T21_4",
+    "СТО-ЦКТИ-10-002-2007-T21.5": "STO-CKTI-10.002-2007-T21_5",
+    "СТО-ЦКТИ-10-002-2007-T21.6": "STO-CKTI-10.002-2007-T21_6",
+    "STO-CKTI-10.002-2007-T21_7": "STO-CKTI-10.002-2007-T21_7",
+    "СТО-ЦКТИ-10-002-2007-T21.8": "STO-CKTI-10.002-2007-T21_8",
+    "СТО-ЦКТИ-10-002-2007-T21.9": "STO-CKTI-10.002-2007-T21_9",
+    "СТО-ЦКТИ-10-002-2007-T21.10": "STO-CKTI-10.002-2007-T21_10",
+    "СТО-ЦКТИ-10-002-2007-T23.1": "STO-CKTI-10.002-2007-T23_1",
+    "СТО-ЦКТИ-10-002-2007-T23.2": "STO-CKTI-10.002-2007-T23_2",
+    "СТО-ЦКТИ-10-002-2007-T23.3": "STO-CKTI-10.002-2007-T23_3",
+    "СТО-ЦКТИ-10-002-2007-T23.4": "STO-CKTI-10.002-2007-T23_4",
+    "СТО-ЦКТИ-10-002-2007-T23.5": "STO-CKTI-10.002-2007-T23_5"
+  },
+  "table_cross_references": [
+    {
+      "source_object_id": "STO-CKTI-10.002-2007-T10_4",
+      "source_file": "tables/T10_04.json",
+      "row_index": 3,
+      "cell_index": 0,
+      "source_pdf_page": 26,
+      "text_char_start": 215,
+      "text_char_end_exclusive": 219,
+      "source_text": "10.4",
+      "target_object_id": "STO-CKTI-10.002-2007-T10_4",
+      "target_object_type": "TABLE",
+      "mirrored_in_notes": true
+    },
+    {
+      "source_object_id": "STO-CKTI-10.002-2007-T10_4",
+      "source_file": "tables/T10_04.json",
+      "row_index": 3,
+      "cell_index": 0,
+      "source_pdf_page": 26,
+      "text_char_start": 404,
+      "text_char_end_exclusive": 408,
+      "source_text": "10.4",
+      "target_object_id": "STO-CKTI-10.002-2007-T10_4",
+      "target_object_type": "TABLE",
+      "mirrored_in_notes": true
+    },
+    {
+      "source_object_id": "STO-CKTI-10.002-2007-T14_3",
+      "source_file": "tables/T14_03.json",
+      "row_index": 13,
+      "cell_index": 0,
+      "source_pdf_page": 46,
+      "text_char_start": 103,
+      "text_char_end_exclusive": 107,
+      "source_text": "10.1",
+      "target_object_id": "STO-CKTI-10.002-2007-F10_1",
+      "target_object_type": "FIGURE",
+      "mirrored_in_notes": true
+    }
+  ],
+  "link_index_metadata": {
+    "version": 1,
+    "document_line_base": 1,
+    "page_marker_ordinal_base": 1,
+    "block_marker_ordinal_base": 1,
+    "table_row_cell_index_base": 0,
+    "text_char_offset_base": 0,
+    "text_char_offset_unit": "Unicode code point",
+    "source_bbox_scope": "text block or caption; not precise glyph coordinates",
+    "null_block_id": "standalone document marker without text-block marker; see page and document_line",
+    "table_id_aliases": "native table.id to canonical index ID"
   }
 }
