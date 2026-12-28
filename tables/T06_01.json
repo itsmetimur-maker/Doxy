@@ -481,10 +481,20 @@
           },
           {
             "kind": "data",
-            "text": "+",
+            "text": "+ (для t > 150 °C)",
             "segments": [
               {
-                "text": "+",
+                "text": "+ (для ",
+                "marks": {}
+              },
+              {
+                "text": "t",
+                "marks": {
+                  "italic": true
+                }
+              },
+              {
+                "text": " > 150 °C)",
                 "marks": {}
               }
             ]

@@ -129,10 +129,10 @@
           },
           {
             "kind": "data",
-            "text": "±10",
+            "text": "+10",
             "segments": [
               {
-                "text": "±10",
+                "text": "+10",
                 "marks": {}
               }
             ]
