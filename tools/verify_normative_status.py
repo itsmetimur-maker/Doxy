@@ -23,4 +23,14 @@ for x in rows:
  if x['review_state']=='pending':check(not x['evidence'] and x['status_for_examined_edition']=='not_verified','pending decision')
  for e in x['evidence']:check(e['url'].startswith('https://') and e['checked_on'],'evidence')
 check(dict(collections.Counter(x['review_state'] for x in rows))==s['counts'],'counts')
+g=s['primary']['edition_gap']
+check(sorted(set(g['issuer_listed_changes'])-set(g['source_changes']))==g['missing_changes'],'amendment gap')
+check(g['missing_changes']==[6] and not g['change_text_loaded'],'unresolved amendment')
+check(s['release_gate']['state']=='blocked' and s['release_gate']['reason']=='missing_amendment_6','release gate')
+catalogs={c['filename']:c for c in s['issuer_catalogs']}
+check(len(catalogs)==3,'issuer catalogs')
+for x in [s['primary']]+rows:
+ for e in x['evidence']:
+  if e['source_type']=='issuer_catalog_pdf':
+   check(e['filename'] in catalogs and e['pdf_sha256']==catalogs[e['filename']]['sha256'] and e['page']>0 and e['position']>0,'catalog evidence')
 print('PASS: primary and %d external entities; %s; source links preserved' %(len(rows),s['counts']))

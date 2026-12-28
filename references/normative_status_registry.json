@@ -1,18 +1,18 @@
 {
   "schema": "ntd.normative_status_registry.v1",
   "checked_on": "2026-12-28",
-  "base_commit": "7955115e3cd17a9147f4ecbed6f73d6794d8ca05",
+  "base_commit": "4df0c9654decb1736b949fd12634699ca7b81e24",
   "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
-  "scope": "initial_stage9_review",
+  "scope": "stage9_2_issuer_catalog_review",
   "historical_references_unchanged": true,
   "primary": {
     "document_id": "doc:sto-ckti-10-002-2007",
     "designation_as_registered": "СТО ЦКТИ 10.002-2007",
     "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
-    "review_state": "secondary_evidence",
+    "review_state": "official_evidence",
     "status_for_examined_edition": "not_verified",
     "examined_edition": "СТО ЦКТИ 10.002-2007 с изм. 1–5",
-    "edition_match": "compiled_edition_not_certified",
+    "edition_match": "missing_official_listed_amendment",
     "evidence": [
       {
         "url": "https://ckti.ru/normadoc.html",
@@ -37,15 +37,75 @@
         "source_type": "secondary_legal_database",
         "checked_on": "2026-12-28",
         "finding": "Изменение 5 введено 01.07.2016."
+      },
+      {
+        "url": "https://ckti.ru/normadoc.html",
+        "source_type": "issuer_catalog_pdf",
+        "checked_on": "2026-12-28",
+        "finding": "Перечень СТО: изменения 1–6; введение основного СТО 01.11.2007, приказ №263 от 30.07.2007.",
+        "filename": "standarty-organizacii-sto-2026.pdf",
+        "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+        "catalog_as_of": "2026-05-04",
+        "page": 1,
+        "position": 2
+      },
+      {
+        "url": "https://ckti.ru/normadoc.html",
+        "source_type": "issuer_catalog_pdf",
+        "checked_on": "2026-12-28",
+        "finding": "Перечень изменений по состоянию на 05.03.2024 уже указывает изменения 1–6.",
+        "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+        "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+        "catalog_as_of": "2024-03-05",
+        "page": 1,
+        "position": 2
+      },
+      {
+        "url": "https://ckti.ru/normadoc.html",
+        "source_type": "issuer_catalog_pdf",
+        "checked_on": "2026-12-28",
+        "finding": "В списке за 04.05.2026 указано изменение СТО 839.05-2009; записей о 10.002 нет. Это не опровергает наличие изменения 6.",
+        "filename": "izmeneniya-05.2026.pdf",
+        "pdf_sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+        "catalog_as_of": "2026-05-04",
+        "page": 1,
+        "position": 35
       }
     ],
     "applicability_to_source_requirements": "not_assessed",
-    "note": "Нужны официальные перечни и подтверждение отсутствия последующих изменений/отмены."
+    "note": "В перечне 2024 и перечне 2026 указаны изменения 1–6. Загруженная редакция 1–5 не является полной относительно перечня. Дата, приказ и содержание изменения 6 не установлены; не удостоверять применимость.",
+    "catalog_status": "listed_by_issuer",
+    "edition_gap": {
+      "source_changes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "issuer_listed_changes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missing_changes": [
+        6
+      ],
+      "first_confirmed_catalog_as_of": "2024-03-05",
+      "latest_catalog_as_of": "2026-05-04",
+      "change_text_loaded": false,
+      "change_effective_date": null,
+      "change_approval_order": null,
+      "impact_assessment": "blocked_pending_change_text"
+    }
   },
   "counts": {
-    "pending": 122,
-    "official_evidence": 11,
-    "secondary_evidence": 4
+    "pending": 113,
+    "official_evidence": 21,
+    "secondary_evidence": 3
   },
   "documents": [
     {
@@ -1695,14 +1755,39 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "ОСТ 108.030.133-84",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Обозначение указано в графе «Взамен какого документа вводится».",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 2
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Историческое отношение замены также подтверждено перечнем 2024.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 2
+        }
+      ],
+      "successor_candidate": "СТО ЦКТИ 10.002-2007",
       "effective_date": null,
-      "note": null
+      "note": "Держатель прямо указывает введение СТО взамен данного документа. Не выводить из этого универсальную юридическую отмену или применимость без проверки области.",
+      "catalog_status": "named_as_predecessor",
+      "issuer_replacement_statement": true
     },
     {
       "document_id": "ext:ae30bd030a1c05b63c74",
@@ -1713,14 +1798,39 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "ОСТ 108.030.40-79",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Обозначение указано в графе «Взамен какого документа вводится».",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 2
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Историческое отношение замены также подтверждено перечнем 2024.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 2
+        }
+      ],
+      "successor_candidate": "СТО ЦКТИ 10.002-2007",
       "effective_date": null,
-      "note": null
+      "note": "Держатель прямо указывает введение СТО взамен данного документа. Не выводить из этого универсальную юридическую отмену или применимость без проверки области.",
+      "catalog_status": "named_as_predecessor",
+      "issuer_replacement_statement": true
     },
     {
       "document_id": "ext:57c1c95307c7c08d1770",
@@ -2125,14 +2235,39 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "РД 24.031.22-90",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Обозначение указано в графе «Взамен какого документа вводится».",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 2
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Историческое отношение замены также подтверждено перечнем 2024.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 2
+        }
+      ],
+      "successor_candidate": "СТО ЦКТИ 10.002-2007",
       "effective_date": null,
-      "note": null
+      "note": "Держатель прямо указывает введение СТО взамен данного документа. Не выводить из этого универсальную юридическую отмену или применимость без проверки области.",
+      "catalog_status": "named_as_predecessor",
+      "issuer_replacement_statement": true
     },
     {
       "document_id": "ext:48d0d0b942dc55dec021",
@@ -2143,14 +2278,39 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "РД 24.031.23-90",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Обозначение указано в графе «Взамен какого документа вводится».",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 2
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Историческое отношение замены также подтверждено перечнем 2024.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 2
+        }
+      ],
+      "successor_candidate": "СТО ЦКТИ 10.002-2007",
       "effective_date": null,
-      "note": null
+      "note": "Держатель прямо указывает введение СТО взамен данного документа. Не выводить из этого универсальную юридическую отмену или применимость без проверки области.",
+      "catalog_status": "named_as_predecessor",
+      "issuer_replacement_statement": true
     },
     {
       "document_id": "ext:6d6dd89776ea4807bf86",
@@ -2287,7 +2447,7 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "secondary_evidence",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": "СТО ЦКТИ 10.003-2007",
       "edition_match": "exact_cited_edition",
@@ -2303,11 +2463,42 @@
           "source_type": "issuer_catalog_portal",
           "checked_on": "2026-12-28",
           "finding": "Держатель публикует перечни, актуализированные 04.05.2026; PDF перечней не удалось загрузить."
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Перечень СТО: указаны изменения 1, 2, 3, 4, 5.",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 3
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "В перечне 2024 перечислены изменения 1–5.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 3
         }
       ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": "Изменение 5 за 2024 год по вторичному каталогу. Официальное содержание и статус ожидают проверки."
+      "note": "Наличие документа в перечне держателя подтверждено; отсутствие отмены после даты перечня и применимость не удостоверены. Пустая графа изменений не означает доказанного отсутствия изменений.",
+      "catalog_status": "listed_by_issuer",
+      "issuer_listed_changes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "issuer_changes_column_empty": false
     },
     {
       "document_id": "ext:c4de41399e71affec4a8",
@@ -2318,14 +2509,29 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "СТО ЦКТИ 462.01-2009",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Перечень СТО: графа изменений пуста.",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 5,
+          "position": 47
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Наличие документа в перечне держателя подтверждено; отсутствие отмены после даты перечня и применимость не удостоверены. Пустая графа изменений не означает доказанного отсутствия изменений.",
+      "catalog_status": "listed_by_issuer",
+      "issuer_listed_changes": [],
+      "issuer_changes_column_empty": true
     },
     {
       "document_id": "ext:c02ded16fe6d934acb11",
@@ -2336,14 +2542,31 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "СТО ЦКТИ 462.05-2009",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Перечень СТО: указаны изменения 1.",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 2,
+          "position": 18
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Наличие документа в перечне держателя подтверждено; отсутствие отмены после даты перечня и применимость не удостоверены. Пустая графа изменений не означает доказанного отсутствия изменений.",
+      "catalog_status": "listed_by_issuer",
+      "issuer_listed_changes": [
+        1
+      ],
+      "issuer_changes_column_empty": false
     },
     {
       "document_id": "ext:11a2ed79167961de26d4",
@@ -2354,14 +2577,31 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "СТО ЦКТИ 504.01-2009",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Перечень СТО: указаны изменения 1.",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 7,
+          "position": 72
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Наличие документа в перечне держателя подтверждено; отсутствие отмены после даты перечня и применимость не удостоверены. Пустая графа изменений не означает доказанного отсутствия изменений.",
+      "catalog_status": "listed_by_issuer",
+      "issuer_listed_changes": [
+        1
+      ],
+      "issuer_changes_column_empty": false
     },
     {
       "document_id": "ext:335e92ef7422cc5169ed",
@@ -2372,14 +2612,31 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "СТО ЦКТИ 504.02-2009",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Перечень СТО: указаны изменения 1.",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 4,
+          "position": 37
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Наличие документа в перечне держателя подтверждено; отсутствие отмены после даты перечня и применимость не удостоверены. Пустая графа изменений не означает доказанного отсутствия изменений.",
+      "catalog_status": "listed_by_issuer",
+      "issuer_listed_changes": [
+        1
+      ],
+      "issuer_changes_column_empty": false
     },
     {
       "document_id": "ext:64aa8fb8fc90682835a0",
@@ -2425,14 +2682,39 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "ТУ 108-970-90",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Обозначение указано в графе «Взамен какого документа вводится».",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "catalog_as_of": "2026-05-04",
+          "page": 1,
+          "position": 2
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-28",
+          "finding": "Историческое отношение замены также подтверждено перечнем 2024.",
+          "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+          "pdf_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+          "catalog_as_of": "2024-03-05",
+          "page": 1,
+          "position": 2
+        }
+      ],
+      "successor_candidate": "СТО ЦКТИ 10.002-2007",
       "effective_date": null,
-      "note": null
+      "note": "Держатель прямо указывает введение СТО взамен данного документа. Не выводить из этого универсальную юридическую отмену или применимость без проверки области.",
+      "catalog_status": "named_as_predecessor",
+      "issuer_replacement_statement": true
     },
     {
       "document_id": "ext:798cc0bf399d7b3e59a4",
@@ -2595,5 +2877,37 @@
       "effective_date": null,
       "note": "ФНП в исходном СТО не идентифицированы номером. Проверить редакцию после 01.01.2027 отдельно."
     }
-  ]
+  ],
+  "issuer_catalogs": [
+    {
+      "filename": "standarty-organizacii-sto-2026.pdf",
+      "sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+      "publisher": "ОАО НПО ЦКТИ",
+      "as_of": "2026-05-04",
+      "source_page": "https://ckti.ru/normadoc.html",
+      "download_url": "https://ckti.ru/engine/download.php?area=static&id=12996"
+    },
+    {
+      "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+      "sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+      "publisher": "ОАО НПО ЦКТИ",
+      "as_of": "2024-03-05",
+      "source_page": "https://ckti.ru/normadoc.html",
+      "download_url": "https://ckti.ru/engine/download.php?area=static&id=12066"
+    },
+    {
+      "filename": "izmeneniya-05.2026.pdf",
+      "sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+      "publisher": "ОАО НПО ЦКТИ",
+      "as_of": "2026-05-04",
+      "source_page": "https://ckti.ru/normadoc.html",
+      "download_url": "https://ckti.ru/engine/download.php?area=static&id=12997"
+    }
+  ],
+  "release_gate": {
+    "state": "blocked",
+    "reason": "missing_amendment_6",
+    "applies_to": "current_edition_claim",
+    "historical_read_only_allowed": true
+  }
 }
