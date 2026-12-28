@@ -237,7 +237,9 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     {kind:'data',cells:['50–60','9','8,5','7']}
   ];
 
+  let importedOriginal=null, importedModified=false;
   function setDirty(v=true){
+    if(v&&importedOriginal)importedModified=true;
     dirty=v;
     $('dirtyFlag').textContent=v?'Есть несохранённые изменения':'Изменений нет';
     $('dirtyFlag').className='status '+(v?'warn':'');
@@ -247,7 +249,7 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     currentFileName=name||'';
     $('currentFileName').textContent=currentFileName||'Новая таблица — файл ещё не выбран';
     $('currentFileHint').textContent=currentFileHandle
-      ? 'Файл открыт с доступом на запись. Ctrl+S сохранит изменения в этом же файле.'
+      ? 'Импортированный файл защищён от перезаписи: Ctrl+S выгрузит отдельную копию/черновик.'
       : currentFileName
         ? 'Файл загружен через обычный выбор. Ctrl+S предложит сохранить обновлённую копию.'
         : 'Ctrl+S откроет диалог сохранения JSON-файла.';
@@ -464,10 +466,11 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     return result;
   }
   function makeJson(){
+    if(importedOriginal&&!importedModified){validateGrid();return structuredClone(importedOriginal);}
     const rows=[...tbody.rows].map(tr=>({kind:tr.classList.contains('header-row')?'header':'data',cells:[...tr.cells].map(cellData)}));
     const g=validateGrid();
     let headerRows=0;for(const tr of [...tbody.rows]){if(tr.classList.contains('header-row'))headerRows++;else break;}
-    return {
+    const result={
       schema:'tka.table.v3',schema_version:3,
       document:{designation:$('docId').value.trim()},
       table:{
@@ -478,6 +481,12 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
       },
       provenance:{representation:'manually_editable_table',cell_text_preserved:true,formatting:['italic','bold','subscript','superscript'],cell_semantics:'per_cell_th_td',merged_cells:{encoding:'rowspan_colspan',merge_reversible:true}}
     };
+    if(importedOriginal){
+      result.table.id=importedOriginal.table.id||result.table.id;
+      result.table.review={status:'not_reviewed',structure_verified:false,values_verified:false,source_crosscheck:false};
+      result.provenance.stage8_draft={source_table_id:importedOriginal.table.id||null,canonical_replacement_allowed:false,warning:'Черновик: недостающие исходные метаданные и межобъектные ссылки нужно перенести/пересчитать до публикации.'};
+    }
+    return result;
   }
   function importJson(obj,source={}){
     const rows=obj?.table?.rows;if(!Array.isArray(rows))throw new Error('В JSON не найден массив table.rows. Поддерживаются схемы tka.table.v1, v2 и v3.');
@@ -485,10 +494,10 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     $('docId').value=d.designation||DEFAULT_DOC_DESIGNATION;$('tableNo').value=t.number||'';$('tableTitle').value=t.title||'';$('sectionNo').value=t.section||'';$('sourceClause').value=t.source_clause||'';
     $('qualityStatus').value=t.review?.status||'not_reviewed';$('notes').value=t.notes||'';
     let headerCount=0;for(const row of rows){if(row.kind==='header')headerCount++;else break;}$('headerCount').value=headerCount;
-    validateGrid();setDirty(false);setCurrentFile(source.name||'Импортированный JSON',source.handle||null);showIoStatus(`JSON успешно загружен (${obj.schema||'старый формат'})`,'good');
+    validateGrid();importedOriginal=structuredClone(obj);importedModified=false;setDirty(false);setCurrentFile(source.name||'Импортированный JSON',source.handle||null);showIoStatus(`JSON успешно загружен (${obj.schema||'старый формат'})`,'good');
     const first=tbody.rows[0]?.cells[0];if(first)selectCell(first);updateCellTypeButton();
   }
-  function download(filename,text){const blob=new Blob(['\ufeff',text],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function download(filename,text){const blob=new Blob(['\ufeff',text],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=filename;a.style.display='none';document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}}
   function filename(){const no=$('tableNo').value.trim().replace(/[^\p{L}\p{N}._-]+/gu,'_')||'new';return `table_${no}.json`;}
 
   function rememberSelection(){const sel=window.getSelection();if(sel&&sel.rangeCount){const r=sel.getRangeAt(0);if(table.contains(r.commonAncestorContainer))savedRange=r.cloneRange();}}
@@ -690,6 +699,10 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     savingFile=true;$('saveFile').disabled=true;
     try{
       const json=JSON.stringify(makeJson(),null,2);
+      if(importedOriginal){
+        const name=(currentFileName||filename()).replace(/\.json$/i,importedModified?'_stage8_draft.json':'_stage8_copy.json');
+        download(name,json);showIoStatus(importedModified?'Выгружен черновик; исходный файл не изменён. Не публиковать без пересчёта связей.':'Выгружена полная копия исходного JSON.','good');return;
+      }
       if(currentFileHandle){
         let permission='granted';
         if(typeof currentFileHandle.queryPermission==='function')permission=await currentFileHandle.queryPermission({mode:'readwrite'});
@@ -716,7 +729,7 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
           showIoStatus(`JSON сохранён: ${handle.name}`,'good');return;
         }catch(err){if(err?.name==='AbortError')return;throw err;}
       }
-      const outName=currentFileName||filename();download(outName,json);
+      const outName=importedOriginal?(currentFileName||filename()).replace(/\.json$/i,importedModified?'_stage8_draft.json':'_stage8_copy.json'):(currentFileName||filename());download(outName,json);
       setDirty(false);
       $('currentFileHint').textContent='Скачана обновлённая копия. При необходимости замените ею исходный файл.';
       showIoStatus(`Скачана обновлённая копия ${outName}. Браузер не может автоматически перезаписать ранее выбранный файл.`,'warn');
@@ -744,7 +757,7 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
     $('importFile').click();
   }
   $('saveFile').addEventListener('click',saveCurrentFile);
-  $('exportJson').addEventListener('click',()=>{try{const json=JSON.stringify(makeJson(),null,2);const outName=currentFileName||filename();download(outName,json);showIoStatus(`Экспортирована JSON-копия: ${outName}`,'good');}catch(err){showIoStatus('Невозможно экспортировать: '+err.message,'warn');}});
+  $('exportJson').addEventListener('click',()=>{try{const json=JSON.stringify(makeJson(),null,2);const outName=importedOriginal?(currentFileName||filename()).replace(/\.json$/i,importedModified?'_stage8_draft.json':'_stage8_copy.json'):(currentFileName||filename());download(outName,json);showIoStatus(`Экспортирована JSON-копия: ${outName}`,'good');}catch(err){showIoStatus('Невозможно экспортировать: '+err.message,'warn');}});
   $('copyJson').addEventListener('click',async()=>{try{const json=JSON.stringify(makeJson(),null,2);await navigator.clipboard.writeText(json);showIoStatus('JSON скопирован в буфер обмена','good');}catch(e){showIoStatus('Буфер недоступен. Используйте «Сохранить изменения (Ctrl+S)».','warn');}});
   $('importBtn').addEventListener('click',openJsonWithPicker);
   $('chooseFolder').addEventListener('click',chooseWorkingDirectory);
@@ -755,7 +768,7 @@ main{max-width:1500px;margin:18px auto;padding:0 16px 36px;display:grid;grid-tem
       e.preventDefault();e.stopPropagation();saveCurrentFile();
     }
   },true);
-  $('newTable').addEventListener('click',()=>{if(dirty&&!confirm('Есть несохранённые изменения. Создать новую таблицу и потерять их?'))return;setCurrentFile('',null);$('docId').value=DEFAULT_DOC_DESIGNATION;$('tableNo').value='';$('tableTitle').value='';$('sectionNo').value='';$('sourceClause').value='';$('notes').value='';$('qualityStatus').value='not_reviewed';$('headerCount').value='1';renderTable([{kind:'header',cells:['Заголовок 1','Заголовок 2','Заголовок 3']},{kind:'data',cells:['','','']},{kind:'data',cells:['','','']}]);showIoStatus('Создана новая таблица. Ctrl+S откроет диалог сохранения.');});
+  $('newTable').addEventListener('click',()=>{if(dirty&&!confirm('Есть несохранённые изменения. Создать новую таблицу и потерять их?'))return;importedOriginal=null;importedModified=false;setCurrentFile('',null);$('docId').value=DEFAULT_DOC_DESIGNATION;$('tableNo').value='';$('tableTitle').value='';$('sectionNo').value='';$('sourceClause').value='';$('notes').value='';$('qualityStatus').value='not_reviewed';$('headerCount').value='1';renderTable([{kind:'header',cells:['Заголовок 1','Заголовок 2','Заголовок 3']},{kind:'data',cells:['','','']},{kind:'data',cells:['','','']}]);showIoStatus('Создана новая таблица. Ctrl+S откроет диалог сохранения.');});
 
   readWorkingDirectory().then(handle=>{currentDirectoryHandle=handle||null;showWorkingDirectory();}).catch(()=>{currentDirectoryHandle=null;showWorkingDirectory();});
   setCurrentFile('',null);renderTable(SAMPLE);selectCell(tbody.rows[0].cells[0]);updateCellTypeButton();

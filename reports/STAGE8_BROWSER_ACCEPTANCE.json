@@ -1,0 +1,609 @@
+{
+  "schema": "ntd.stage8_browser_acceptance.v1",
+  "source_report_sha256": "2496fa5581083336b7ac18ddb3b671acb5050a08b8d4d4fafdca58ea9dc69a7c",
+  "browser": "Google Chrome on Windows (user report)",
+  "candidate": "Stage 8.2",
+  "summary": {
+    "PASS": 64,
+    "FAIL": 0,
+    "SKIP": 1
+  },
+  "tests": [
+    {
+      "test": "E2E-06/08-formula",
+      "status": "PASS",
+      "detail": {
+        "formulas": 13,
+        "relations": 35,
+        "offline_math_status": "MathJax не загружен: формула показана в текстовом виде",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-07/08-dictionary",
+      "status": "PASS",
+      "detail": {
+        "symbols": 50,
+        "round_trip": "equal"
+      },
+      "dialogs": [
+        "JSON загружен. Все поля и история редактирования сохранены."
+      ]
+    },
+    {
+      "test": "E2E-07/08-extension",
+      "status": "PASS",
+      "detail": {
+        "tables": 24,
+        "candidates": 86,
+        "round_trip": "equal"
+      },
+      "dialogs": [
+        "Табличное расширение загружено отдельно. Основной словарь и JSON-таблицы не изменены."
+      ]
+    },
+    {
+      "test": "E2E-04/08-tables/T03_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "26 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T03_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T06_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "11 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T06_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "17 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T06_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "19 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T09_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "11 строк × 5 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T10_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "15 строк × 9 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T10_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "15 строк × 11 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T10_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "22 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T10_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T10_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 8 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "3 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T11_06.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T12_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "10 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "9 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "8 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "13 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_06.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "3 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_07.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T13_08.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "2 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T14_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "12 строк × 6 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T14_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "3 строк × 5 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T14_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "14 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T14_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T14_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "9 строк × 16 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T15_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "8 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T15_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "30 строк × 9 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T15_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "46 строк × 9 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T15_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "3 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T17_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "13 строк × 7 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T18_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "46 строк × 7 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T18_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 6 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T19_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "13 строк × 5 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T19_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "14 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T19_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "16 строк × 5 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T19_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 6 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T19_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T20_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "3 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "8 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_06.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "6 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_07.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_08.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_09.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T21_10.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "4 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T23_01.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T23_02.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T23_03.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "10 строк × 4 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T23_04.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "5 строк × 2 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-04/08-tables/T23_05.json",
+      "status": "PASS",
+      "detail": {
+        "dimensions": "7 строк × 3 столбцов",
+        "round_trip": "equal"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-08-draft-protection",
+      "status": "PASS",
+      "detail": {
+        "original": "unchanged",
+        "draft": "not_reviewed"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-11-navigation",
+      "status": "PASS",
+      "detail": {
+        "text_and_table_reference_round_trip": "equal",
+        "figure": "loaded",
+        "formula": "rendered_as_source_text",
+        "external_unavailable": "explicit"
+      },
+      "dialogs": []
+    },
+    {
+      "test": "E2E-06-online-MathJax",
+      "status": "SKIP",
+      "detail": "CDN intentionally blocked; online rendering needs a separate manual check"
+    }
+  ],
+  "scope_limitations": [
+    "CDN MathJax online rendering intentionally not tested; offline source-text fallback passed.",
+    "Manual visual inspection not separately reported.",
+    "Integrated navigator read-only; modified table drafts require metadata/link review before publication.",
+    "Official validity not verified; stage 9."
+  ]
+}

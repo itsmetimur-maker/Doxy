@@ -110,7 +110,7 @@
     "status": "static_cross_object_link_audit_completed; runtime integration and official validity not verified"
   },
   "stage72_external_reference_audit": {
-    "status": "prepared_pending_repository_publication",
+    "status": "published_verified",
     "source_pages_scanned": 103,
     "figure_previews_reviewed": 71,
     "pages_with_explicit_reference": 48,
@@ -147,6 +147,31 @@
         "page": 94,
         "change": "Удалены отсутствующие в PDF строка контроля и примечание ***; сохранены две фактические сноски. Изм. N 1, 3 уже находится в document.md после таблицы. Исключены 3 ложные ссылки: РД-13-06, РД-13-03, ТУ 14-ЗР-55 (последняя была продублирована в notes)."
       }
-    ]
+    ],
+    "verified_commit": "c5e5d7c51ddaf31cd72e47647d5736d775e5e57e"
+  },
+  "stage8_data_audit": {
+    "status": "offline_data_and_browser_checks_pass_pending_publication",
+    "baseline_commit": "c5e5d7c51ddaf31cd72e47647d5736d775e5e57e",
+    "tables": 59,
+    "grid_cells": 2589,
+    "figure_png_hashes": 71,
+    "symbol_png_hashes": 6,
+    "negative_fault_tests": 8,
+    "repeatability": true,
+    "exact_filter_tables_tested_in_isolated_js": 24,
+    "browser_runtime": "not_tested_missing_browser_executable"
+  },
+  "stage8_browser_acceptance": {
+    "status": "pass_with_online_mathjax_skip",
+    "pass": 64,
+    "fail": 0,
+    "skip": 1,
+    "tables_round_trip": 59,
+    "extension_tables": 24,
+    "navigation_sample_round_trip": "equal",
+    "report_file": "reports/STAGE8_BROWSER_ACCEPTANCE.json",
+    "publication_status": "pending",
+    "manual_visual_review": "not_reported"
   }
 }
