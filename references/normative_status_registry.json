@@ -1,0 +1,2599 @@
+{
+  "schema": "ntd.normative_status_registry.v1",
+  "checked_on": "2026-12-28",
+  "base_commit": "7955115e3cd17a9147f4ecbed6f73d6794d8ca05",
+  "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+  "scope": "initial_stage9_review",
+  "historical_references_unchanged": true,
+  "primary": {
+    "document_id": "doc:sto-ckti-10-002-2007",
+    "designation_as_registered": "СТО ЦКТИ 10.002-2007",
+    "source_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+    "review_state": "secondary_evidence",
+    "status_for_examined_edition": "not_verified",
+    "examined_edition": "СТО ЦКТИ 10.002-2007 с изм. 1–5",
+    "edition_match": "compiled_edition_not_certified",
+    "evidence": [
+      {
+        "url": "https://ckti.ru/normadoc.html",
+        "source_type": "issuer_catalog_portal",
+        "checked_on": "2026-12-28",
+        "finding": "Держатель публикует перечни, актуализированные 04.05.2026; PDF перечней не удалось загрузить."
+      },
+      {
+        "url": "https://www.snti.ru/snips_sto-ckti.htm",
+        "source_type": "secondary_catalog",
+        "checked_on": "2026-12-28",
+        "finding": "Каталог Службы НТИ перечисляет СТО 10.002 с изм. 1–5 и СТО 10.003 с изм. 5 2024 года."
+      },
+      {
+        "url": "https://files.stroyinf.ru/Index2/1/4293837/4293837043.htm",
+        "source_type": "secondary_catalog",
+        "checked_on": "2026-12-28",
+        "finding": "В карточке с актуализацией 01.01.2021 указан действующий статус."
+      },
+      {
+        "url": "https://www.iprosoft.ru/docs/?nd=1200059427&tab=10",
+        "source_type": "secondary_legal_database",
+        "checked_on": "2026-12-28",
+        "finding": "Изменение 5 введено 01.07.2016."
+      }
+    ],
+    "applicability_to_source_requirements": "not_assessed",
+    "note": "Нужны официальные перечни и подтверждение отсутствия последующих изменений/отмены."
+  },
+  "counts": {
+    "pending": 122,
+    "official_evidence": 11,
+    "secondary_evidence": 4
+  },
+  "documents": [
+    {
+      "document_id": "ext:3f7f07d421dfc0255918",
+      "designation_as_registered": "ASME",
+      "kind": "unspecified_standard_family",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:69374b09b1681162ba2d",
+      "designation_as_registered": "EN",
+      "kind": "unspecified_standard_family",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:d344f9f6094a0060e613",
+      "designation_as_registered": "EN 10028",
+      "kind": "standard_series",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:20aecf01ddf117e7091a",
+      "designation_as_registered": "EN 10028-1-2",
+      "kind": "standard_series",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:a4a831259c006eba17ea",
+      "designation_as_registered": "EN 10216",
+      "kind": "standard_series",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:c7a85af422042efb3105",
+      "designation_as_registered": "EN 10216-1-6",
+      "kind": "standard_series",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b27f90ce641d10d56063",
+      "designation_as_registered": "EN 760",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "EN 760-1996"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:305c5dfa0a6495e73fac",
+      "designation_as_registered": "ГОСТ 10006",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 10006-80"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:bc788bcb76e77b785e61",
+      "designation_as_registered": "ГОСТ 10157",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 10157-79"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4824bc079606cf6809a0",
+      "designation_as_registered": "ГОСТ 10243",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 10243-75"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:99e038783cdc238e1ca4",
+      "designation_as_registered": "ГОСТ 1050",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 1050-2013"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 1050-2013",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/c4fa5bc1-a80f-42a5-b551-19a62b619715",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2fdfbfe8099057fca782",
+      "designation_as_registered": "ГОСТ 1051",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 1051-73"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:5b70f6eebef79f528ccb",
+      "designation_as_registered": "ГОСТ 12.2.003",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.2.003-91"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:03caa1d5237c0edbb887",
+      "designation_as_registered": "ГОСТ 12.3.002",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.002-75"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f8d21369652d91ef0dea",
+      "designation_as_registered": "ГОСТ 12.3.003",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.003-86"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:3b7b66ac07958febeece",
+      "designation_as_registered": "ГОСТ 12.3.004",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.004-75"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:c6c3c287cd48cdb007e7",
+      "designation_as_registered": "ГОСТ 12.3.005",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.005-75"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6fe58358e2b235cc9410",
+      "designation_as_registered": "ГОСТ 12.3.009",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.009-76"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:8c37592afb2d525047fd",
+      "designation_as_registered": "ГОСТ 12.3.010",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12.3.010-82"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f67bc94cd333e90d151f",
+      "designation_as_registered": "ГОСТ 12344",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 12344-2003"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:a57dc1f55e32269cfd9f",
+      "designation_as_registered": "ГОСТ 14019",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 14019-2003"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:900981ee15786327bd56",
+      "designation_as_registered": "ГОСТ 14782",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 14782-86",
+      "edition_match": "undated_reference_candidate",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/changesdetails/7ca385ba-cfea-454a-8db6-e1a8a5d82bd2",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Прекращение действия в РФ; указано пользоваться ГОСТ Р 55724-2013."
+        }
+      ],
+      "successor_candidate": "ГОСТ Р 55724-2013",
+      "effective_date": "2015-07-01",
+      "note": null
+    },
+    {
+      "document_id": "ext:09227e056cfd2ef42ff3",
+      "designation_as_registered": "ГОСТ 1497",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 1497-84"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6e3f8cdbb3a3ad8a2191",
+      "designation_as_registered": "ГОСТ 15150",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 15150-69"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:25eadbcffacba5f76977",
+      "designation_as_registered": "ГОСТ 17410",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 17410-78"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:7ebbfe984efb0d76e820",
+      "designation_as_registered": "ГОСТ 1778",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 1778-70"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4a8601e9db5d783720a5",
+      "designation_as_registered": "ГОСТ 18442",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 18442-80"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 18442-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/ad3ffdcb-3c5f-4256-bc81-af3eafc427de",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:df45218c754f3ea673ee",
+      "designation_as_registered": "ГОСТ 19040",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 19040-81"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:ef4e6d9fde1a74d4e432",
+      "designation_as_registered": "ГОСТ 19281",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 19281-2014"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 19281-2014",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/70f2c2d1-8390-4c37-840c-735e0654f3e2",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Редакция заменена."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/285c2ff3-99d2-4255-9ea6-6c9fb32c3c21",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Редакция 2025 действует с 01.12.2026."
+        },
+        {
+          "url": "https://protect.gost.ru/TrList/65",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Замена с 01.12.2026."
+        }
+      ],
+      "successor_candidate": "ГОСТ 19281-2025",
+      "effective_date": "2026-12-01",
+      "note": null
+    },
+    {
+      "document_id": "ext:44c6e3a32900f75d83ce",
+      "designation_as_registered": "ГОСТ 2.308",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2.308-2011"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4906569b27bf16552c58",
+      "designation_as_registered": "ГОСТ 20072",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 20072-74"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1e95091233cb82576606",
+      "designation_as_registered": "ГОСТ 21105",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 21105-87"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 21105-87",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/changesdetails/6330c16c-44e1-47f6-8cc3-8871f1c90e00",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Прекращение действия в РФ; указан ГОСТ Р 56512-2015."
+        }
+      ],
+      "successor_candidate": "ГОСТ Р 56512-2015",
+      "effective_date": "2016-06-01",
+      "note": null
+    },
+    {
+      "document_id": "ext:32e4cf7c331d5b4d8921",
+      "designation_as_registered": "ГОСТ 2246",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2246-70"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:0be1fb408d19ad1e97c2",
+      "designation_as_registered": "ГОСТ 22727",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 22727-88"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:52567566df0595278d69",
+      "designation_as_registered": "ГОСТ 2284",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2284-79"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4bbaf014a51ef523b092",
+      "designation_as_registered": "ГОСТ 23949",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 23949-80"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:569f983ec3353ff8b836",
+      "designation_as_registered": "ГОСТ 24297",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 24297-2013"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1a903ab5a0a69141e79b",
+      "designation_as_registered": "ГОСТ 24507",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 24507-80"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:8257052c5d6eeec30989",
+      "designation_as_registered": "ГОСТ 2590",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2590-2006"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:d70292e567fc5c939140",
+      "designation_as_registered": "ГОСТ 2601",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2601-84"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:7887b49866884fc4c870",
+      "designation_as_registered": "ГОСТ 26828",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 26828-86"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:a48bd72448586d057d15",
+      "designation_as_registered": "ГОСТ 2789",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 2789-73"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:de53aaba7e9915c0e72f",
+      "designation_as_registered": "ГОСТ 28269",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 28269-89"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:90a0f130f6d20649c1b7",
+      "designation_as_registered": "ГОСТ 28702",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 28702-90"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:3d281db660bf1811acf5",
+      "designation_as_registered": "ГОСТ 3619",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 3619-89"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:713a75d874e248f3f478",
+      "designation_as_registered": "ГОСТ 3728",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 3728-78"
+      ],
+      "occurrence_count": 5,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1eb28e26a639618e2949",
+      "designation_as_registered": "ГОСТ 3845",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 3845-75"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:ed6cf730436e32f808fe",
+      "designation_as_registered": "ГОСТ 427",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 427-75"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:fb987a64513d96be3cd4",
+      "designation_as_registered": "ГОСТ 4543",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 4543-71"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:117162421770ff742d40",
+      "designation_as_registered": "ГОСТ 5264",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 5264-80"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2f6eb8445e479bf0b531",
+      "designation_as_registered": "ГОСТ 5520",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 5520-79"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:03d082ff1cca048bd87d",
+      "designation_as_registered": "ГОСТ 5639",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 5639-82"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b72b572d6fdd2627172e",
+      "designation_as_registered": "ГОСТ 6032",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 6032-2003"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:c2b28ef1e5be7fcae6da",
+      "designation_as_registered": "ГОСТ 6533",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 6533-78"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6b266d17b473e147fffb",
+      "designation_as_registered": "ГОСТ 6996",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 6996-66"
+      ],
+      "occurrence_count": 7,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:cca43eeeaa6c6df45a48",
+      "designation_as_registered": "ГОСТ 7417",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 7417-75"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:60eca62f8ad03db17433",
+      "designation_as_registered": "ГОСТ 7512",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 7512-82"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 7512-82",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/6b53e614-f5be-456e-969c-58858aa078ab",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:64f8ccf6f9d7ffad6627",
+      "designation_as_registered": "ГОСТ 7564",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 7564-97"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b6926883974a7c987831",
+      "designation_as_registered": "ГОСТ 8479",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 8479-70"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:dd64e59a6e05269410ba",
+      "designation_as_registered": "ГОСТ 8694",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 8694-75"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1c984780ceba8ef2903c",
+      "designation_as_registered": "ГОСТ 8695",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 8695-75"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:ecfa2eb281265db49a2c",
+      "designation_as_registered": "ГОСТ 8731",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 8731-74"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:462f2d998ae4550ff099",
+      "designation_as_registered": "ГОСТ 8733",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 8733-74"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:ef35fc82d798f29a31ef",
+      "designation_as_registered": "ГОСТ 9.014",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9.014-78"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:0b6258b1dbf79d61c104",
+      "designation_as_registered": "ГОСТ 9.032",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9.032-74"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:5ab064001d67cd00f7dc",
+      "designation_as_registered": "ГОСТ 9.104",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9.104-79"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:9893efc8e68fa687b017",
+      "designation_as_registered": "ГОСТ 9012",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9012-59"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:c1d841cb2bd866b66fb1",
+      "designation_as_registered": "ГОСТ 9087",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9087-81"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2401d8fd459d0c997675",
+      "designation_as_registered": "ГОСТ 9454",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9454-78"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:3e05e261f53b303bcb7d",
+      "designation_as_registered": "ГОСТ 9466",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9466-75"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:79e8417064865cabf262",
+      "designation_as_registered": "ГОСТ 9467",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9467-75"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:51513e361fc5ae09f6c1",
+      "designation_as_registered": "ГОСТ 9651",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ 9651-84"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f9fd3a495b3ee53fa0e1",
+      "designation_as_registered": "ГОСТ Р 52222",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ Р 52222-2004"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:e3397c7f060e2f587478",
+      "designation_as_registered": "ГОСТ Р 52630",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ Р 52630-2012"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2f51a7d0025e818fe51f",
+      "designation_as_registered": "ГОСТ Р 55614",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ Р 55614-2013"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b4b33b80b1927bd94e7a",
+      "designation_as_registered": "ГОСТ Р 55682",
+      "kind": "standard_series",
+      "explicit_editions_as_cited": [
+        "ГОСТ Р 55682-2013"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:992b652ba14aa0516360",
+      "designation_as_registered": "ГОСТ Р 55682.2",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.2-2017",
+      "edition_match": "undated_reference_candidate",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/4254d62c-4dc1-44b5-a0c0-35fd018365ee",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1cfdaa68d4d8f20bb475",
+      "designation_as_registered": "ГОСТ Р 55682.5",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 6,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.5-2017",
+      "edition_match": "undated_reference_candidate",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/a60db5c2-4899-4d9d-ab52-9d575a903aeb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:8ad1b8af2983f84da4f8",
+      "designation_as_registered": "ГОСТ Р 55682.6",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.6-2017",
+      "edition_match": "undated_reference_candidate",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/3ca9f5e4-92d5-4e66-91d5-cb9226ff79b7",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:cf6305ea3a7359511207",
+      "designation_as_registered": "ГОСТ Р 55724",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ГОСТ Р 55724-2013"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55724-2013",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/d4c8b755-b7f3-491a-a410-e147940007bf",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Карточка Росстандарта: действует."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4695c19bab2f58c353c2",
+      "designation_as_registered": "И N 23 СД-80",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:96a04053835e9333ac45",
+      "designation_as_registered": "Извещение БВАИ.150-2014",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6c0e167a2ea40063bf7e",
+      "designation_as_registered": "Извещение БВАИ.184-2015",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:51123778d2d855887bdb",
+      "designation_as_registered": "Извещение БВАИ.В3-2011",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:510588383756b341c0ea",
+      "designation_as_registered": "ОСТ 108.004.101",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.004.101-80"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:19ed96e5e953600a716a",
+      "designation_as_registered": "ОСТ 108.004.109",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.004.109-80"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:3c7792cb8b78e960941e",
+      "designation_as_registered": "ОСТ 108.004.110",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.004.110-87"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:e11e9429bc8344888c22",
+      "designation_as_registered": "ОСТ 108.030.113",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.030.113-87"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:87c10460a2bb69909ec7",
+      "designation_as_registered": "ОСТ 108.030.133",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.030.133-84"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:ae30bd030a1c05b63c74",
+      "designation_as_registered": "ОСТ 108.030.40",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.030.40-79"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:57c1c95307c7c08d1770",
+      "designation_as_registered": "ОСТ 108.885.01",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.885.01-96"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:8f9c8c15785302005104",
+      "designation_as_registered": "ОСТ 108.958.03",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 108.958.03-96"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6f28c4abd994a387664c",
+      "designation_as_registered": "ОСТ 24.948.02",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ОСТ 24.948.02-99"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4d3ac899fe390b2cb5c8",
+      "designation_as_registered": "ПБ 03-273",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ПБ 03-273-99"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:4b5d401821a00892b6d4",
+      "designation_as_registered": "ПБ 10-574",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:812d5b7cf3b6485fad43",
+      "designation_as_registered": "ПНАЭ Г-7-015",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ПНАЭ Г-7-015-89"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1d65a3f7f78073548298",
+      "designation_as_registered": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2bca4377d2c9e04f1e56",
+      "designation_as_registered": "Правила технической эксплуатации электроустановок потребителей",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://docs.cntd.ru/document/351621634",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-28",
+          "finding": "Приказ № 811 от 12.08.2022 признает утратившим силу приказ от 13.01.2003 № 6; 22.01.2003 — дата регистрации."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": "Сверить оригинал и официальный акт; не переносить статус на неидентифицированное вхождение."
+    },
+    {
+      "document_id": "ext:934fe2cdcb4c27973522",
+      "designation_as_registered": "Приказ Минэнерго России от 22.01.03 N 6",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://docs.cntd.ru/document/351621634",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-28",
+          "finding": "Приказ № 811 от 12.08.2022 признает утратившим силу приказ от 13.01.2003 № 6; 22.01.2003 — дата регистрации."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": "Сверить оригинал и официальный акт; не переносить статус на неидентифицированное вхождение."
+    },
+    {
+      "document_id": "ext:ba80a503f4fdd7178614",
+      "designation_as_registered": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:d9c39c2a6970477acba0",
+      "designation_as_registered": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:8d471f9d44872c6fa518",
+      "designation_as_registered": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b4fe5010bb82739694f0",
+      "designation_as_registered": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "kind": "provenance_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f5f7c0c8489619c6b369",
+      "designation_as_registered": "РД 03-606",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 03-606-03"
+      ],
+      "occurrence_count": 16,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1d7bde676f115b9d503d",
+      "designation_as_registered": "РД 03-615",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 03-615-03"
+      ],
+      "occurrence_count": 7,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f606b701015bcd2e93a7",
+      "designation_as_registered": "РД 10-249",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 10-249-98"
+      ],
+      "occurrence_count": 7,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:38974e41985607a0a693",
+      "designation_as_registered": "РД 10-577",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 10-577-03"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2202b93d3ecd444731f2",
+      "designation_as_registered": "РД 13-03",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 13-03-2006"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:a207697148d2c13f905b",
+      "designation_as_registered": "РД 13-05",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 13-05-2006"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:762a84e95dc013464024",
+      "designation_as_registered": "РД 13-06",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 13-06-2006"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:38dd06be8202bdb39e52",
+      "designation_as_registered": "РД 153-34.1-003",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 153-34.1-003-01"
+      ],
+      "occurrence_count": 3,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:24f7580d8beebd193fcd",
+      "designation_as_registered": "РД 153-34.1-17.461",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 153-34.1-17.461-00"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:b581a38654cb3bceb4bb",
+      "designation_as_registered": "РД 24.031.22",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 24.031.22-90"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:48d0d0b942dc55dec021",
+      "designation_as_registered": "РД 24.031.23",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 24.031.23-90"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6d6dd89776ea4807bf86",
+      "designation_as_registered": "РД 24.982.101",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 24.982.101-89"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:fa0b52c4fdb697f4ebe4",
+      "designation_as_registered": "РД 2730.940.102",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 2730.940.102-92"
+      ],
+      "occurrence_count": 7,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:6b872a34feb8e921611d",
+      "designation_as_registered": "РД 2730.940.103",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 2730.940.103-92"
+      ],
+      "occurrence_count": 12,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:359bae9af725189df038",
+      "designation_as_registered": "РД 34 10.122",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 34 10.122-94"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:fbf961168236b4627da9",
+      "designation_as_registered": "РД 34.17.302",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РД 34.17.302-97"
+      ],
+      "occurrence_count": 7,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f48caadb26797c3fca9f",
+      "designation_as_registered": "РТМ 108.004.56",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "РТМ 108.004.56-80"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:5c92cc3b7f0a920c7b56",
+      "designation_as_registered": "СДОС-01",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СДОС-01-2008"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:eb359572ab6a2367be29",
+      "designation_as_registered": "СТО ЦКТИ 10.003",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СТО ЦКТИ 10.003-2007"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 10.003-2007",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.snti.ru/snips_sto-ckti.htm",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-28",
+          "finding": "Каталог Службы НТИ перечисляет СТО 10.002 с изм. 1–5 и СТО 10.003 с изм. 5 2024 года."
+        },
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "source_type": "issuer_catalog_portal",
+          "checked_on": "2026-12-28",
+          "finding": "Держатель публикует перечни, актуализированные 04.05.2026; PDF перечней не удалось загрузить."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": "Изменение 5 за 2024 год по вторичному каталогу. Официальное содержание и статус ожидают проверки."
+    },
+    {
+      "document_id": "ext:c4de41399e71affec4a8",
+      "designation_as_registered": "СТО ЦКТИ 462.01",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СТО ЦКТИ 462.01-2009"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:c02ded16fe6d934acb11",
+      "designation_as_registered": "СТО ЦКТИ 462.05",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СТО ЦКТИ 462.05-2009"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:11a2ed79167961de26d4",
+      "designation_as_registered": "СТО ЦКТИ 504.01",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СТО ЦКТИ 504.01-2009"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:335e92ef7422cc5169ed",
+      "designation_as_registered": "СТО ЦКТИ 504.02",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "СТО ЦКТИ 504.02-2009"
+      ],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:64aa8fb8fc90682835a0",
+      "designation_as_registered": "ТР ТС 032/2013",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ТР ТС 032/2013",
+      "edition_match": "exact_identifier",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/tr/details/7c0ea352-d399-4611-a13c-b80bbaeb5e32",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "ТР действует."
+        },
+        {
+          "url": "https://docs.eaeunion.org/documents/386/5852/",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "Решение № 49 вступило в силу 21.11.2021."
+        },
+        {
+          "url": "https://protect.gost.ru/tr/changesdetails/3d3baf9d-5d5f-430b-ba43-d60e0bca1d2f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-28",
+          "finding": "В реестре отражено решение №137 от 24.11.2023."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": "Полная консолидированная редакция ещё не сверена."
+    },
+    {
+      "document_id": "ext:7205c5c1474052e249be",
+      "designation_as_registered": "ТУ 108-970",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 108-970-90"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:798cc0bf399d7b3e59a4",
+      "designation_as_registered": "ТУ 1301-039-00212179",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 1301-039-00212179-2010"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:9deb28be86446362c0f4",
+      "designation_as_registered": "ТУ 1310-030-00212179",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 1310-030-00212179-2007"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:f80b54e9ad2916b4c06c",
+      "designation_as_registered": "ТУ 14-1-1529",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:782b9b64b4b52a7a7444",
+      "designation_as_registered": "ТУ 14-14-1059",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 14-14-1059-80"
+      ],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "designation_as_registered": "ТУ 14-3-190",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 14-3-190-2004"
+      ],
+      "occurrence_count": 4,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:cae6208c64e5ccefd2d8",
+      "designation_as_registered": "ТУ 14-3Р-55",
+      "kind": "unresolved_designation",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 2,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:1ca475d67c2c90f5f725",
+      "designation_as_registered": "ТУ 14-ЗР-55",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [
+        "ТУ 14-ЗР-55-2001"
+      ],
+      "occurrence_count": 20,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:2be699705dea4be4a9b1",
+      "designation_as_registered": "Технические условия погрузки и крепления грузов",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 1,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "pending",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "not_assessed",
+      "evidence": [],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": null
+    },
+    {
+      "document_id": "ext:9a0fb0f556eb1276a805",
+      "designation_as_registered": "ФНП",
+      "kind": "normative_document",
+      "explicit_editions_as_cited": [],
+      "occurrence_count": 6,
+      "applicability_to_source_requirements": "not_assessed",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_373204/",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-28",
+          "finding": "В карточке приказа №536 от 15.12.2020 срок ограничен 01.01.2027."
+        }
+      ],
+      "successor_candidate": null,
+      "effective_date": null,
+      "note": "ФНП в исходном СТО не идентифицированы номером. Проверить редакцию после 01.01.2027 отдельно."
+    }
+  ]
+}
