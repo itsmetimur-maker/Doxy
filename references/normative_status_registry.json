@@ -1,9 +1,9 @@
 {
   "schema": "ntd.normative_status_registry.v1",
-  "checked_on": "2026-12-28",
-  "base_commit": "4df0c9654decb1736b949fd12634699ca7b81e24",
+  "checked_on": "2026-12-29",
+  "base_commit": "1fded868a0fff68f251d60d290729b68838464d1",
   "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
-  "scope": "stage9_2_issuer_catalog_review",
+  "scope": "stage9_3_gost_status_review_and_stage9_4_amendment_transcription",
   "historical_references_unchanged": true,
   "primary": {
     "document_id": "doc:sto-ckti-10-002-2007",
@@ -73,7 +73,7 @@
       }
     ],
     "applicability_to_source_requirements": "not_assessed",
-    "note": "В перечне 2024 и перечне 2026 указаны изменения 1–6. Загруженная редакция 1–5 не является полной относительно перечня. Дата, приказ и содержание изменения 6 не установлены; не удостоверять применимость.",
+    "note": "Изменение 6 получено и визуально сверено, отдельный слой не объединён с исходной редакцией 1–5. Применимость не удостоверена.",
     "catalog_status": "listed_by_issuer",
     "edition_gap": {
       "source_changes": [
@@ -96,15 +96,20 @@
       ],
       "first_confirmed_catalog_as_of": "2024-03-05",
       "latest_catalog_as_of": "2026-05-04",
-      "change_text_loaded": false,
-      "change_effective_date": null,
-      "change_approval_order": null,
-      "impact_assessment": "blocked_pending_change_text"
+      "change_text_loaded": true,
+      "change_effective_date": "2024-03-01",
+      "change_approval_order": {
+        "number": "77",
+        "date": "2024-02-26"
+      },
+      "impact_assessment": "transcribed_overlay_pending_integration",
+      "amendment_overlay": "references/amendment_06.json",
+      "amendment_source_sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2"
     }
   },
   "counts": {
-    "pending": 113,
-    "official_evidence": 21,
+    "pending": 50,
+    "official_evidence": 84,
     "secondary_evidence": 3
   },
   "documents": [
@@ -231,14 +236,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 10006-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/625443e8-1d37-42cc-a22b-a84846bcaea0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 10006-80: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:bc788bcb76e77b785e61",
@@ -249,14 +261,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 10157-79",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/f97f28e7-a6d3-4f49-8fea-91ac235b3b1d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 10157-79: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/f97f28e7-a6d3-4f49-8fea-91ac235b3b1d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 10157-2016."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/c7725e9f-8a28-4b90-afbf-2c18b1521e39",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 10157-2016: действует, дата введения 01.07.2017."
+        }
+      ],
+      "successor_candidate": "ГОСТ 10157-2016",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 10157-2016",
+        "status": "active",
+        "introduced_on": "2017-07-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/c7725e9f-8a28-4b90-afbf-2c18b1521e39"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0062",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0224",
+          "page": 17,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0255",
+          "page": 60,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:4824bc079606cf6809a0",
@@ -267,14 +328,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 10243-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/e3d9ce4f-ae59-49b1-a2aa-851ee2cb4364",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 10243-75: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:99e038783cdc238e1ca4",
@@ -310,14 +378,21 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 1051-73",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/afd62dbb-55e4-45b6-9494-6334b824273c",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1051-73: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:5b70f6eebef79f528ccb",
@@ -328,14 +403,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.2.003-91",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/0b1cd0fa-6ac4-4afe-933d-14d618d95bd1",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.2.003-91: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:03caa1d5237c0edbb887",
@@ -346,14 +428,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 12.3.002-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/17fb94e3-91e2-43c1-b273-b5ce6651edfa",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.002-75: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/17fb94e3-91e2-43c1-b273-b5ce6651edfa",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 12.3.002-2014."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/68c5beae-badf-483c-87d4-208d6e9b8544",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.002-2014: действует, дата введения 01.07.2016."
+        }
+      ],
+      "successor_candidate": "ГОСТ 12.3.002-2014",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 12.3.002-2014",
+        "status": "active",
+        "introduced_on": "2016-07-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/68c5beae-badf-483c-87d4-208d6e9b8544"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0021",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0341",
+          "page": 100,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:f8d21369652d91ef0dea",
@@ -364,14 +488,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.003-86",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/c3c26996-7106-4f0b-a26e-f87ae173290b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.003-86: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/c3c26996-7106-4f0b-a26e-f87ae173290b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:3b7b66ac07958febeece",
@@ -382,14 +519,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.004-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/05b571d2-1761-4148-b2be-a12936d01873",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.004-75: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/05b571d2-1761-4148-b2be-a12936d01873",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:c6c3c287cd48cdb007e7",
@@ -400,14 +550,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.005-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/6e031e48-acf8-46e6-8a0b-2c9676add76d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.005-75: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:6fe58358e2b235cc9410",
@@ -418,14 +575,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.009-76",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/568b34b0-8eab-4df3-a516-a558d066c233",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.009-76: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:8c37592afb2d525047fd",
@@ -436,14 +600,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.010-82",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/c1169a22-c0c5-40b8-89f2-3630f7a9e192",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12.3.010-82: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/c1169a22-c0c5-40b8-89f2-3630f7a9e192",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:f67bc94cd333e90d151f",
@@ -454,14 +631,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12344-2003",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/11c306d0-8b3f-47bd-bca0-50cfe597efca",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 12344-2003: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:a57dc1f55e32269cfd9f",
@@ -472,14 +656,27 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 14019-2003",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/c6584762-274a-4458-b069-a59d5fbc1d6b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 14019-2003: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/c6584762-274a-4458-b069-a59d5fbc1d6b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:900981ee15786327bd56",
@@ -513,14 +710,62 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 1497-84",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/0b6b3810-7a90-4a7e-ac7d-50c96d1eadcb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1497-84: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/0b6b3810-7a90-4a7e-ac7d-50c96d1eadcb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Статус старой редакции: заменён."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/97f88333-117c-46a9-b7e3-f08871aa8829",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1497-2023: действует, дата введения 01.07.2024."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/97f88333-117c-46a9-b7e3-f08871aa8829",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1497-2023 указывает ГОСТ 1497-84 в графе заменяемого документа."
+        }
+      ],
+      "successor_candidate": "ГОСТ 1497-2023",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 1497-2023",
+        "status": "active",
+        "introduced_on": "2024-07-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/97f88333-117c-46a9-b7e3-f08871aa8829"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0030",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0298",
+          "page": 77,
+          "source_object_id": "STO-CKTI-10.002-2007-T20_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:6e3f8cdbb3a3ad8a2191",
@@ -531,14 +776,21 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 15150-69",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/711fda4f-2b42-4cf9-8892-a42db255d1cb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 15150-69: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:25eadbcffacba5f76977",
@@ -549,14 +801,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 17410-78",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/43e715d2-f897-42e1-b250-2d3f4064cc09",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 17410-78: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/43e715d2-f897-42e1-b250-2d3f4064cc09",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 17410-2022."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/571d37c4-ee62-42e8-bfbd-dae9b7faf7da",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 17410-2022: действует, дата введения 01.08.2022."
+        }
+      ],
+      "successor_candidate": "ГОСТ 17410-2022",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 17410-2022",
+        "status": "active",
+        "introduced_on": "2022-08-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/571d37c4-ee62-42e8-bfbd-dae9b7faf7da"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0067",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0211",
+          "page": 17,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0324",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:7ebbfe984efb0d76e820",
@@ -567,14 +868,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 1778-70",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/a932c5be-f1fc-4e91-af31-9cb647ab74d0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1778-70: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/a932c5be-f1fc-4e91-af31-9cb647ab74d0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 1778-2022."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/cd23deac-4cac-44d0-a39b-5dfd39dae12f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 1778-2022: действует, дата введения 01.06.2023."
+        }
+      ],
+      "successor_candidate": "ГОСТ 1778-2022",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 1778-2022",
+        "status": "active",
+        "introduced_on": "2023-06-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/cd23deac-4cac-44d0-a39b-5dfd39dae12f"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0031",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0187",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0206",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:4a8601e9db5d783720a5",
@@ -610,14 +960,27 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 19040-81",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/7138fa62-2d8e-4304-86e6-33b7ef248bed",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 19040-81: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/7138fa62-2d8e-4304-86e6-33b7ef248bed",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:ef4e6d9fde1a74d4e432",
@@ -665,14 +1028,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 2.308-2011",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/74a9a2cc-1ea0-4750-8acc-5f860dd72347",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2.308-2011: Утратил силу в РФ."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/74a9a2cc-1ea0-4750-8acc-5f860dd72347",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «На территории РФ пользоваться»: ГОСТ Р 2.308-2023."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/41ac4e79-c383-42de-bae3-88f76054b981",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ Р 2.308-2023: действует, дата введения 01.03.2024."
+        }
+      ],
+      "successor_candidate": "ГОСТ Р 2.308-2023",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ Р 2.308-2023",
+        "status": "active",
+        "introduced_on": "2024-03-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/41ac4e79-c383-42de-bae3-88f76054b981"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0016",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0125",
+          "page": 8,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:4906569b27bf16552c58",
@@ -683,14 +1088,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 20072-74",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/63cbd0b8-a906-41d3-976c-2ad849415d99",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 20072-74: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/63cbd0b8-a906-41d3-976c-2ad849415d99",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:1e95091233cb82576606",
@@ -726,14 +1144,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2246-70",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/c891b70b-6176-42ab-a2f7-43b83a994b51",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2246-70: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:0be1fb408d19ad1e97c2",
@@ -744,14 +1169,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 22727-88",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/3c15d940-d540-4a1e-b1fa-bc81b601505b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 22727-88: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:52567566df0595278d69",
@@ -762,14 +1194,21 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2284-79",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/5228d8aa-1bc0-4618-af00-8071e31e9902",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2284-79: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:4bbaf014a51ef523b092",
@@ -780,14 +1219,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 23949-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/59393d61-a915-46fa-9ef5-7f1a370d3bea",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 23949-80: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/59393d61-a915-46fa-9ef5-7f1a370d3bea",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:569f983ec3353ff8b836",
@@ -798,14 +1250,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 24297-2013",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/21042746-61e8-44c1-b84a-6e15219b011f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 24297-2013: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:1a903ab5a0a69141e79b",
@@ -816,14 +1275,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 24507-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/82b482c6-60cd-4a6d-9bf7-83da569aef1f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 24507-80: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/82b482c6-60cd-4a6d-9bf7-83da569aef1f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:8257052c5d6eeec30989",
@@ -834,14 +1306,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2590-2006",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/7fd65c10-9efc-4274-bc97-09b7100dd766",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2590-2006: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/7fd65c10-9efc-4274-bc97-09b7100dd766",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:d70292e567fc5c939140",
@@ -852,14 +1337,36 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 2601-84",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/8d3c6081-52a9-403c-9834-bf6d78f8006e",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2601-84: Утратил силу в РФ."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8d3c6081-52a9-403c-9834-bf6d78f8006e",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «На территории РФ пользоваться»: ГОСТ Р ИСО 857-1-2009; ГОСТ Р ИСО 17659-2009; ГОСТ Р 58904-2020."
+        }
+      ],
+      "successor_candidate": "ГОСТ Р ИСО 857-1-2009; ГОСТ Р ИСО 17659-2009; ГОСТ Р 58904-2020",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически. Карточка содержит несколько документов для применения в РФ и сведения о частичной отмене. Их статусы и соответствие отдельным терминам не проверены.",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0035",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:7887b49866884fc4c870",
@@ -870,14 +1377,27 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 26828-86",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/daa6f7a0-61e2-4668-bf4f-c646a68235dd",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 26828-86: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/daa6f7a0-61e2-4668-bf4f-c646a68235dd",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:a48bd72448586d057d15",
@@ -888,14 +1408,21 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2789-73",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/ed6d3681-23f6-4f32-94c9-22ae46bdc936",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 2789-73: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:de53aaba7e9915c0e72f",
@@ -906,14 +1433,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 28269-89",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/e343d276-394c-4f29-b39b-eab4b9ea11db",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 28269-89: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/e343d276-394c-4f29-b39b-eab4b9ea11db",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:90a0f130f6d20649c1b7",
@@ -924,14 +1464,49 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 28702-90",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/97fe43d3-352b-4349-9d34-9de5f331b3e7",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 28702-90: Утратил силу в РФ."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/97fe43d3-352b-4349-9d34-9de5f331b3e7",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «На территории РФ пользоваться»: ГОСТ Р 55614-2013."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/4bed0e46-0ec8-4b2a-ba59-f4d9b8d15d8b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ Р 55614-2013: действует, дата введения 01.07.2015."
+        }
+      ],
+      "successor_candidate": "ГОСТ Р 55614-2013",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ Р 55614-2013",
+        "status": "active",
+        "introduced_on": "2015-07-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/4bed0e46-0ec8-4b2a-ba59-f4d9b8d15d8b"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0079",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:3d281db660bf1811acf5",
@@ -942,14 +1517,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 3619-89",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/8c2dacfa-ebd6-4df0-b0c9-d6e41d6eeeb0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 3619-89: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8c2dacfa-ebd6-4df0-b0c9-d6e41d6eeeb0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:713a75d874e248f3f478",
@@ -960,14 +1548,77 @@
       ],
       "occurrence_count": 5,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 3728-78",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/cf436dc5-6d06-4a01-8b1f-2499e60cd8a4",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 3728-78: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/cf436dc5-6d06-4a01-8b1f-2499e60cd8a4",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 3728-2026."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/a595d586-dd7a-4b84-8f54-0c19063b0395",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 3728-2026: действует, дата введения 01.09.2026."
+        }
+      ],
+      "successor_candidate": "ГОСТ 3728-2026",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 3728-2026",
+        "status": "active",
+        "introduced_on": "2026-09-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/a595d586-dd7a-4b84-8f54-0c19063b0395"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0038",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0162",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0178",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0201",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0300",
+          "page": 77,
+          "source_object_id": "STO-CKTI-10.002-2007-T20_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:1eb28e26a639618e2949",
@@ -978,14 +1629,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 3845-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/520ff289-4f81-4003-9728-c8b76f2f74ed",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 3845-75: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/520ff289-4f81-4003-9728-c8b76f2f74ed",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 3845-2017."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/e53a0c75-631a-40c9-b51f-71149c9543e6",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 3845-2017: действует, дата введения 01.09.2017."
+        }
+      ],
+      "successor_candidate": "ГОСТ 3845-2017",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 3845-2017",
+        "status": "active",
+        "introduced_on": "2017-09-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/e53a0c75-631a-40c9-b51f-71149c9543e6"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0039",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0184",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0212",
+          "page": 17,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:ed6cf730436e32f808fe",
@@ -996,14 +1696,27 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 427-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/e082c2ff-86f7-4b18-afc7-f910ce497112",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 427-75: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/e082c2ff-86f7-4b18-afc7-f910ce497112",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:fb987a64513d96be3cd4",
@@ -1014,14 +1727,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 4543-71",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/0e86e20a-998e-446d-b23a-dbf5bcd8c0fb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 4543-71: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/0e86e20a-998e-446d-b23a-dbf5bcd8c0fb",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 4543-2016."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/c92d1dfe-647b-4048-9f69-400b4bf98888",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 4543-2016: действует, дата введения 01.10.2017."
+        }
+      ],
+      "successor_candidate": "ГОСТ 4543-2016",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически. Имеется частичная замена: ГОСТ 1050-2013 в части стали марок 15Г, 20Г, 25Г, 30Г, 35Г, 40Г, 45Г, 50Г, 10Г2, 30Г2, 35Г2, 40Г2, 45Г2, 50Г2.",
+      "successor_registry": {
+        "designation": "ГОСТ 4543-2016",
+        "status": "active",
+        "introduced_on": "2017-10-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/c92d1dfe-647b-4048-9f69-400b4bf98888"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0040",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0150",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:117162421770ff742d40",
@@ -1032,14 +1787,21 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 5264-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/a9790f59-b8a8-4555-946a-6f1906a2c9c5",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 5264-80: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:2f6eb8445e479bf0b531",
@@ -1050,14 +1812,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 5520-79",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/fe73e9e4-2c28-4a3b-97df-54aaffd7e970",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 5520-79: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/fe73e9e4-2c28-4a3b-97df-54aaffd7e970",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 5520-2017."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8ee68d19-3918-4747-b826-8008dccae5a0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 5520-2017: действует, дата введения 01.10.2018."
+        }
+      ],
+      "successor_candidate": "ГОСТ 5520-2017",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически. Карточка указывает временное восстановление для объектов использования атомной энергии в 2019–2020 гг.; специальная применимость отдельно не оценена.",
+      "successor_registry": {
+        "designation": "ГОСТ 5520-2017",
+        "status": "active",
+        "introduced_on": "2018-10-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/8ee68d19-3918-4747-b826-8008dccae5a0"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0042",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0149",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:03d082ff1cca048bd87d",
@@ -1068,14 +1872,27 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 5639-82",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/d27dec82-d5f1-4831-97ff-aed62a4b4b9f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 5639-82: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/d27dec82-d5f1-4831-97ff-aed62a4b4b9f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:b72b572d6fdd2627172e",
@@ -1086,14 +1903,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 6032-2003",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/132bd51d-02ab-413c-8709-e19e8cd79ad8",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 6032-2003: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/132bd51d-02ab-413c-8709-e19e8cd79ad8",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 6032-2017."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/5e9d2b3d-5aa2-49a4-9470-bc8d43c6d30a",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 6032-2017: действует, дата введения 01.08.2018."
+        }
+      ],
+      "successor_candidate": "ГОСТ 6032-2017",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 6032-2017",
+        "status": "active",
+        "introduced_on": "2018-08-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/5e9d2b3d-5aa2-49a4-9470-bc8d43c6d30a"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0044",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0296",
+          "page": 77,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:c2b28ef1e5be7fcae6da",
@@ -1104,14 +1963,27 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 6533-78",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/d98b3f00-e552-42d4-a2e3-56899a0a9851",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 6533-78: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/d98b3f00-e552-42d4-a2e3-56899a0a9851",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:6b266d17b473e147fffb",
@@ -1122,14 +1994,21 @@
       ],
       "occurrence_count": 7,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 6996-66",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/0ac4c359-71fa-4a97-ac0f-b05c6cca8dc4",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 6996-66: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:cca43eeeaa6c6df45a48",
@@ -1140,14 +2019,27 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 7417-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/8682546f-261f-4f3d-9676-643edea50c79",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 7417-75: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8682546f-261f-4f3d-9676-643edea50c79",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:60eca62f8ad03db17433",
@@ -1183,14 +2075,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 7564-97",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/1969773a-6d21-4c08-92ed-b5d509efe0a0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 7564-97: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/1969773a-6d21-4c08-92ed-b5d509efe0a0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 7564-2026."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/f273830b-3ab5-47a4-8e76-4672f2f7cdb8",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 7564-2026: действует, дата введения 01.12.2026."
+        }
+      ],
+      "successor_candidate": "ГОСТ 7564-2026",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 7564-2026",
+        "status": "active",
+        "introduced_on": "2026-12-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/f273830b-3ab5-47a4-8e76-4672f2f7cdb8"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0049",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0288",
+          "page": 75,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:b6926883974a7c987831",
@@ -1201,14 +2135,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 8479-70",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/75c9ed1d-c72b-4569-aba1-801de47d8c94",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8479-70: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:dd64e59a6e05269410ba",
@@ -1219,14 +2160,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8694-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/ddd3995c-6f28-40fd-9e77-0db1f408541d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8694-75: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/ddd3995c-6f28-40fd-9e77-0db1f408541d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 8694-2022."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/59974c49-1864-4e6f-8567-0c248046a9c2",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8694-2022: действует, дата введения 01.01.2023."
+        }
+      ],
+      "successor_candidate": "ГОСТ 8694-2022",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 8694-2022",
+        "status": "active",
+        "introduced_on": "2023-01-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/59974c49-1864-4e6f-8567-0c248046a9c2"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0051",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0161",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0200",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:1c984780ceba8ef2903c",
@@ -1237,14 +2227,70 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8695-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/3ce569b5-457a-446b-9582-62cb22329675",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8695-75: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/3ce569b5-457a-446b-9582-62cb22329675",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 8695-2022."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/82e86e7b-120f-41f1-8c68-625416851d0d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8695-2022: действует, дата введения 01.02.2023."
+        }
+      ],
+      "successor_candidate": "ГОСТ 8695-2022",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 8695-2022",
+        "status": "active",
+        "introduced_on": "2023-02-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/82e86e7b-120f-41f1-8c68-625416851d0d"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0052",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0160",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0177",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0199",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:ecfa2eb281265db49a2c",
@@ -1255,14 +2301,63 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8731-74",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/8ee99dc5-32e5-4d75-b0a8-74194026a796",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8731-74: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8ee99dc5-32e5-4d75-b0a8-74194026a796",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 8731-2025."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/4ad6b757-7237-4240-a9b0-f83d93805861",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8731-2025: действует, дата введения 01.03.2026."
+        }
+      ],
+      "successor_candidate": "ГОСТ 8731-2025",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 8731-2025",
+        "status": "active",
+        "introduced_on": "2026-03-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/4ad6b757-7237-4240-a9b0-f83d93805861"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0053",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0190",
+          "page": 16,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0226",
+          "page": 25,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:462f2d998ae4550ff099",
@@ -1273,14 +2368,21 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 8733-74",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/41034f9f-e0ba-4bea-86a4-db3b56c5f475",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 8733-74: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:ef35fc82d798f29a31ef",
@@ -1291,14 +2393,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9.014-78",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/ba77550b-e511-4940-ba44-dab4e118c218",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9.014-78: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:0b6258b1dbf79d61c104",
@@ -1309,14 +2418,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9.032-74",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/2432c5c4-dc5c-4ffa-b9be-8310e6693526",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9.032-74: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/2432c5c4-dc5c-4ffa-b9be-8310e6693526",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 35094-2024."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/b46c36c3-6ff2-4484-b32f-819894115b37",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 35094-2024: действует, дата введения 01.02.2025."
+        }
+      ],
+      "successor_candidate": "ГОСТ 35094-2024",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 35094-2024",
+        "status": "active",
+        "introduced_on": "2025-02-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/b46c36c3-6ff2-4484-b32f-819894115b37"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0018",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0354",
+          "page": 101,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:5ab064001d67cd00f7dc",
@@ -1327,14 +2478,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9.104-79",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/09ab8ecc-665c-4e7d-ae2b-bffe380faa56",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9.104-79: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/09ab8ecc-665c-4e7d-ae2b-bffe380faa56",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 9.104-2018."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/19d40e76-15af-4f2a-8808-c401eef2db7c",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9.104-2018: действует, дата введения 01.07.2019."
+        }
+      ],
+      "successor_candidate": "ГОСТ 9.104-2018",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 9.104-2018",
+        "status": "active",
+        "introduced_on": "2019-07-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/19d40e76-15af-4f2a-8808-c401eef2db7c"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0019",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0355",
+          "page": 101,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:9893efc8e68fa687b017",
@@ -1345,14 +2538,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9012-59",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/1595f8ac-05f9-4bc7-a2f0-90d4ff0d58ec",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9012-59: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:c1d841cb2bd866b66fb1",
@@ -1363,14 +2563,27 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9087-81",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/1769cd85-851c-43ae-812a-bb4a254e683b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9087-81: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/1769cd85-851c-43ae-812a-bb4a254e683b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:2401d8fd459d0c997675",
@@ -1381,14 +2594,70 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9454-78",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/2cdc560c-4418-4e12-bbf9-4cc0728e834f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9454-78: Заменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/2cdc560c-4418-4e12-bbf9-4cc0728e834f",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: ГОСТ 9454-2025."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/17e91956-e960-4fe3-97d9-cf0241d8279d",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9454-2025: действует, дата введения 01.05.2026."
+        }
+      ],
+      "successor_candidate": "ГОСТ 9454-2025",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 9454-2025",
+        "status": "active",
+        "introduced_on": "2026-05-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/17e91956-e960-4fe3-97d9-cf0241d8279d"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0057",
+          "page": 3,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0176",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0198",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0302",
+          "page": 77,
+          "source_object_id": "STO-CKTI-10.002-2007-T20_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:3e05e261f53b303bcb7d",
@@ -1399,14 +2668,21 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9466-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/1cd82ce8-f01b-4401-80c5-1782d7468830",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9466-75: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:79e8417064865cabf262",
@@ -1417,14 +2693,21 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9467-75",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/91df51b9-9649-4d97-a4b0-8887951334a6",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9467-75: Действует."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:51513e361fc5ae09f6c1",
@@ -1435,14 +2718,27 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9651-84",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/f5fdaddd-dc02-41e2-a549-70fa58d6dd80",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 9651-84: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/f5fdaddd-dc02-41e2-a549-70fa58d6dd80",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:f9fd3a495b3ee53fa0e1",
@@ -1453,14 +2749,27 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 52222-2004",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/127809cc-0f85-486f-b0f2-539c12c8ff3e",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ Р 52222-2004: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/127809cc-0f85-486f-b0f2-539c12c8ff3e",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:e3397c7f060e2f587478",
@@ -1471,14 +2780,56 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "cancelled",
+      "examined_edition": "ГОСТ Р 52630-2012",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/8dfb4590-2d8d-4bf0-8a12-f27b068cb2e1",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ Р 52630-2012: Отменен."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/8dfb4590-2d8d-4bf0-8a12-f27b068cb2e1",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «На территории РФ пользоваться»: ГОСТ 34347-2017."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/d23def37-813c-4d81-b6c7-261ffa4bd9b0",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ 34347-2017: действует, дата введения 01.08.2018."
+        }
+      ],
+      "successor_candidate": "ГОСТ 34347-2017",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически.",
+      "successor_registry": {
+        "designation": "ГОСТ 34347-2017",
+        "status": "active",
+        "introduced_on": "2018-08-01",
+        "checked_on": "2026-12-29",
+        "url": "https://protect.gost.ru/gost/details/d23def37-813c-4d81-b6c7-261ffa4bd9b0"
+      },
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0081",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0293",
+          "page": 76,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:2f51a7d0025e818fe51f",
@@ -1489,14 +2840,27 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55614-2013",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/4bed0e46-0ec8-4b2a-ba59-f4d9b8d15d8b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Карточка ГОСТ Р 55614-2013: Действует."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/4bed0e46-0ec8-4b2a-ba59-f4d9b8d15d8b",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Поле «Обозначение заменяющего»: -."
+        }
+      ],
+      "successor_candidate": "-",
       "effective_date": null,
-      "note": null
+      "note": "Статус конкретной датированной редакции по карточке Росстандарта. Ссылки без года и применимость к требованиям источника не разрешаются автоматически."
     },
     {
       "document_id": "ext:b4b33b80b1927bd94e7a",
@@ -1507,14 +2871,33 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/4b59a110-ddab-4b4c-9511-30a7163d3abd",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Официальная карточка отдельной части ГОСТ Р 55682.2-2013."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/81a711d6-9649-4a95-bf06-68c5556cb286",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Официальная карточка отдельной части ГОСТ Р 55682.5-2013."
+        },
+        {
+          "url": "https://protect.gost.ru/gost/details/f8cb28ef-9d84-45b6-89f7-4951d07ff1a6",
+          "source_type": "official_registry",
+          "checked_on": "2026-12-29",
+          "finding": "Официальная карточка отдельной части ГОСТ Р 55682.6-2013."
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Обозначение относится к серии. Не установлена самостоятельная редакция с таким неполным номером. Официальные карточки частей 2, 5, 6 имеют отдельные обозначения; нельзя присвоить всей серии статус одной части."
     },
     {
       "document_id": "ext:992b652ba14aa0516360",
@@ -2906,8 +4289,102 @@
   ],
   "release_gate": {
     "state": "blocked",
-    "reason": "missing_amendment_6",
+    "reason": "amendment_6_not_integrated",
     "applies_to": "current_edition_claim",
     "historical_read_only_allowed": true
+  },
+  "stage9_3": {
+    "audited_ids": [
+      "ext:305c5dfa0a6495e73fac",
+      "ext:bc788bcb76e77b785e61",
+      "ext:4824bc079606cf6809a0",
+      "ext:2fdfbfe8099057fca782",
+      "ext:5b70f6eebef79f528ccb",
+      "ext:03caa1d5237c0edbb887",
+      "ext:f8d21369652d91ef0dea",
+      "ext:3b7b66ac07958febeece",
+      "ext:c6c3c287cd48cdb007e7",
+      "ext:6fe58358e2b235cc9410",
+      "ext:8c37592afb2d525047fd",
+      "ext:f67bc94cd333e90d151f",
+      "ext:a57dc1f55e32269cfd9f",
+      "ext:09227e056cfd2ef42ff3",
+      "ext:6e3f8cdbb3a3ad8a2191",
+      "ext:25eadbcffacba5f76977",
+      "ext:7ebbfe984efb0d76e820",
+      "ext:df45218c754f3ea673ee",
+      "ext:44c6e3a32900f75d83ce",
+      "ext:4906569b27bf16552c58",
+      "ext:32e4cf7c331d5b4d8921",
+      "ext:0be1fb408d19ad1e97c2",
+      "ext:52567566df0595278d69",
+      "ext:4bbaf014a51ef523b092",
+      "ext:569f983ec3353ff8b836",
+      "ext:1a903ab5a0a69141e79b",
+      "ext:8257052c5d6eeec30989",
+      "ext:d70292e567fc5c939140",
+      "ext:7887b49866884fc4c870",
+      "ext:a48bd72448586d057d15",
+      "ext:de53aaba7e9915c0e72f",
+      "ext:90a0f130f6d20649c1b7",
+      "ext:3d281db660bf1811acf5",
+      "ext:713a75d874e248f3f478",
+      "ext:1eb28e26a639618e2949",
+      "ext:ed6cf730436e32f808fe",
+      "ext:fb987a64513d96be3cd4",
+      "ext:117162421770ff742d40",
+      "ext:2f6eb8445e479bf0b531",
+      "ext:03d082ff1cca048bd87d",
+      "ext:b72b572d6fdd2627172e",
+      "ext:c2b28ef1e5be7fcae6da",
+      "ext:6b266d17b473e147fffb",
+      "ext:cca43eeeaa6c6df45a48",
+      "ext:64f8ccf6f9d7ffad6627",
+      "ext:b6926883974a7c987831",
+      "ext:dd64e59a6e05269410ba",
+      "ext:1c984780ceba8ef2903c",
+      "ext:ecfa2eb281265db49a2c",
+      "ext:462f2d998ae4550ff099",
+      "ext:ef35fc82d798f29a31ef",
+      "ext:0b6258b1dbf79d61c104",
+      "ext:5ab064001d67cd00f7dc",
+      "ext:9893efc8e68fa687b017",
+      "ext:c1d841cb2bd866b66fb1",
+      "ext:2401d8fd459d0c997675",
+      "ext:3e05e261f53b303bcb7d",
+      "ext:79e8417064865cabf262",
+      "ext:51513e361fc5ae09f6c1",
+      "ext:f9fd3a495b3ee53fa0e1",
+      "ext:e3397c7f060e2f587478",
+      "ext:2f51a7d0025e818fe51f",
+      "ext:b4b33b80b1927bd94e7a"
+    ],
+    "changed_status_ids": [
+      "ext:bc788bcb76e77b785e61",
+      "ext:03caa1d5237c0edbb887",
+      "ext:09227e056cfd2ef42ff3",
+      "ext:25eadbcffacba5f76977",
+      "ext:7ebbfe984efb0d76e820",
+      "ext:44c6e3a32900f75d83ce",
+      "ext:d70292e567fc5c939140",
+      "ext:90a0f130f6d20649c1b7",
+      "ext:713a75d874e248f3f478",
+      "ext:1eb28e26a639618e2949",
+      "ext:fb987a64513d96be3cd4",
+      "ext:2f6eb8445e479bf0b531",
+      "ext:b72b572d6fdd2627172e",
+      "ext:64f8ccf6f9d7ffad6627",
+      "ext:dd64e59a6e05269410ba",
+      "ext:1c984780ceba8ef2903c",
+      "ext:ecfa2eb281265db49a2c",
+      "ext:0b6258b1dbf79d61c104",
+      "ext:5ab064001d67cd00f7dc",
+      "ext:2401d8fd459d0c997675",
+      "ext:e3397c7f060e2f587478"
+    ],
+    "review_candidate_occurrences": 53,
+    "exact_date_occurrences": 21,
+    "other_occurrences": 32,
+    "method": "Exact edition identity, official registry card, and candidate successor card; no automatic replacement"
   }
 }

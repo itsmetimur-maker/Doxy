@@ -1,0 +1,202 @@
+{
+  "schema": "ntd.amendment_overlay.v1",
+  "id": "amendment:sto-ckti-10-002-2007:6",
+  "base_document_id": "doc:sto-ckti-10-002-2007",
+  "base_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "number": 6,
+  "notice": "БВАИ 039.2024",
+  "approval_order": {
+    "number": "77",
+    "date": "2024-02-26"
+  },
+  "effective_date": "2024-03-01",
+  "reason": "Включение требований к проведению контроля методом цифровой радиографии",
+  "state": "transcribed_overlay_not_merged",
+  "source": {
+    "filename": "izmeneniya-05.2026.pdf",
+    "sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+    "pages": 2,
+    "normative_page": 1,
+    "kind": "user_supplied_electronic_reproduction",
+    "prepared_by": "АО Кодекс",
+    "source_as_stated": "рассылка",
+    "signed_original_verified": false
+  },
+  "operations": [
+    {
+      "id": "am6:op:1",
+      "operation": "append",
+      "target": "2",
+      "paragraphs": [
+        {
+          "id": "am6:p:1",
+          "text": "ГОСТ ISO 17636-2-2017. Неразрушающий контроль сварных соединений. Радиографический контроль. Часть 2. Способы рентгено- и гаммаграфического контроля с применением цифровых детекторов.",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "am6:op:2",
+      "operation": "append",
+      "target": "18.4.2.1",
+      "paragraphs": [
+        {
+          "id": "am6:p:2",
+          "text": "Допускается проведение радиографического контроля сварных соединений с применением комплексов компьютерной радиографии в соответствии с \"Методическими рекомендациями о порядке проведения компьютерной радиографии сварных соединений технических устройств, строительных конструкций зданий и сооружений, применяемых и эксплуатируемых на опасных производственных объектах\",, утвержденными Федеральной службой по экологическому, технологическому и атомному надзору приказом № 468 от 27.10.2018*.",
+          "page": 1
+        },
+        {
+          "id": "am6:p:3",
+          "text": "При проведении контроля сварных соединений с применением комплексов компьютерной радиографии требования к чувствительности контроля принять в соответствии с ГОСТ 7512-82, требования к качеству цифрового изображения (SR_B, SNR_N) принимается в соответствии с ГОСТ ISO 17636-2-2017",
+          "page": 1
+        },
+        {
+          "id": "am6:p:4",
+          "text": "Проведение контроля с использованием комплексов компьютерной радиографии возможно при наличии у организации, выполняющей контроль, лаборатории неразрушающего контроля, аттестованной в соответствии с СДАНК-01-2020. В аттестационном паспорте лаборатории неразрушающего контроля должны быть отражены сведения об используемых комплексах компьютерной радиографии, а также сведения об объектах контроля, для которых допускается проведение контроля с использованием данных комплексов компьютерной радиографии.",
+          "page": 1
+        },
+        {
+          "id": "am6:p:5",
+          "text": "Возможность использования при выполнении контроля конкретных моделей комплексов компьютерной радиографии должна быть подтверждена заключением специализированной организации в области неразрушающего контроля, с указанием условий и пределов применимости.",
+          "page": 1
+        }
+      ]
+    }
+  ],
+  "transcription_notes": [
+    {
+      "paragraph_id": "am6:p:2",
+      "source_date": "2018-10-27",
+      "editor_suggested_date": "2018-09-27",
+      "editor_note": "Вероятно, ошибка оригинала. Следует читать: приказом № 468 от 27.09.2018. - Примечание изготовителя базы данных.",
+      "secondary_confirmation": "https://www.consultant.ru/law/hotdocs/55214.html",
+      "official_confirmation_pending": true
+    },
+    {
+      "paragraph_id": "am6:p:3",
+      "source_text_layer": "( , )",
+      "visual_transcription": "(SR_B, SNR_N)",
+      "method": "visual inspection of rendered PDF page 1; B and N are subscripts",
+      "note": "No inferred numeric limits or definitions."
+    }
+  ],
+  "symbols": [
+    {
+      "id": "am6:sym:SR_B",
+      "notation": "SR_B",
+      "base": "SR",
+      "subscript": "B",
+      "paragraph_id": "am6:p:3",
+      "target": "18.4.2.1",
+      "meaning_as_stated": "показатель качества цифрового изображения",
+      "definition_status": "external_standard_required",
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017"
+    },
+    {
+      "id": "am6:sym:SNR_N",
+      "notation": "SNR_N",
+      "base": "SNR",
+      "subscript": "N",
+      "paragraph_id": "am6:p:3",
+      "target": "18.4.2.1",
+      "meaning_as_stated": "показатель качества цифрового изображения",
+      "definition_status": "external_standard_required",
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017"
+    }
+  ],
+  "external_documents": [
+    {
+      "id": "am6:ext:gost-iso-17636-2-2017",
+      "designation": "ГОСТ ISO 17636-2-2017",
+      "status": "active_on_2026-12-29",
+      "evidence": [
+        {
+          "url": "https://protect.gost.ru/gost/details/e0cfc28e-e9f1-4dba-bb2b-6279591be7d8",
+          "type": "official_registry",
+          "finding": "Действует"
+        },
+        {
+          "url": "https://protect.gost.ru/TrList/86",
+          "type": "official_registry",
+          "finding": "Действует до 01.03.2027"
+        },
+        {
+          "url": "https://docs.cntd.ru/document/1321171521",
+          "type": "secondary_legal_database",
+          "finding": "Приказ о введении новой редакции с 01.03.2027; кандидат, не автоматическая замена"
+        }
+      ]
+    },
+    {
+      "id": "am6:ext:rtn-468-2018",
+      "designation": "Методические рекомендации по компьютерной радиографии, приказ Ростехнадзора № 468",
+      "source_date": "2018-10-27",
+      "candidate_date": "2018-09-27",
+      "status": "not_verified",
+      "evidence": [
+        {
+          "url": "https://www.consultant.ru/law/hotdocs/55214.html",
+          "type": "secondary_legal_database",
+          "finding": "Подтверждена дата 27.09.2018 в справочном источнике"
+        }
+      ]
+    },
+    {
+      "id": "am6:ext:sdank-01-2020",
+      "designation": "СДАНК-01-2020",
+      "status": "not_verified",
+      "evidence": [
+        {
+          "url": "https://www.ntcexpert.ru/documents/sdank-01-2020.pdf",
+          "type": "secondary_document_copy",
+          "finding": "Идентифицирован текст правил; актуальность не удостоверена"
+        }
+      ]
+    }
+  ],
+  "reference_occurrences": [
+    {
+      "id": "am6:ref:1",
+      "paragraph_id": "am6:p:1",
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017",
+      "as_cited": "ГОСТ ISO 17636-2-2017",
+      "reference_type": "bibliography",
+      "source_page": 1
+    },
+    {
+      "id": "am6:ref:2",
+      "paragraph_id": "am6:p:2",
+      "external_document_id": "am6:ext:rtn-468-2018",
+      "as_cited": "приказом № 468 от 27.10.2018*",
+      "reference_type": "method_permission",
+      "source_page": 1
+    },
+    {
+      "id": "am6:ref:3",
+      "paragraph_id": "am6:p:3",
+      "external_document_id": "ext:60eca62f8ad03db17433",
+      "as_cited": "ГОСТ 7512-82",
+      "reference_type": "sensitivity",
+      "source_page": 1
+    },
+    {
+      "id": "am6:ref:4",
+      "paragraph_id": "am6:p:3",
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017",
+      "as_cited": "ГОСТ ISO 17636-2-2017",
+      "reference_type": "digital_image_quality",
+      "source_page": 1
+    },
+    {
+      "id": "am6:ref:5",
+      "paragraph_id": "am6:p:4",
+      "external_document_id": "am6:ext:sdank-01-2020",
+      "as_cited": "СДАНК-01-2020",
+      "reference_type": "laboratory_attestation",
+      "source_page": 1
+    }
+  ],
+  "historical_registries_unchanged": true,
+  "applicability_to_source_requirements": "not_assessed",
+  "checked_on": "2026-12-29"
+}
