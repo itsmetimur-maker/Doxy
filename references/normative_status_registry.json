@@ -1,9 +1,9 @@
 {
   "schema": "ntd.normative_status_registry.v1",
   "checked_on": "2026-12-29",
-  "base_commit": "1fded868a0fff68f251d60d290729b68838464d1",
+  "base_commit": "50189162b5264c0c4f2e30f29a92ba768ed36522",
   "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
-  "scope": "stage9_5_derived_edition_integration",
+  "scope": "stage9_6_status_evidence_review",
   "historical_references_unchanged": true,
   "primary": {
     "document_id": "doc:sto-ckti-10-002-2007",
@@ -73,7 +73,7 @@
       }
     ],
     "applicability_to_source_requirements": "not_assessed",
-    "note": "Историческая редакция 1–5 сохранена; изменение №6 подключено к производной редакции 1–6. Официальность и применимость итогового набора не удостоверены.",
+    "note": "Производная редакция 1–6 опубликована; проход по всем внешним сущностям выполнен. Актуальность конкретных редакций и применимость ряда ссылок остаются не удостоверены. См. аудит 9.6.",
     "catalog_status": "listed_by_issuer",
     "edition_gap": {
       "source_changes": [
@@ -117,9 +117,10 @@
     }
   },
   "counts": {
-    "pending": 50,
-    "official_evidence": 84,
-    "secondary_evidence": 3
+    "candidate_evidence": 8,
+    "source_only": 9,
+    "secondary_evidence": 32,
+    "official_evidence": 88
   },
   "documents": [
     {
@@ -129,14 +130,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.asme.org/codes-standards/bpvc-standards",
+          "finding": "Официальный каталог BPVC содержит различные издания, включая 2025.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "ASME — организация/семейство. Не определены код, раздел и год; BPVC только кандидат.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:3f7f07d421dfc0255918",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0280",
+          "page": 68,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "unspecified_standard_family"
+        }
+      ]
     },
     {
       "document_id": "ext:69374b09b1681162ba2d",
@@ -145,14 +164,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "EN — семейство, не конкретный стандарт. Требуется уточнение номера, части и редакции.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:69374b09b1681162ba2d",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0279",
+          "page": 68,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "unspecified_standard_family"
+        }
+      ]
     },
     {
       "document_id": "ext:d344f9f6094a0060e613",
@@ -161,14 +191,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.dinmedia.de/en/standard/bs-en-10028-1/279760893",
+          "finding": "Карточка BS EN 10028-1:2017 помечена CURRENT; только пример части серии.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Семейство EN 10028; запись с диапазоном частей не является единственной редакцией. Требуется определить применимые части и годы.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:d344f9f6094a0060e613",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0152",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:20aecf01ddf117e7091a",
@@ -177,14 +225,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.dinmedia.de/en/standard/bs-en-10028-1/279760893",
+          "finding": "Карточка BS EN 10028-1:2017 помечена CURRENT; только пример части серии.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Семейство EN 10028; запись с диапазоном частей не является единственной редакцией. Требуется определить применимые части и годы.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:20aecf01ddf117e7091a",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0118",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:a4a831259c006eba17ea",
@@ -193,14 +259,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.dinmedia.de/en/standard/din-en-10216-1/171905669",
+          "finding": "Карточка DIN EN 10216-1:2014-03 (EN 10216-1:2013) помечена CURRENT; только конкретная часть.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Семейство EN 10216; диапазон 1–6 не разрешать автоматически в номера конкретных частей.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:a4a831259c006eba17ea",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0147",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:c7a85af422042efb3105",
@@ -209,14 +293,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://www.dinmedia.de/en/standard/din-en-10216-1/171905669",
+          "finding": "Карточка DIN EN 10216-1:2014-03 (EN 10216-1:2013) помечена CURRENT; только конкретная часть.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Семейство EN 10216; диапазон 1–6 не разрешать автоматически в номера конкретных частей.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:c7a85af422042efb3105",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0119",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:b27f90ce641d10d56063",
@@ -227,14 +329,44 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "examined_edition": "EN 760-1996",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.dinmedia.de/en/standard/din-en-760/2774417",
+          "finding": "DIN EN 760:1996-05 withdrawn, немецкая реализация.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.thenbs.com/PublicationIndex/documents/details?DocId=250428&Pub=BSI",
+          "finding": "BS EN 760:1996 withdrawn; указана BS EN ISO 14174:2012.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.iso.org/standard/73877.html",
+          "finding": "ISO 14174:2019 подтверждён ISO в 2024; основан на EN 760:1996.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
+      "successor_candidate": "EN ISO 14174:2012; ISO 14174:2019 (technical candidate)",
       "effective_date": null,
-      "note": null
+      "note": "Немецкая реализация EN 760:1996 снята; преемник EN ISO 14174:2012 и более новая ISO 14174:2019 — кандидаты. Статус всей EN требует подтверждения CEN, не заменять в СТО.",
+      "stage9_6_assessment": "secondary_obsolete",
+      "stage9_6_review_id": "ext:b27f90ce641d10d56063",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0117",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:305c5dfa0a6495e73fac",
@@ -3009,14 +3141,53 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
-      "successor_candidate": null,
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://ntcexpert.ru/upload/medialibrary/a15/a152cfc73fa088ee481c35e7e2ef384c.pdf#page=3",
+          "finding": "Титульное предисловие: И 23 СД-80* введена взамен И №23 СД-80 с изм.1; копия Техэксперт.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        }
+      ],
+      "successor_candidate": "И 23 СД-80* (2012)",
       "effective_date": null,
-      "note": null
+      "note": "Копия актуализированной инструкции 2012 указывает замену исходной. Проверить утверждённый экземпляр и пределы применения.",
+      "stage9_6_assessment": "secondary_obsolete",
+      "stage9_6_review_id": "ext:4695c19bab2f58c353c2",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0120",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0321",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0331",
+          "page": 94,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0335",
+          "page": 95,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:96a04053835e9333ac45",
@@ -3025,14 +3196,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Извещение БВАИ.150-2014",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:96a04053835e9333ac45",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0010",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:6c0e167a2ea40063bf7e",
@@ -3041,14 +3223,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Извещение БВАИ.184-2015",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:6c0e167a2ea40063bf7e",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0012",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:51123778d2d855887bdb",
@@ -3057,14 +3250,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Извещение БВАИ.В3-2011",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:51123778d2d855887bdb",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0008",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:510588383756b341c0ea",
@@ -3075,14 +3279,53 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.004.101-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://informproekt.ru/docs/1200064970/",
+          "finding": "Карточка ОСТ 108.004.101-80 с изм.1; статус скрыт.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Карточка подтверждает обозначение и вид документа; статус скрыт. Запросить держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:510588383756b341c0ea",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0103",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0275",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0323",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0333",
+          "page": 94,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:19ed96e5e953600a716a",
@@ -3093,14 +3336,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.004.109-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.russiangost.com/p-96408-ost-108004109-80.aspx",
+          "finding": "Статус в карточке не определён законом.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Отраслевой стандарт: коммерческая карточка не удостоверяет действительность.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:19ed96e5e953600a716a",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0104",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0271",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:3c7792cb8b78e960941e",
@@ -3111,14 +3379,46 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.004.110-87",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://bs-trade.ru/doclist/doc/vgiu.html",
+          "finding": "NormaCS: ОСТ 108.004.110-87; статус недоступен.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Подтверждена идентичность, статус в коммерческой версии закрыт.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:3c7792cb8b78e960941e",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0106",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0261",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0315",
+          "page": 93,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:e11e9429bc8344888c22",
@@ -3129,14 +3429,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.030.113-87",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://library-full.nadzor-info.ru/doc/60170",
+          "finding": "ОСТ 108.030.113-87 с изм.1–3; статус в открытой карточке пуст.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Идентифицирована редакция с изменениями; статус не установлен.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:e11e9429bc8344888c22",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0107",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0139",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:87c10460a2bb69909ec7",
@@ -3233,14 +3558,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.885.01-96",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://docs.cntd.ru/document/464658092",
+          "finding": "ОСТ 108.885.01-96 также РД 2728.001.02-96; карточка без подтверждения текущей силы.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Найдена точная редакция и её альтернативное обозначение; требуется подтверждение держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:57c1c95307c7c08d1770",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0108",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0325",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:8f9c8c15785302005104",
@@ -3251,14 +3601,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 108.958.03-96",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.russiangost.com/p-20730-ost-10895803-96.aspx",
+          "finding": "ОСТ 108.958.03-96; коммерческая карточка: статус не определён законом.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Точное обозначение идентифицировано; статус не определён в открытой карточке.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:8f9c8c15785302005104",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0109",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0142",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:6f28c4abd994a387664c",
@@ -3269,14 +3644,32 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ОСТ 24.948.02-99",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://zvar.narod.ru/zwar/material/flus.htm",
+          "finding": "Указано применение ОСТ 24.948.02-99 для ФЦ-21.",
+          "source_type": "secondary_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Найдены упоминания продукции; оригинал и текущие изменения не подтверждены.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:6f28c4abd994a387664c",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0102",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:4d3ac899fe390b2cb5c8",
@@ -3287,14 +3680,45 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ПБ 03-273-99",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.gazpromgk.ru/fileadmin/org/gro-krasnodar/f/about/labor/Perechen_NPA_ot_31.07.2026.pdf#page=17",
+          "finding": "В перечне предприятия указан срок 28.06.2026.",
+          "source_type": "secondary_mention",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.profiz.ru/pb/blog/post_18526/",
+          "finding": "Отраслевое сообщение об изменениях отмены актов сварки; не первичный акт.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Перечень предприятия сообщает окончание 28.06.2026; изменения законодательства о сварке требуют проверки точного акта. Не присваивать статус автоматически.",
+      "stage9_6_assessment": "conflicting_evidence",
+      "stage9_6_review_id": "ext:4d3ac899fe390b2cb5c8",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0085",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0294",
+          "page": 76,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:4b5d401821a00892b6d4",
@@ -3303,14 +3727,38 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ПБ 10-574-03",
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://xn--c1ad2agd.xn--p1ai/documents/dop_documents/0/sp_38271/0/posta_41522.html",
+          "finding": "Справочная копия постановления №88 указывает отмену приказом №116 от 25.03.2014.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.gosnadzor.ru/industrial/equipment/acts/%D0%9F%D1%80-536%20%D0%BE%D1%82%2015.12.2020%20%D0%A4%D0%9D%D0%9F%20%D0%9E%D0%A0%D0%9F%D0%94.pdf#page=1",
+          "finding": "Опубликован приказ №536; самостоятельный современный кандидат.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Ссылка без года. ПБ 10-574-03 — кандидат, по справочной копии утратил силу в 2014; нынешняя ФНП требует отдельного разрешения.",
+      "stage9_6_assessment": "secondary_obsolete",
+      "stage9_6_review_id": "ext:4b5d401821a00892b6d4",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0305",
+          "page": 90,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:812d5b7cf3b6485fad43",
@@ -3321,14 +3769,32 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ПНАЭ Г-7-015-89",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.secnrs.ru/news/4881/",
+          "finding": "НТЦ ЯРБ сообщает о неприменении в РФ, перечисляет ПНАЭ Г-7-015-89 и приказ №360.",
+          "source_type": "official_regulator_notice",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
-      "effective_date": null,
-      "note": null
+      "effective_date": "2018-08-13",
+      "note": "ПНАЭ Г-7-015-89 признан не подлежащим применению в РФ приказом Ростехнадзора №360 от 13.08.2018. Это также ставит под вопрос редакторскую ссылку на замену в исходном PDF.",
+      "stage9_6_assessment": "confirmed_obsolete",
+      "stage9_6_review_id": "ext:812d5b7cf3b6485fad43",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0105",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_editorial_replacement_notice"
+        }
+      ]
     },
     {
       "document_id": "ext:1d65a3f7f78073548298",
@@ -3337,14 +3803,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Письмо указано на первой странице СТО; самостоятельный оригинал не найден.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:1d65a3f7f78073548298",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0007",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:2bca4377d2c9e04f1e56",
@@ -3353,21 +3830,38 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "secondary_evidence",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
+      "examined_edition": "Приказ Минэнерго России от 13.01.2003 № 6",
       "edition_match": "identity_requires_review",
       "evidence": [
         {
-          "url": "https://docs.cntd.ru/document/351621634",
+          "url": "https://www.mos.ru/upload/documents/files/4894/Pravilatehnicheskoieksplyataciielektroystanovokpotrebiteleielektricheskoienergii.pdf#page=1",
+          "finding": "Копия подписанного приказа №811 на mos.ru: п.2 и сноска 3 подтверждают отмену №6 и дату регистрации.",
+          "source_type": "official_act_government_copy",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.kontur-extern.ru/info/normativ/document/1/13959-prikaz-minenergo-rf-ot-13-01-2003-n-6",
+          "finding": "Справочная карточка: отменён с 07.01.2023.",
           "source_type": "secondary_legal_database",
-          "checked_on": "2026-12-28",
-          "finding": "Приказ № 811 от 12.08.2022 признает утратившим силу приказ от 13.01.2003 № 6; 22.01.2003 — дата регистрации."
+          "checked_on": "2026-12-29"
         }
       ],
-      "successor_candidate": null,
+      "successor_candidate": "Приказ Минэнерго России от 12.08.2022 № 811",
       "effective_date": null,
-      "note": "Сверить оригинал и официальный акт; не переносить статус на неидентифицированное вхождение."
+      "note": "Приказ №6 датирован 13.01.2003, 22.01.2003 — дата регистрации. П.2 приказа №811 от 12.08.2022 отменяет №6. Дату источника сохранить, связь с истинной редакцией — кандидат.",
+      "stage9_6_assessment": "confirmed_obsolete",
+      "stage9_6_review_id": "ext:2bca4377d2c9e04f1e56",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0346",
+          "page": 100,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:934fe2cdcb4c27973522",
@@ -3376,21 +3870,38 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "secondary_evidence",
-      "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "cancelled",
+      "examined_edition": "Приказ Минэнерго России от 13.01.2003 № 6",
       "edition_match": "identity_requires_review",
       "evidence": [
         {
-          "url": "https://docs.cntd.ru/document/351621634",
+          "url": "https://www.mos.ru/upload/documents/files/4894/Pravilatehnicheskoieksplyataciielektroystanovokpotrebiteleielektricheskoienergii.pdf#page=1",
+          "finding": "Копия подписанного приказа №811 на mos.ru: п.2 и сноска 3 подтверждают отмену №6 и дату регистрации.",
+          "source_type": "official_act_government_copy",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.kontur-extern.ru/info/normativ/document/1/13959-prikaz-minenergo-rf-ot-13-01-2003-n-6",
+          "finding": "Справочная карточка: отменён с 07.01.2023.",
           "source_type": "secondary_legal_database",
-          "checked_on": "2026-12-28",
-          "finding": "Приказ № 811 от 12.08.2022 признает утратившим силу приказ от 13.01.2003 № 6; 22.01.2003 — дата регистрации."
+          "checked_on": "2026-12-29"
         }
       ],
-      "successor_candidate": null,
-      "effective_date": null,
-      "note": "Сверить оригинал и официальный акт; не переносить статус на неидентифицированное вхождение."
+      "successor_candidate": "Приказ Минэнерго России от 12.08.2022 № 811",
+      "effective_date": "2023-01-07",
+      "note": "Приказ №6 датирован 13.01.2003, 22.01.2003 — дата регистрации. П.2 приказа №811 от 12.08.2022 отменяет №6. Дату источника сохранить, связь с истинной редакцией — кандидат.",
+      "stage9_6_assessment": "confirmed_obsolete",
+      "stage9_6_review_id": "ext:934fe2cdcb4c27973522",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0347",
+          "page": 100,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "approval_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:ba80a503f4fdd7178614",
@@ -3399,14 +3910,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:ba80a503f4fdd7178614",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0009",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:d9c39c2a6970477acba0",
@@ -3415,14 +3937,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:d9c39c2a6970477acba0",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0011",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:8d471f9d44872c6fa518",
@@ -3431,14 +3964,25 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "edition_match": "identity_requires_review",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения.",
+      "stage9_6_assessment": "provenance_only",
+      "stage9_6_review_id": "ext:8d471f9d44872c6fa518",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0013",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:b4fe5010bb82739694f0",
@@ -3447,14 +3991,37 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "official_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "edition_match": "exact_identifier",
+      "evidence": [
+        {
+          "url": "https://ckti.ru/normadoc.html",
+          "finding": "Предоставленный PDF standarty-organizacii-sto-2026.pdf, стр.1, поз.2: №263 от 30.07.2007.",
+          "source_type": "issuer_catalog_pdf",
+          "checked_on": "2026-12-29",
+          "filename": "standarty-organizacii-sto-2026.pdf",
+          "pdf_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+          "page": 1,
+          "position": 2,
+          "catalog_as_of": "2026-05-04"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Реквизиты приказа №263 подтверждены перечнем держателя; это подтверждение происхождения, не отдельный статус приказа.",
+      "stage9_6_assessment": "provenance_confirmed",
+      "stage9_6_review_id": "ext:b4fe5010bb82739694f0",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0001",
+          "page": 1,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "source_provenance"
+        }
+      ]
     },
     {
       "document_id": "ext:f5f7c0c8489619c6b369",
@@ -3465,14 +4032,143 @@
       ],
       "occurrence_count": 16,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 03-606-03",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.ntcexpert.ru/documents/pismo-rostehnadzor-rd-03-606.pdf#page=1",
+          "finding": "Копия письма Ростехнадзора об отмене постановления №92 с 01.01.2021 по №1192.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://docs.cntd.ru/document/901865879",
+          "finding": "БД: отменено с 01.01.2021 по №1192.",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Отмена РД 03-606-03 с 01.01.2021 подтверждается копией письма Ростехнадзора и правовой БД. Получить первичный отменяющий акт; анализ всех ссылок ВИК, не подменять нормы.",
+      "stage9_6_assessment": "secondary_obsolete",
+      "stage9_6_review_id": "ext:f5f7c0c8489619c6b369",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0093",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0154",
+          "page": 14,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0156",
+          "page": 14,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0171",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0172",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0192",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0194",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0258",
+          "page": 66,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0308",
+          "page": 91,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0313",
+          "page": 92,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0314",
+          "page": 92,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0317",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0318",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0319",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0327",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_4",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0328",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_4",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:1d7bde676f115b9d503d",
@@ -3483,14 +4179,80 @@
       ],
       "occurrence_count": 7,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 03-615-03",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_43221/",
+          "finding": "Постановление №103: прекращение с 01.03.2027 по №2355 в ред.29.01.2026.",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://base.garant.ru/413550086/",
+          "finding": "Текст постановления №66 от 29.01.2026 переносит 01.03.2026 на 01.03.2027.",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Справочная БД указывает прекращение с 01.03.2027, старый перечень предприятия — 29.02.2024. Изменение №66 от 29.01.2026 продлевает срок №2355. Проверить официальную актуальную редакцию.",
+      "stage9_6_assessment": "deadline_conflict",
+      "stage9_6_review_id": "ext:1d7bde676f115b9d503d",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0086",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0126",
+          "page": 9,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0243",
+          "page": 57,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0249",
+          "page": 58,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0256",
+          "page": 62,
+          "source_object_id": "STO-CKTI-10.002-2007-T17_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0289",
+          "page": 76,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0292",
+          "page": 76,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:f606b701015bcd2e93a7",
@@ -3501,14 +4263,80 @@
       ],
       "occurrence_count": 7,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 10-249-98",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://library.nadzor-info.ru/doc/141033",
+          "finding": "Карточка РД 10-249-98 с изм.1: действует.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.gosnadzor.ru/service/list/certification%20experts/acts/%D0%9D%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC%20%D0%BD%D0%B0%D0%B2%D1%8B%D0%BA%D0%BE%D0%B2%20%D0%B4%D0%BB%D1%8F%20%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%81%D0%B8%D1%82%D1%83%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87.pdf#page=86",
+          "finding": "Перечислен среди учебных материалов; не реестр статусов.",
+          "source_type": "official_candidate",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Справочная база указывает действующий; перечень экзаменационных материалов Ростехнадзора содержит РД, но не подтверждает обязательность или текущую силу.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:f606b701015bcd2e93a7",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0087",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0128",
+          "page": 9,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0230",
+          "page": 25,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0234",
+          "page": 36,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0235",
+          "page": 36,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0238",
+          "page": 41,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0338",
+          "page": 99,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:38974e41985607a0a693",
@@ -3519,14 +4347,32 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 10-577-03",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://docs.cntd.ru/document/901865914",
+          "finding": "Карточка постановления об утверждении РД 10-577-03: отменено с 01.01.2021.",
+          "source_type": "secondary_legal_database",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "База указывает отмену с 01.01.2021 по постановлению №1192. Добрать первичный акт.",
+      "stage9_6_assessment": "secondary_obsolete",
+      "stage9_6_review_id": "ext:38974e41985607a0a693",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0088",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:2202b93d3ecd444731f2",
@@ -3537,14 +4383,32 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 13-03-2006",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.azsgazprom.ru/content/labor-protection/perechen-zakonodatelnyh-i-inyh-normativnyh-dokumentov-soderzhashchih-trebovaniya-v-oblasti-proizvodstvennoj-bezopasnosti-primenimyh-k-deyatelnosti-ooo-gazprom-set-azs.pdf#page=14",
+          "finding": "РД 13-03-2006 указан в перечне предприятия.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:2202b93d3ecd444731f2",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0089",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:a207697148d2c13f905b",
@@ -3555,14 +4419,46 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 13-05-2006",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://library.nadzor-info.ru/doc/141157",
+          "finding": "Карточка РД 13-05-2006 указывает действующий.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:a207697148d2c13f905b",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0090",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0272",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0311",
+          "page": 92,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:762a84e95dc013464024",
@@ -3573,14 +4469,53 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 13-06-2006",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://base.safework.ru/law?hdoc=&nd=33304910&start=220",
+          "finding": "РД 13-06-2006 идентифицирован по приказу №1072.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:762a84e95dc013464024",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0091",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0277",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0312",
+          "page": 92,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0326",
+          "page": 94,
+          "source_object_id": "STO-CKTI-10.002-2007-T23_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_note_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:38dd06be8202bdb39e52",
@@ -3591,14 +4526,46 @@
       ],
       "occurrence_count": 3,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 153-34.1-003-01",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://files.stroyinf.ru/Index2/1/4294817/4294817094.htm",
+          "finding": "РД 153-34.1-003-01; статус действует на дату актуализации карточки 01.01.2021.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Справочная карточка (актуализация 2021) указывает действующий; нужны держатель и изменения.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:38dd06be8202bdb39e52",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0097",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0098",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "alias_mention"
+        },
+        {
+          "occurrence_id": "xref:0135",
+          "page": 11,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:24f7580d8beebd193fcd",
@@ -3609,14 +4576,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 153-34.1-17.461-00",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.russiangost.com/p-126083-rd-153-341-17461-00.aspx",
+          "finding": "РД 153-34.1-17.461-00; effective в карточке.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Вторичная карточка называет действующим, первичный источник не найден.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:24f7580d8beebd193fcd",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0096",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0276",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:b581a38654cb3bceb4bb",
@@ -3713,14 +4705,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 24.982.101-89",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://dkm.ru/for-developers/documentation/files/documentation-for-boilers/re-dkm-3000-vse.pdf#page=22",
+          "finding": "Руководство горелок ссылается на РД 24.982.101-89.",
+          "source_type": "manufacturer_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Найдено применение в руководстве изготовителя; не доказательство статуса РД.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:6d6dd89776ea4807bf86",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0092",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0357",
+          "page": 101,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:fa0b52c4fdb697f4ebe4",
@@ -3731,14 +4748,74 @@
       ],
       "occurrence_count": 7,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 2730.940.102-92",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ohranatruda.ru/ot_biblio/norma/555507/",
+          "finding": "Карточка РД 2730.940.102-92.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Идентифицирован документ ЦНИИТМАШ; статус и изменения подтвердить у держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:fa0b52c4fdb697f4ebe4",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0099",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0244",
+          "page": 57,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0246",
+          "page": 58,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0250",
+          "page": 58,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0254",
+          "page": 60,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0284",
+          "page": 73,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0285",
+          "page": 73,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:6b872a34feb8e921611d",
@@ -3749,14 +4826,109 @@
       ],
       "occurrence_count": 12,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 2730.940.103-92",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://ohranatruda.ru/ot_biblio/norma/555508/",
+          "finding": "Карточка РД 2730.940.103-92.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Идентифицирован документ ЦНИИТМАШ; статус и изменения подтвердить у держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:6b872a34feb8e921611d",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0100",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0257",
+          "page": 63,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0259",
+          "page": 66,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0263",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0267",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0273",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0278",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0281",
+          "page": 68,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0283",
+          "page": 69,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0286",
+          "page": 73,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0287",
+          "page": 75,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0310",
+          "page": 91,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:359bae9af725189df038",
@@ -3767,14 +4939,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 34 10.122-94",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://prg.kz/Document/?doc_id=34303249",
+          "finding": "Карточка РД 34 10.122-94; действует.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Справочник указывает действующий, но не первичный российский реестр.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:359bae9af725189df038",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0123",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0282",
+          "page": 68,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:fbf961168236b4627da9",
@@ -3785,14 +4982,74 @@
       ],
       "occurrence_count": 7,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РД 34.17.302-97",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.pntd.ru/nd/10043.html",
+          "finding": "РД 34.17.302-97, статус действует в карточке.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Карточка указывает действующий; подтвердить у держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:fbf961168236b4627da9",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0094",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0095",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "alias_mention"
+        },
+        {
+          "occurrence_id": "xref:0265",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0266",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "alias_mention"
+        },
+        {
+          "occurrence_id": "xref:0268",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0269",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "alias_mention"
+        },
+        {
+          "occurrence_id": "xref:0316",
+          "page": 93,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:f48caadb26797c3fca9f",
@@ -3803,14 +5060,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "РТМ 108.004.56-80",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://files.stroyinf.ru/Data2/1/4294844/4294844613.pdf#page=24",
+          "finding": "РТМ 108.004.56-80 цитирован в РД 34.40.201-91.",
+          "source_type": "secondary_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Идентифицировано упоминание в другом РД; оригинал и действительность не установлены.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:f48caadb26797c3fca9f",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0101",
+          "page": 4,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0309",
+          "page": 91,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:5c92cc3b7f0a920c7b56",
@@ -3821,14 +5103,39 @@
       ],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "СДОС-01-2008",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://www.russiangost.com/p-146811-sdos-01-2008.aspx",
+          "finding": "СДОС-01-2008; effective в коммерческой карточке.",
+          "source_type": "secondary_catalog",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Карточка называет действующим; не подтверждён режим обязательности и актуальная редакция.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:5c92cc3b7f0a920c7b56",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0113",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0262",
+          "page": 67,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:eb359572ab6a2367be29",
@@ -4117,14 +5424,38 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ТУ 1301-039-00212179-2010",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://metsnab78.ru/pdf/gost/ty-1301-039-00212179-2010.pdf#page=1",
+          "finding": "Копия титула: срок до 01.01.2013; держатель ОАО НПО ЦНИИТМАШ.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://energomash.ru/products/truby-i-truboprovody/truby-sobstvennogo-proizvodstva.html",
+          "finding": "Изготовитель указывает трубы ЭШВ по данному ТУ.",
+          "source_type": "manufacturer_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Титульный лист копии содержит срок до 01.01.2013; завод указывает производство по ТУ. Нужен документ продления/изменения от держателя ЦНИИТМАШ.",
+      "stage9_6_assessment": "conflicting_evidence",
+      "stage9_6_review_id": "ext:798cc0bf399d7b3e59a4",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0122",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:9deb28be86446362c0f4",
@@ -4135,14 +5466,32 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ТУ 1310-030-00212179-2007",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://energomash.ru/products/truby-i-truboprovody/truby-sobstvennogo-proizvodstva.html",
+          "finding": "Официальная страница изготовителя указывает ТУ 1310-030-00212179-2007.",
+          "source_type": "manufacturer_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Изготовитель указывает выпуск по ТУ; держатель должен подтвердить действующую редакцию.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:9deb28be86446362c0f4",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0121",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:f80b54e9ad2916b4c06c",
@@ -4151,14 +5500,38 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://stock.tmk-group.com/auction/27112026006/",
+          "finding": "ТМК: товар по ТУ 14-1-1529-2003.",
+          "source_type": "manufacturer_mention",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://mirprom.com/spravka/sto-ckti-10002-2007.htm",
+          "finding": "Вторичное воспроизведение СТО упоминает ТУ 14-1-1529-93.",
+          "source_type": "secondary_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Без года; найдены варианты -93 в старом СТО и -2003 в каталоге продукции. Не объединять автоматически.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:f80b54e9ad2916b4c06c",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0140",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:782b9b64b4b52a7a7444",
@@ -4169,14 +5542,25 @@
       ],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "source_only",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
+      "examined_edition": "ТУ 14-14-1059-80",
+      "edition_match": "exact_cited_edition",
       "evidence": [],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Релевантный внешний документ не обнаружен; запросить точную редакцию ТУ у изготовителя/держателя.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:782b9b64b4b52a7a7444",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0116",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        }
+      ]
     },
     {
       "document_id": "ext:aa6c8a9c1ff0eb4cc26a",
@@ -4187,14 +5571,53 @@
       ],
       "occurrence_count": 4,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "candidate_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ТУ 14-3-190-2004",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://sintz.tmk-group.ru/media_ru/files/835/554/RE_TU_14_3_190_2004.pdf#page=2",
+          "finding": "Руководство СинТЗ описывает продукцию по ТУ 14-3-190-2004.",
+          "source_type": "manufacturer_mention",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Руководство изготовителя подтверждает использование ТУ; статус и изменения не подтверждены.",
+      "stage9_6_assessment": "owner_confirmation",
+      "stage9_6_review_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0114",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0145",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0189",
+          "page": 16,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0228",
+          "page": 25,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:cae6208c64e5ccefd2d8",
@@ -4203,14 +5626,39 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 2,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://metal.place/upload/iblock/fd1/TU_14_3R_55_2001.pdf#page=4",
+          "finding": "Копия ТУ содержит видимое обозначение 14-ЗР-55-2001; имя файла 3R.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Написания 3Р/ЗР и год требуют установления по оригиналу ТУ, сохранены отдельно. Не объединять ID.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:cae6208c64e5ccefd2d8",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0146",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0329",
+          "page": 94,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:1ca475d67c2c90f5f725",
@@ -4221,14 +5669,165 @@
       ],
       "occurrence_count": 20,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "examined_edition": "ТУ 14-ЗР-55-2001",
+      "edition_match": "exact_cited_edition",
+      "evidence": [
+        {
+          "url": "https://metal.place/upload/iblock/fd1/TU_14_3R_55_2001.pdf#page=4",
+          "finding": "Копия ТУ содержит видимое обозначение 14-ЗР-55-2001; имя файла 3R.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "Написания 3Р/ЗР и год требуют установления по оригиналу ТУ, сохранены отдельно. Не объединять ID.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:1ca475d67c2c90f5f725",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0115",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "exact_date_as_cited",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0144",
+          "page": 14,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0155",
+          "page": 14,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0157",
+          "page": 14,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0164",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0166",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_1",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0173",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0180",
+          "page": 15,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0183",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0186",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_2",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0188",
+          "page": 16,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0193",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0195",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0203",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0207",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0208",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0209",
+          "page": 16,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0210",
+          "page": 17,
+          "source_object_id": "STO-CKTI-10.002-2007-T6_3",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "table_contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0229",
+          "page": 25,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0334",
+          "page": 94,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:2be699705dea4be4a9b1",
@@ -4237,14 +5836,32 @@
       "explicit_editions_as_cited": [],
       "occurrence_count": 1,
       "applicability_to_source_requirements": "not_assessed",
-      "review_state": "pending",
+      "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
       "examined_edition": null,
-      "edition_match": "not_assessed",
-      "evidence": [],
+      "edition_match": "identity_requires_review",
+      "evidence": [
+        {
+          "url": "https://s.siteapi.org/501094b067eba74.ru/docs/8d62c38b30e1efc33cff2d7b83365385c929432c.pdf#page=1",
+          "finding": "Копия ТУ размещения и крепления грузов в вагонах и контейнерах ЦМ-943.",
+          "source_type": "secondary_document_copy",
+          "checked_on": "2026-12-29"
+        }
+      ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": null
+      "note": "В СТО нет номера и года. ЦМ-943 от 27.05.2003 — кандидат по тематике, не доказано совпадение ссылки.",
+      "stage9_6_assessment": "identity_unresolved",
+      "stage9_6_review_id": "ext:2be699705dea4be4a9b1",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0349",
+          "page": 100,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     },
     {
       "document_id": "ext:9a0fb0f556eb1276a805",
@@ -4255,19 +5872,71 @@
       "applicability_to_source_requirements": "not_assessed",
       "review_state": "secondary_evidence",
       "status_for_examined_edition": "not_verified",
-      "examined_edition": null,
+      "examined_edition": "Приказ Ростехнадзора от 15.12.2020 № 536",
       "edition_match": "identity_requires_review",
       "evidence": [
         {
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_373204/",
-          "source_type": "secondary_legal_database",
-          "checked_on": "2026-12-28",
-          "finding": "В карточке приказа №536 от 15.12.2020 срок ограничен 01.01.2027."
+          "url": "https://www.gosnadzor.ru/industrial/equipment/acts/%D0%9F%D1%80-536%20%D0%BE%D1%82%2015.12.2020%20%D0%A4%D0%9D%D0%9F%20%D0%9E%D0%A0%D0%9F%D0%94.pdf#page=1",
+          "finding": "Приказ №536, п.2: с 01.01.2021 до 01.01.2027.",
+          "source_type": "official_act_candidate",
+          "checked_on": "2026-12-29"
+        },
+        {
+          "url": "https://www.garant.ru/products/ipo/prime/doc/56974328/",
+          "finding": "Проект от 04.12.2026; предлагает изменение срока, не принятый акт.",
+          "source_type": "draft_copy",
+          "checked_on": "2026-12-29"
         }
       ],
       "successor_candidate": null,
       "effective_date": null,
-      "note": "ФНП в исходном СТО не идентифицированы номером. Проверить редакцию после 01.01.2027 отдельно."
+      "note": "СТО цитирует прежнее название без номера. №536 от 15.12.2020 — современный кандидат; по п.2 срок до 01.01.2027. Проект 04.12.2026 предлагает продление, принятие не подтверждено; повторить проверку после 01.01.2027.",
+      "stage9_6_assessment": "deadline_conflict",
+      "stage9_6_review_id": "ext:9a0fb0f556eb1276a805",
+      "review_candidates": [
+        {
+          "occurrence_id": "xref:0015",
+          "page": 2,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0124",
+          "page": 5,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "bibliography"
+        },
+        {
+          "occurrence_id": "xref:0130",
+          "page": 10,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0307",
+          "page": 90,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0336",
+          "page": 97,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        },
+        {
+          "occurrence_id": "xref:0337",
+          "page": 98,
+          "source_object_id": "doc:sto-ckti-10-002-2007",
+          "citation_match": "undated_or_other_reference",
+          "reference_type": "contextual_reference"
+        }
+      ]
     }
   ],
   "issuer_catalogs": [
@@ -4417,5 +6086,103 @@
       "secondary_evidence": 5,
       "pending": 50
     }
+  },
+  "stage9_6": {
+    "audit_path": "references/normative_status_stage96.json",
+    "reviewed_historical": 53,
+    "reviewed_amendment": 2,
+    "review_counts": {
+      "candidate_evidence": 8,
+      "source_only": 9,
+      "secondary_evidence": 34,
+      "official_evidence": 4
+    },
+    "assessment_counts": {
+      "identity_unresolved": 10,
+      "secondary_obsolete": 5,
+      "provenance_only": 7,
+      "owner_confirmation": 25,
+      "conflicting_evidence": 2,
+      "confirmed_obsolete": 3,
+      "provenance_confirmed": 1,
+      "deadline_conflict": 2
+    },
+    "historical_status_counts": {
+      "candidate_evidence": 8,
+      "source_only": 9,
+      "secondary_evidence": 32,
+      "official_evidence": 88
+    },
+    "amendment_status_counts": {
+      "official_evidence": 1,
+      "secondary_evidence": 2
+    },
+    "combined_status_counts": {
+      "candidate_evidence": 8,
+      "source_only": 9,
+      "secondary_evidence": 34,
+      "official_evidence": 89
+    },
+    "reviewed_occurrences": 158,
+    "amendment_reviews": [
+      {
+        "document_id": "am6:ext:rtn-468-2018",
+        "designation": "Методические рекомендации по компьютерной радиографии, приказ Ростехнадзора № 468",
+        "source_layer": "amendment_6",
+        "prior_review_state": "secondary_evidence",
+        "review_state": "secondary_evidence",
+        "assessment": "owner_confirmation",
+        "examined_edition": "Приказ Ростехнадзора от 27.09.2018 № 468",
+        "status_for_examined_edition": "not_verified",
+        "edition_match": "identity_requires_review",
+        "finding": "Дата 27.09.2018 подтверждается двумя правовыми базами, одна сообщает действующий статус. Официальный текст/реестр не найден; дата извещения сохранена отдельно.",
+        "evidence": [
+          {
+            "url": "https://sudact.ru/law/prikaz-rostekhnadzora-ot-27092018-n-468-ob/prikaz/",
+            "finding": "Карточка: приказ №468 от 27.09.2018, действующий.",
+            "source_type": "secondary_legal_database",
+            "checked_on": "2026-12-29"
+          },
+          {
+            "url": "https://www.consultant.ru/law/hotdocs/55214.html",
+            "finding": "Подтверждена дата и название приказа.",
+            "source_type": "secondary_legal_database",
+            "checked_on": "2026-12-29"
+          }
+        ],
+        "occurrence_count": 1,
+        "applicability_to_source_requirements": "not_assessed",
+        "checked_on": "2026-12-29",
+        "search_completed": true,
+        "requires_followup": true
+      },
+      {
+        "document_id": "am6:ext:sdank-01-2020",
+        "designation": "СДАНК-01-2020",
+        "source_layer": "amendment_6",
+        "prior_review_state": "secondary_evidence",
+        "review_state": "secondary_evidence",
+        "assessment": "owner_confirmation",
+        "examined_edition": "СДАНК-01-2020",
+        "status_for_examined_edition": "not_verified",
+        "edition_match": "identity_requires_review",
+        "finding": "Копия СДАНК-01-2020 содержит изменение от 09.02.2021 №102-БНС. Проверить действующую редакцию у держателя; не утверждать применимость.",
+        "evidence": [
+          {
+            "url": "https://www.ntcexpert.ru/documents/sdank-01-2020.pdf#page=1",
+            "finding": "Копия титула: решение 29.12.2020 №99-БНС, изм.09.02.2021 №102-БНС.",
+            "source_type": "secondary_document_copy",
+            "checked_on": "2026-12-29"
+          }
+        ],
+        "occurrence_count": 1,
+        "applicability_to_source_requirements": "not_assessed",
+        "checked_on": "2026-12-29",
+        "search_completed": true,
+        "requires_followup": true
+      }
+    ],
+    "full_search_pass_complete": true,
+    "all_current_validity_verified": false
   }
 }

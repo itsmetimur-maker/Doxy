@@ -18,7 +18,7 @@ for x in rows:
  check(x['designation_as_registered']==y['designation'] and x['explicit_editions_as_cited']==y['explicit_editions'] and x['occurrence_count']==len(y['occurrence_ids']),'source identity '+x['document_id'])
  check(x['applicability_to_source_requirements']=='not_assessed','unexpected applicability')
  if x['status_for_examined_edition']!='not_verified':
-  check(x['examined_edition'] and any(e['source_type']=='official_registry' for e in x['evidence']),'missing official evidence')
+  check(x['examined_edition'] and any(e['source_type'] in ('official_registry','official_regulator_notice','official_act_government_copy') for e in x['evidence']),'missing official evidence')
  if x['edition_match']=='exact_cited_edition':check(x['examined_edition'] in y['explicit_editions'],'edition mismatch')
  if x['review_state']=='pending':check(not x['evidence'] and x['status_for_examined_edition']=='not_verified','pending decision')
  for e in x['evidence']:check(e['url'].startswith('https://') and e['checked_on'],'evidence')

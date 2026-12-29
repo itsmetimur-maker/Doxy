@@ -26,3 +26,5 @@ assert.equal(m.locate(m.occ.get("am6:ref:4")).id,"am6:p:3");
 for(const alter of [x=>x.amendment.operations[0].anchor.after_base_line=1,x=>x.amendment.reference_occurrences[0].char_end_exclusive=1,x=>x.amendment.source.sha256="0",x=>x.amendment.symbols[0].char_start=0,x=>x.amendment.relationships[0].target_id="missing"]){const copy=structuredClone(d);alter(copy);assert.throws(()=>nav.model(copy));}
 console.log("PASS: amendment search, exact anchors, merged graph, symbol links, five negative cases");
 console.log("PASS: 103 pages, 181 objects, 140 external documents, 363 bidirectional locators, 374 edges, 138 symbol records.");
+
+assert.equal(m.statusById.get("am6:ext:rtn-468-2018").stage9_6_assessment,"owner_confirmation");assert.equal(m.statusById.get("ext:812d5b7cf3b6485fad43").status_for_examined_edition,"withdrawn_in_rf");assert.equal(m.status.stage9_6.reviewed_historical,53);assert.equal(m.status.stage9_6.reviewed_amendment,2);console.log("PASS: Stage 9.6 status projection");
