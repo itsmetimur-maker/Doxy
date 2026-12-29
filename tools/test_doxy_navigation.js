@@ -28,3 +28,5 @@ console.log("PASS: amendment search, exact anchors, merged graph, symbol links, 
 console.log("PASS: 103 pages, 181 objects, 140 external documents, 363 bidirectional locators, 374 edges, 138 symbol records.");
 
 assert.equal(m.statusById.get("am6:ext:rtn-468-2018").stage9_6_assessment,"owner_confirmation");assert.equal(m.statusById.get("ext:812d5b7cf3b6485fad43").status_for_examined_edition,"withdrawn_in_rf");assert.equal(m.status.stage9_6.reviewed_historical,53);assert.equal(m.status.stage9_6.reviewed_amendment,2);console.log("PASS: Stage 9.6 status projection");
+
+assert(m.statusById.get("am6:ext:rtn-468-2018").note.includes("2018-10-27"));assert(m.statusById.get("am6:ext:rtn-468-2018").note.includes("2018-09-27"));console.log("PASS: preserved both amendment citation dates");

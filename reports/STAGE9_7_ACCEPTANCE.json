@@ -1,0 +1,170 @@
+{
+  "schema": "ntd.stage97.acceptance.v1",
+  "checked_on": "2026-12-29",
+  "base_commit": "17fd80fcf7604c709c38a65bb21ee7129a3a6cbd",
+  "github_tree": {
+    "blobs": 241,
+    "matched_working_blobs": 227,
+    "excluded_archival_or_runtime_blobs": [
+      "formulas/formula_registry_changes_1_5.json.backup_20261225_145051",
+      "reports/contact_sheets/contact_01.jpg",
+      "reports/contact_sheets/contact_02.jpg",
+      "reports/contact_sheets/contact_03.jpg",
+      "reports/contact_sheets/contact_04.jpg",
+      "reports/contact_sheets/contact_05.jpg",
+      "symbols/symbol_occurrences.json.backup_symbol_context_v7_2_20261225_164612",
+      "tables/T09_01.json.backup_table_QA_20261225_152018",
+      "tables/T18_01.json.backup_table_QA_20261225_152018",
+      "tables/T21_07.json.backup_table_QA_20261225_152018",
+      "text/STO_CKTI_10_002_2007_text_scan_v8/objects_index.json.backup_20261224_133626",
+      "text/STO_CKTI_10_002_2007_text_scan_v8/objects_index.json.backup_20261225_145051",
+      "text/STO_CKTI_10_002_2007_text_scan_v8/objects_index.json.backup_relation_corrections_20261224_134649",
+      "tools/__pycache__/verify_external_references.cpython-313.pyc"
+    ],
+    "mismatched_working_blobs": []
+  },
+  "sources": [
+    {
+      "role": "base_pdf",
+      "filename": "СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей нагрева, трубы соединительные в пределах котла и..._Текст.pdf",
+      "sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+      "bytes_verified": true
+    },
+    {
+      "role": "amendment_pdf",
+      "filename": "Извещение БВАИ 039.2024 об Изменении № 6 СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей..._Текст.pdf",
+      "sha256": "afefcc065b765b9a40c3a62fb48d331274b11394979d9fceb91f8044696d52d0",
+      "bytes_verified": true
+    },
+    {
+      "role": "standarty-organizacii-sto-2026.pdf",
+      "filename": "standarty-organizacii-sto-2026.pdf",
+      "sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+      "bytes_verified": true
+    },
+    {
+      "role": "novye-dokumenty-izmeneniya-popravki.pdf",
+      "filename": "novye-dokumenty-izmeneniya-popravki.pdf",
+      "sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+      "bytes_verified": true
+    },
+    {
+      "role": "izmeneniya-05.2026.pdf",
+      "filename": "izmeneniya-05.2026.pdf",
+      "sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+      "bytes_verified": true
+    }
+  ],
+  "edition_manifest": "text/STO_CKTI_10_002_2007_text_scan_v8/edition_changes_1_6.json",
+  "edition_counts": {
+    "external_documents": 140,
+    "reference_occurrences": 363,
+    "reference_relationships": 374,
+    "symbol_records": 138,
+    "amendment_paragraphs": 5,
+    "internal_objects": 181
+  },
+  "evidence_counts": {
+    "candidate_evidence": 8,
+    "source_only": 9,
+    "secondary_evidence": 34,
+    "official_evidence": 89
+  },
+  "status_counts_for_examined_editions": {
+    "not_verified": 64,
+    "active": 50,
+    "replaced": 18,
+    "withdrawn_in_rf": 6,
+    "cancelled": 2
+  },
+  "action_counts": {
+    "resolve_edition_and_verify_holder_status": 56,
+    "verify_applicability_to_exact_requirement": 46,
+    "review_affected_requirements_no_automatic_substitution": 25,
+    "resolve_citation_before_applicability": 4,
+    "retain_provenance_verify_original_if_needed": 9
+  },
+  "technical_acceptance": "passed_in_checked_scope",
+  "normative_release": "blocked",
+  "browser_evidence": {
+    "historical_stage8": {
+      "PASS": 64,
+      "FAIL": 0,
+      "SKIP": 1
+    },
+    "derived_edition_1_6": "not_run_browser_binary_unavailable",
+    "windows_installer": "not_run_linux",
+    "online_mathjax": "not_tested"
+  },
+  "checks": [
+    {
+      "id": "git_tree",
+      "status": "PASS",
+      "detail": "227/227 working blobs matched; 14 archive/runtime paths excluded"
+    },
+    {
+      "id": "provided_pdf_hashes",
+      "status": "PASS",
+      "detail": "5 PDFs matched recorded SHA-256"
+    },
+    {
+      "id": "stage8_static",
+      "status": "PASS",
+      "detail": "8 checks"
+    },
+    {
+      "id": "stage8_negative",
+      "status": "PASS",
+      "detail": "9 cases incl repeatability"
+    },
+    {
+      "id": "derived_edition",
+      "status": "PASS",
+      "detail": "5 paragraphs, 2 anchors"
+    },
+    {
+      "id": "normative_status",
+      "status": "PASS",
+      "detail": "137 historical + 3 overlay entities"
+    },
+    {
+      "id": "stage96_audit",
+      "status": "PASS",
+      "detail": "55 records / 158 locators"
+    },
+    {
+      "id": "navigator_node",
+      "status": "PASS",
+      "detail": "model, 5 negative cases, stage9.6"
+    },
+    {
+      "id": "http_delivery",
+      "status": "PASS",
+      "detail": "read-only HTTP resources and denied paths"
+    },
+    {
+      "id": "browser_1_6",
+      "status": "SKIP",
+      "detail": "browser executable unavailable; user report required"
+    },
+    {
+      "id": "windows_installer",
+      "status": "SKIP",
+      "detail": "PowerShell Windows unavailable"
+    },
+    {
+      "id": "official_validity_and_applicability",
+      "status": "OPEN",
+      "detail": "not certified; 64 statuses unknown, other statuses apply to examined editions only"
+    },
+    {
+      "id": "release_actions",
+      "status": "PASS",
+      "detail": "140 action records, 363 occurrences incl. amendment reuse of historical entity"
+    }
+  ],
+  "corrections": [
+    "Preserve source and candidate dates in amendment status card",
+    "Include amendment occurrence targeting existing historical entity in release action registry"
+  ]
+}

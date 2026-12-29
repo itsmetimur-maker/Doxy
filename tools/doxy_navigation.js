@@ -37,7 +37,7 @@ const DoxyNavigation = (() => {
    const refs=am.reference_occurrences.filter(r=>r.external_document_id===x.id);
    insert(externals,{...x,content_status:"not_loaded",source_layer:"amendment_6",cited_designations:[...new Set(refs.map(r=>r.as_cited))],explicit_editions:x.source_date?[]:[x.designation],occurrence_ids:refs.map(r=>r.id)});
    statusById.set(x.id,{document_id:x.id,examined_edition:x.designation,status_for_examined_edition:x.status==="active_on_2026-12-29"?"active":"not_verified",edition_match:x.source_date?"identity_requires_review":"exact_identifier",evidence:x.evidence.map(e=>({...e,checked_on:am.checked_on})),note:x.source_date?"В извещении: "+x.source_date+"; примечание базы данных: "+x.candidate_date:null});
-   const review=status.stage9_6?.amendment_reviews?.find(r=>r.document_id===x.id);if(review)statusById.set(x.id,{...statusById.get(x.id),...review,note:review.finding,stage9_6_assessment:review.assessment});
+   const review=status.stage9_6?.amendment_reviews?.find(r=>r.document_id===x.id);if(review)statusById.set(x.id,{...statusById.get(x.id),...review,note:[statusById.get(x.id).note,review.finding].filter(Boolean).join(" · "),stage9_6_assessment:review.assessment});
   }
   for(const e of am.relationships){if(!paragraphs.has(e.source_id)||!externals.has(e.target_id))throw Error("Разорвана связь "+e.id);insert(edges,e);add(entityEdges,e.target_id,e)}
   for(const r of am.reference_occurrences){

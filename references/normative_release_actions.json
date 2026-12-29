@@ -1,0 +1,2480 @@
+{
+  "schema": "ntd.normative_release_actions.v1",
+  "checked_on": "2026-12-29",
+  "base_commit": "17fd80fcf7604c709c38a65bb21ee7129a3a6cbd",
+  "document_id": "doc:sto-ckti-10-002-2007",
+  "gate": "blocked",
+  "status_counts": {
+    "not_verified": 64,
+    "active": 50,
+    "replaced": 18,
+    "withdrawn_in_rf": 6,
+    "cancelled": 2
+  },
+  "action_counts": {
+    "resolve_edition_and_verify_holder_status": 56,
+    "verify_applicability_to_exact_requirement": 46,
+    "review_affected_requirements_no_automatic_substitution": 25,
+    "resolve_citation_before_applicability": 4,
+    "retain_provenance_verify_original_if_needed": 9
+  },
+  "occurrence_count": 363,
+  "watch_items": [
+    {
+      "document_id": "ext:1d7bde676f115b9d503d",
+      "designation": "РД 03-615",
+      "date": "2027-03-01",
+      "finding": "Справочная БД указывает прекращение с 01.03.2027, старый перечень предприятия — 29.02.2024. Изменение №66 от 29.01.2026 продлевает срок №2355. Проверить официальную актуальную редакцию."
+    },
+    {
+      "document_id": "ext:9a0fb0f556eb1276a805",
+      "designation": "ФНП",
+      "date": "2027-01-01",
+      "finding": "СТО цитирует прежнее название без номера. №536 от 15.12.2020 — современный кандидат; по п.2 срок до 01.01.2027. Проект 04.12.2026 предлагает продление, принятие не подтверждено; повторить проверку после 01.01.2027."
+    },
+    {
+      "document_id": "am6:ext:gost-iso-17636-2-2017",
+      "designation": "ГОСТ ISO 17636-2-2017",
+      "date": "2027-03-01",
+      "finding": "По записи 9.4 срок до 01.03.2027 указан в перечне Росстандарта; повторно проверить редакцию и статус. Не назначать замену автоматически."
+    }
+  ],
+  "actions": [
+    {
+      "document_id": "ext:3f7f07d421dfc0255918",
+      "designation": "ASME",
+      "source_layer": "historical",
+      "entity_kind": "unspecified_standard_family",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0280"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "ASME — организация/семейство. Не определены код, раздел и год; BPVC только кандидат."
+    },
+    {
+      "document_id": "ext:69374b09b1681162ba2d",
+      "designation": "EN",
+      "source_layer": "historical",
+      "entity_kind": "unspecified_standard_family",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0279"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "EN — семейство, не конкретный стандарт. Требуется уточнение номера, части и редакции."
+    },
+    {
+      "document_id": "ext:d344f9f6094a0060e613",
+      "designation": "EN 10028",
+      "source_layer": "historical",
+      "entity_kind": "standard_series",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0152"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Семейство EN 10028; запись с диапазоном частей не является единственной редакцией. Требуется определить применимые части и годы."
+    },
+    {
+      "document_id": "ext:20aecf01ddf117e7091a",
+      "designation": "EN 10028-1-2",
+      "source_layer": "historical",
+      "entity_kind": "standard_series",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0118"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Семейство EN 10028; запись с диапазоном частей не является единственной редакцией. Требуется определить применимые части и годы."
+    },
+    {
+      "document_id": "ext:a4a831259c006eba17ea",
+      "designation": "EN 10216",
+      "source_layer": "historical",
+      "entity_kind": "standard_series",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0147"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Семейство EN 10216; диапазон 1–6 не разрешать автоматически в номера конкретных частей."
+    },
+    {
+      "document_id": "ext:c7a85af422042efb3105",
+      "designation": "EN 10216-1-6",
+      "source_layer": "historical",
+      "entity_kind": "standard_series",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0119"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Семейство EN 10216; диапазон 1–6 не разрешать автоматически в номера конкретных частей."
+    },
+    {
+      "document_id": "ext:b27f90ce641d10d56063",
+      "designation": "EN 760",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "EN 760-1996",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0117"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Немецкая реализация EN 760:1996 снята; преемник EN ISO 14174:2012 и более новая ISO 14174:2019 — кандидаты. Статус всей EN требует подтверждения CEN, не заменять в СТО.",
+      "successor_candidate": "EN ISO 14174:2012; ISO 14174:2019 (technical candidate)"
+    },
+    {
+      "document_id": "ext:305c5dfa0a6495e73fac",
+      "designation": "ГОСТ 10006",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 10006-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0061",
+        "xref:0159",
+        "xref:0175",
+        "xref:0197"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:bc788bcb76e77b785e61",
+      "designation": "ГОСТ 10157",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 10157-79",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0062",
+        "xref:0224",
+        "xref:0255"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 10157-2016"
+    },
+    {
+      "document_id": "ext:4824bc079606cf6809a0",
+      "designation": "ГОСТ 10243",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 10243-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0063",
+        "xref:0181",
+        "xref:0204",
+        "xref:0304"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:99e038783cdc238e1ca4",
+      "designation": "ГОСТ 1050",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 1050-2013",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0028",
+        "xref:0148"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:2fdfbfe8099057fca782",
+      "designation": "ГОСТ 1051",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 1051-73",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0029",
+        "xref:0169",
+        "xref:0242"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:5b70f6eebef79f528ccb",
+      "designation": "ГОСТ 12.2.003",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.2.003-91",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0020",
+        "xref:0340"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:03caa1d5237c0edbb887",
+      "designation": "ГОСТ 12.3.002",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 12.3.002-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0021",
+        "xref:0341"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 12.3.002-2014"
+    },
+    {
+      "document_id": "ext:f8d21369652d91ef0dea",
+      "designation": "ГОСТ 12.3.003",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.003-86",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0022",
+        "xref:0342"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:3b7b66ac07958febeece",
+      "designation": "ГОСТ 12.3.004",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.004-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0023",
+        "xref:0343"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:c6c3c287cd48cdb007e7",
+      "designation": "ГОСТ 12.3.005",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.005-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0024",
+        "xref:0344"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:6fe58358e2b235cc9410",
+      "designation": "ГОСТ 12.3.009",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.009-76",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0025",
+        "xref:0348",
+        "xref:0350",
+        "xref:0352"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:8c37592afb2d525047fd",
+      "designation": "ГОСТ 12.3.010",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12.3.010-82",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0026",
+        "xref:0351"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:f67bc94cd333e90d151f",
+      "designation": "ГОСТ 12344",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 12344-2003",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0064",
+        "xref:0158",
+        "xref:0174",
+        "xref:0196"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:a57dc1f55e32269cfd9f",
+      "designation": "ГОСТ 14019",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 14019-2003",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0065",
+        "xref:0163",
+        "xref:0179",
+        "xref:0202"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:900981ee15786327bd56",
+      "designation": "ГОСТ 14782",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 14782-86",
+      "edition_match": "undated_reference_candidate",
+      "occurrence_ids": [
+        "xref:0264"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ Р 55724-2013"
+    },
+    {
+      "document_id": "ext:09227e056cfd2ef42ff3",
+      "designation": "ГОСТ 1497",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 1497-84",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0030",
+        "xref:0298"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 1497-2023"
+    },
+    {
+      "document_id": "ext:6e3f8cdbb3a3ad8a2191",
+      "designation": "ГОСТ 15150",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 15150-69",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0066"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:25eadbcffacba5f76977",
+      "designation": "ГОСТ 17410",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 17410-78",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0067",
+        "xref:0211",
+        "xref:0324"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 17410-2022"
+    },
+    {
+      "document_id": "ext:7ebbfe984efb0d76e820",
+      "designation": "ГОСТ 1778",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 1778-70",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0031",
+        "xref:0187",
+        "xref:0206"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 1778-2022"
+    },
+    {
+      "document_id": "ext:4a8601e9db5d783720a5",
+      "designation": "ГОСТ 18442",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 18442-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0068",
+        "xref:0274",
+        "xref:0322",
+        "xref:0332"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:df45218c754f3ea673ee",
+      "designation": "ГОСТ 19040",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 19040-81",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0069"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:ef4e6d9fde1a74d4e432",
+      "designation": "ГОСТ 19281",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 19281-2014",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0070",
+        "xref:0153"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 19281-2025"
+    },
+    {
+      "document_id": "ext:44c6e3a32900f75d83ce",
+      "designation": "ГОСТ 2.308",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 2.308-2011",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0016",
+        "xref:0125"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ Р 2.308-2023"
+    },
+    {
+      "document_id": "ext:4906569b27bf16552c58",
+      "designation": "ГОСТ 20072",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 20072-74",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0071",
+        "xref:0151"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:1e95091233cb82576606",
+      "designation": "ГОСТ 21105",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 21105-87",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0072",
+        "xref:0270",
+        "xref:0320",
+        "xref:0330"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ Р 56512-2015"
+    },
+    {
+      "document_id": "ext:32e4cf7c331d5b4d8921",
+      "designation": "ГОСТ 2246",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2246-70",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0032",
+        "xref:0213",
+        "xref:0218",
+        "xref:0221"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:0be1fb408d19ad1e97c2",
+      "designation": "ГОСТ 22727",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 22727-88",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0073",
+        "xref:0143"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:52567566df0595278d69",
+      "designation": "ГОСТ 2284",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2284-79",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0033"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:4bbaf014a51ef523b092",
+      "designation": "ГОСТ 23949",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 23949-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0074",
+        "xref:0220"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:569f983ec3353ff8b836",
+      "designation": "ГОСТ 24297",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 24297-2013",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0075",
+        "xref:0216",
+        "xref:0225",
+        "xref:0290"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:1a903ab5a0a69141e79b",
+      "designation": "ГОСТ 24507",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 24507-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0076",
+        "xref:0141"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:8257052c5d6eeec30989",
+      "designation": "ГОСТ 2590",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2590-2006",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0034",
+        "xref:0170"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:d70292e567fc5c939140",
+      "designation": "ГОСТ 2601",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 2601-84",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0035"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ Р ИСО 857-1-2009; ГОСТ Р ИСО 17659-2009; ГОСТ Р 58904-2020"
+    },
+    {
+      "document_id": "ext:7887b49866884fc4c870",
+      "designation": "ГОСТ 26828",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 26828-86",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0077",
+        "xref:0306",
+        "xref:0353"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:a48bd72448586d057d15",
+      "designation": "ГОСТ 2789",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 2789-73",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0036"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:de53aaba7e9915c0e72f",
+      "designation": "ГОСТ 28269",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 28269-89",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0078",
+        "xref:0358"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:90a0f130f6d20649c1b7",
+      "designation": "ГОСТ 28702",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ГОСТ 28702-90",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0079"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ Р 55614-2013"
+    },
+    {
+      "document_id": "ext:3d281db660bf1811acf5",
+      "designation": "ГОСТ 3619",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 3619-89",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0037",
+        "xref:0233"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:713a75d874e248f3f478",
+      "designation": "ГОСТ 3728",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 3728-78",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0038",
+        "xref:0162",
+        "xref:0178",
+        "xref:0201",
+        "xref:0300"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 3728-2026"
+    },
+    {
+      "document_id": "ext:1eb28e26a639618e2949",
+      "designation": "ГОСТ 3845",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 3845-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0039",
+        "xref:0184",
+        "xref:0212"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 3845-2017"
+    },
+    {
+      "document_id": "ext:ed6cf730436e32f808fe",
+      "designation": "ГОСТ 427",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 427-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0027",
+        "xref:0239"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:fb987a64513d96be3cd4",
+      "designation": "ГОСТ 4543",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 4543-71",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0040",
+        "xref:0150"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 4543-2016"
+    },
+    {
+      "document_id": "ext:117162421770ff742d40",
+      "designation": "ГОСТ 5264",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 5264-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0041"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:2f6eb8445e479bf0b531",
+      "designation": "ГОСТ 5520",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 5520-79",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0042",
+        "xref:0149"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 5520-2017"
+    },
+    {
+      "document_id": "ext:03d082ff1cca048bd87d",
+      "designation": "ГОСТ 5639",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 5639-82",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0043"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:b72b572d6fdd2627172e",
+      "designation": "ГОСТ 6032",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 6032-2003",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0044",
+        "xref:0296"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 6032-2017"
+    },
+    {
+      "document_id": "ext:c2b28ef1e5be7fcae6da",
+      "designation": "ГОСТ 6533",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 6533-78",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0045",
+        "xref:0132",
+        "xref:0237"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:6b266d17b473e147fffb",
+      "designation": "ГОСТ 6996",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 6996-66",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0046",
+        "xref:0291",
+        "xref:0295",
+        "xref:0297",
+        "xref:0299",
+        "xref:0301",
+        "xref:0303"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:cca43eeeaa6c6df45a48",
+      "designation": "ГОСТ 7417",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 7417-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0047",
+        "xref:0168",
+        "xref:0241"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:60eca62f8ad03db17433",
+      "designation": "ГОСТ 7512",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 7512-82",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0048",
+        "xref:0260",
+        "am6:ref:3"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:64f8ccf6f9d7ffad6627",
+      "designation": "ГОСТ 7564",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 7564-97",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0049",
+        "xref:0288"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 7564-2026"
+    },
+    {
+      "document_id": "ext:b6926883974a7c987831",
+      "designation": "ГОСТ 8479",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 8479-70",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0050",
+        "xref:0138"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:dd64e59a6e05269410ba",
+      "designation": "ГОСТ 8694",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8694-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0051",
+        "xref:0161",
+        "xref:0200"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 8694-2022"
+    },
+    {
+      "document_id": "ext:1c984780ceba8ef2903c",
+      "designation": "ГОСТ 8695",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8695-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0052",
+        "xref:0160",
+        "xref:0177",
+        "xref:0199"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 8695-2022"
+    },
+    {
+      "document_id": "ext:ecfa2eb281265db49a2c",
+      "designation": "ГОСТ 8731",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 8731-74",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0053",
+        "xref:0190",
+        "xref:0226"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 8731-2025"
+    },
+    {
+      "document_id": "ext:462f2d998ae4550ff099",
+      "designation": "ГОСТ 8733",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 8733-74",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0054",
+        "xref:0191",
+        "xref:0227"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:ef35fc82d798f29a31ef",
+      "designation": "ГОСТ 9.014",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9.014-78",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0017",
+        "xref:0356"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:0b6258b1dbf79d61c104",
+      "designation": "ГОСТ 9.032",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9.032-74",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0018",
+        "xref:0354"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 35094-2024"
+    },
+    {
+      "document_id": "ext:5ab064001d67cd00f7dc",
+      "designation": "ГОСТ 9.104",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9.104-79",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0019",
+        "xref:0355"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 9.104-2018"
+    },
+    {
+      "document_id": "ext:9893efc8e68fa687b017",
+      "designation": "ГОСТ 9012",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9012-59",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0055",
+        "xref:0185"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:c1d841cb2bd866b66fb1",
+      "designation": "ГОСТ 9087",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9087-81",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0056",
+        "xref:0215",
+        "xref:0223"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:2401d8fd459d0c997675",
+      "designation": "ГОСТ 9454",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "replaced",
+      "examined_edition": "ГОСТ 9454-78",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0057",
+        "xref:0176",
+        "xref:0198",
+        "xref:0302"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 9454-2025"
+    },
+    {
+      "document_id": "ext:3e05e261f53b303bcb7d",
+      "designation": "ГОСТ 9466",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9466-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0058",
+        "xref:0222"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:79e8417064865cabf262",
+      "designation": "ГОСТ 9467",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9467-75",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0059",
+        "xref:0214",
+        "xref:0219",
+        "xref:0245"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:51513e361fc5ae09f6c1",
+      "designation": "ГОСТ 9651",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ 9651-84",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0060",
+        "xref:0165",
+        "xref:0182",
+        "xref:0205"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:f9fd3a495b3ee53fa0e1",
+      "designation": "ГОСТ Р 52222",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 52222-2004",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0080"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:e3397c7f060e2f587478",
+      "designation": "ГОСТ Р 52630",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "cancelled",
+      "examined_edition": "ГОСТ Р 52630-2012",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0081",
+        "xref:0293"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "ГОСТ 34347-2017"
+    },
+    {
+      "document_id": "ext:2f51a7d0025e818fe51f",
+      "designation": "ГОСТ Р 55614",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55614-2013",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0082"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "-"
+    },
+    {
+      "document_id": "ext:b4b33b80b1927bd94e7a",
+      "designation": "ГОСТ Р 55682",
+      "source_layer": "historical",
+      "entity_kind": "standard_series",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0083"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:992b652ba14aa0516360",
+      "designation": "ГОСТ Р 55682.2",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.2-2017",
+      "edition_match": "undated_reference_candidate",
+      "occurrence_ids": [
+        "xref:0136",
+        "xref:0137",
+        "xref:0167"
+      ],
+      "action": "resolve_citation_before_applicability",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:1cfdaa68d4d8f20bb475",
+      "designation": "ГОСТ Р 55682.5",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.5-2017",
+      "edition_match": "undated_reference_candidate",
+      "occurrence_ids": [
+        "xref:0231",
+        "xref:0236",
+        "xref:0240",
+        "xref:0247",
+        "xref:0248",
+        "xref:0251"
+      ],
+      "action": "resolve_citation_before_applicability",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:8ad1b8af2983f84da4f8",
+      "designation": "ГОСТ Р 55682.6",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55682.6-2017",
+      "edition_match": "undated_reference_candidate",
+      "occurrence_ids": [
+        "xref:0217"
+      ],
+      "action": "resolve_citation_before_applicability",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:cf6305ea3a7359511207",
+      "designation": "ГОСТ Р 55724",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ Р 55724-2013",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0084"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:4695c19bab2f58c353c2",
+      "designation": "И N 23 СД-80",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0120",
+        "xref:0321",
+        "xref:0331",
+        "xref:0335"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Копия актуализированной инструкции 2012 указывает замену исходной. Проверить утверждённый экземпляр и пределы применения.",
+      "successor_candidate": "И 23 СД-80* (2012)"
+    },
+    {
+      "document_id": "ext:96a04053835e9333ac45",
+      "designation": "Извещение БВАИ.150-2014",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Извещение БВАИ.150-2014",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0010"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма."
+    },
+    {
+      "document_id": "ext:6c0e167a2ea40063bf7e",
+      "designation": "Извещение БВАИ.184-2015",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Извещение БВАИ.184-2015",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0012"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма."
+    },
+    {
+      "document_id": "ext:51123778d2d855887bdb",
+      "designation": "Извещение БВАИ.В3-2011",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Извещение БВАИ.В3-2011",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0008"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Извещение идентифицировано в предисловии предоставленного СТО; отдельный оригинал не найден. Запись происхождения, не действующая норма."
+    },
+    {
+      "document_id": "ext:510588383756b341c0ea",
+      "designation": "ОСТ 108.004.101",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.004.101-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0103",
+        "xref:0275",
+        "xref:0323",
+        "xref:0333"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Карточка подтверждает обозначение и вид документа; статус скрыт. Запросить держателя."
+    },
+    {
+      "document_id": "ext:19ed96e5e953600a716a",
+      "designation": "ОСТ 108.004.109",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.004.109-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0104",
+        "xref:0271"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Отраслевой стандарт: коммерческая карточка не удостоверяет действительность."
+    },
+    {
+      "document_id": "ext:3c7792cb8b78e960941e",
+      "designation": "ОСТ 108.004.110",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.004.110-87",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0106",
+        "xref:0261",
+        "xref:0315"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Подтверждена идентичность, статус в коммерческой версии закрыт."
+    },
+    {
+      "document_id": "ext:e11e9429bc8344888c22",
+      "designation": "ОСТ 108.030.113",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.030.113-87",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0107",
+        "xref:0139"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Идентифицирована редакция с изменениями; статус не установлен."
+    },
+    {
+      "document_id": "ext:87c10460a2bb69909ec7",
+      "designation": "ОСТ 108.030.133",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.030.133-84",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0003"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "СТО ЦКТИ 10.002-2007"
+    },
+    {
+      "document_id": "ext:ae30bd030a1c05b63c74",
+      "designation": "ОСТ 108.030.40",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.030.40-79",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0002"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "СТО ЦКТИ 10.002-2007"
+    },
+    {
+      "document_id": "ext:57c1c95307c7c08d1770",
+      "designation": "ОСТ 108.885.01",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.885.01-96",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0108",
+        "xref:0325"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Найдена точная редакция и её альтернативное обозначение; требуется подтверждение держателя."
+    },
+    {
+      "document_id": "ext:8f9c8c15785302005104",
+      "designation": "ОСТ 108.958.03",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 108.958.03-96",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0109",
+        "xref:0142"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Точное обозначение идентифицировано; статус не определён в открытой карточке."
+    },
+    {
+      "document_id": "ext:6f28c4abd994a387664c",
+      "designation": "ОСТ 24.948.02",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ОСТ 24.948.02-99",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0102"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Найдены упоминания продукции; оригинал и текущие изменения не подтверждены."
+    },
+    {
+      "document_id": "ext:4d3ac899fe390b2cb5c8",
+      "designation": "ПБ 03-273",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ПБ 03-273-99",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0085",
+        "xref:0294"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Перечень предприятия сообщает окончание 28.06.2026; изменения законодательства о сварке требуют проверки точного акта. Не присваивать статус автоматически."
+    },
+    {
+      "document_id": "ext:4b5d401821a00892b6d4",
+      "designation": "ПБ 10-574",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ПБ 10-574-03",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0305"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Ссылка без года. ПБ 10-574-03 — кандидат, по справочной копии утратил силу в 2014; нынешняя ФНП требует отдельного разрешения."
+    },
+    {
+      "document_id": "ext:812d5b7cf3b6485fad43",
+      "designation": "ПНАЭ Г-7-015",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "withdrawn_in_rf",
+      "examined_edition": "ПНАЭ Г-7-015-89",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0105"
+      ],
+      "action": "review_affected_requirements_no_automatic_substitution",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "ПНАЭ Г-7-015-89 признан не подлежащим применению в РФ приказом Ростехнадзора №360 от 13.08.2018. Это также ставит под вопрос редакторскую ссылку на замену в исходном PDF."
+    },
+    {
+      "document_id": "ext:1d65a3f7f78073548298",
+      "designation": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Письмо Ростехнадзора N 10-51/2104/4 от 16.07.2007",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0007"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Письмо указано на первой странице СТО; самостоятельный оригинал не найден."
+    },
+    {
+      "document_id": "ext:2bca4377d2c9e04f1e56",
+      "designation": "Правила технической эксплуатации электроустановок потребителей",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ Минэнерго России от 13.01.2003 № 6",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0346"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Приказ №6 датирован 13.01.2003, 22.01.2003 — дата регистрации. П.2 приказа №811 от 12.08.2022 отменяет №6. Дату источника сохранить, связь с истинной редакцией — кандидат.",
+      "successor_candidate": "Приказ Минэнерго России от 12.08.2022 № 811"
+    },
+    {
+      "document_id": "ext:934fe2cdcb4c27973522",
+      "designation": "Приказ Минэнерго России от 22.01.03 N 6",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "cancelled",
+      "examined_edition": "Приказ Минэнерго России от 13.01.2003 № 6",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0347"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Приказ №6 датирован 13.01.2003, 22.01.2003 — дата регистрации. П.2 приказа №811 от 12.08.2022 отменяет №6. Дату источника сохранить, связь с истинной редакцией — кандидат.",
+      "successor_candidate": "Приказ Минэнерго России от 12.08.2022 № 811"
+    },
+    {
+      "document_id": "ext:ba80a503f4fdd7178614",
+      "designation": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ 02.12.2011",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0009"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения."
+    },
+    {
+      "document_id": "ext:d9c39c2a6970477acba0",
+      "designation": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ 24.04.2014",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0011"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения."
+    },
+    {
+      "document_id": "ext:8d471f9d44872c6fa518",
+      "designation": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ от 30.05.2016 N 212",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0013"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Приказ указан в исходном PDF СТО; отдельный текст не получен. Не извлекать универсальный статус из факта утверждения изменения."
+    },
+    {
+      "document_id": "ext:b4fe5010bb82739694f0",
+      "designation": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "source_layer": "historical",
+      "entity_kind": "provenance_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ ОАО НПО ЦКТИ от 30.07.2007 N 263",
+      "edition_match": "exact_identifier",
+      "occurrence_ids": [
+        "xref:0001"
+      ],
+      "action": "retain_provenance_verify_original_if_needed",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Реквизиты приказа №263 подтверждены перечнем держателя; это подтверждение происхождения, не отдельный статус приказа."
+    },
+    {
+      "document_id": "ext:f5f7c0c8489619c6b369",
+      "designation": "РД 03-606",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 03-606-03",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0093",
+        "xref:0154",
+        "xref:0156",
+        "xref:0171",
+        "xref:0172",
+        "xref:0192",
+        "xref:0194",
+        "xref:0258",
+        "xref:0308",
+        "xref:0313",
+        "xref:0314",
+        "xref:0317",
+        "xref:0318",
+        "xref:0319",
+        "xref:0327",
+        "xref:0328"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Отмена РД 03-606-03 с 01.01.2021 подтверждается копией письма Ростехнадзора и правовой БД. Получить первичный отменяющий акт; анализ всех ссылок ВИК, не подменять нормы."
+    },
+    {
+      "document_id": "ext:1d7bde676f115b9d503d",
+      "designation": "РД 03-615",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 03-615-03",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0086",
+        "xref:0126",
+        "xref:0243",
+        "xref:0249",
+        "xref:0256",
+        "xref:0289",
+        "xref:0292"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Справочная БД указывает прекращение с 01.03.2027, старый перечень предприятия — 29.02.2024. Изменение №66 от 29.01.2026 продлевает срок №2355. Проверить официальную актуальную редакцию.",
+      "watch_date": "2027-03-01"
+    },
+    {
+      "document_id": "ext:f606b701015bcd2e93a7",
+      "designation": "РД 10-249",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 10-249-98",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0087",
+        "xref:0128",
+        "xref:0230",
+        "xref:0234",
+        "xref:0235",
+        "xref:0238",
+        "xref:0338"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Справочная база указывает действующий; перечень экзаменационных материалов Ростехнадзора содержит РД, но не подтверждает обязательность или текущую силу."
+    },
+    {
+      "document_id": "ext:38974e41985607a0a693",
+      "designation": "РД 10-577",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 10-577-03",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0088"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "База указывает отмену с 01.01.2021 по постановлению №1192. Добрать первичный акт."
+    },
+    {
+      "document_id": "ext:2202b93d3ecd444731f2",
+      "designation": "РД 13-03",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 13-03-2006",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0089"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено."
+    },
+    {
+      "document_id": "ext:a207697148d2c13f905b",
+      "designation": "РД 13-05",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 13-05-2006",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0090",
+        "xref:0272",
+        "xref:0311"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено."
+    },
+    {
+      "document_id": "ext:762a84e95dc013464024",
+      "designation": "РД 13-06",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 13-06-2006",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0091",
+        "xref:0277",
+        "xref:0312",
+        "xref:0326"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Методические рекомендации по приказу №1072. Идентифицированы, отдельное подтверждение действительности/применимости не получено."
+    },
+    {
+      "document_id": "ext:38dd06be8202bdb39e52",
+      "designation": "РД 153-34.1-003",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 153-34.1-003-01",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0097",
+        "xref:0098",
+        "xref:0135"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Справочная карточка (актуализация 2021) указывает действующий; нужны держатель и изменения."
+    },
+    {
+      "document_id": "ext:24f7580d8beebd193fcd",
+      "designation": "РД 153-34.1-17.461",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 153-34.1-17.461-00",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0096",
+        "xref:0276"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Вторичная карточка называет действующим, первичный источник не найден."
+    },
+    {
+      "document_id": "ext:b581a38654cb3bceb4bb",
+      "designation": "РД 24.031.22",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 24.031.22-90",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0004"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "СТО ЦКТИ 10.002-2007"
+    },
+    {
+      "document_id": "ext:48d0d0b942dc55dec021",
+      "designation": "РД 24.031.23",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 24.031.23-90",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0005"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "СТО ЦКТИ 10.002-2007"
+    },
+    {
+      "document_id": "ext:6d6dd89776ea4807bf86",
+      "designation": "РД 24.982.101",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 24.982.101-89",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0092",
+        "xref:0357"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Найдено применение в руководстве изготовителя; не доказательство статуса РД."
+    },
+    {
+      "document_id": "ext:fa0b52c4fdb697f4ebe4",
+      "designation": "РД 2730.940.102",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 2730.940.102-92",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0099",
+        "xref:0244",
+        "xref:0246",
+        "xref:0250",
+        "xref:0254",
+        "xref:0284",
+        "xref:0285"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Идентифицирован документ ЦНИИТМАШ; статус и изменения подтвердить у держателя."
+    },
+    {
+      "document_id": "ext:6b872a34feb8e921611d",
+      "designation": "РД 2730.940.103",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 2730.940.103-92",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0100",
+        "xref:0257",
+        "xref:0259",
+        "xref:0263",
+        "xref:0267",
+        "xref:0273",
+        "xref:0278",
+        "xref:0281",
+        "xref:0283",
+        "xref:0286",
+        "xref:0287",
+        "xref:0310"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Идентифицирован документ ЦНИИТМАШ; статус и изменения подтвердить у держателя."
+    },
+    {
+      "document_id": "ext:359bae9af725189df038",
+      "designation": "РД 34 10.122",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 34 10.122-94",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0123",
+        "xref:0282"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Справочник указывает действующий, но не первичный российский реестр."
+    },
+    {
+      "document_id": "ext:fbf961168236b4627da9",
+      "designation": "РД 34.17.302",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РД 34.17.302-97",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0094",
+        "xref:0095",
+        "xref:0265",
+        "xref:0266",
+        "xref:0268",
+        "xref:0269",
+        "xref:0316"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Карточка указывает действующий; подтвердить у держателя."
+    },
+    {
+      "document_id": "ext:f48caadb26797c3fca9f",
+      "designation": "РТМ 108.004.56",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "РТМ 108.004.56-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0101",
+        "xref:0309"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Идентифицировано упоминание в другом РД; оригинал и действительность не установлены."
+    },
+    {
+      "document_id": "ext:5c92cc3b7f0a920c7b56",
+      "designation": "СДОС-01",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СДОС-01-2008",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0113",
+        "xref:0262"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Карточка называет действующим; не подтверждён режим обязательности и актуальная редакция."
+    },
+    {
+      "document_id": "ext:eb359572ab6a2367be29",
+      "designation": "СТО ЦКТИ 10.003",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 10.003-2007",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0110",
+        "xref:0127",
+        "xref:0131",
+        "xref:0232"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:c4de41399e71affec4a8",
+      "designation": "СТО ЦКТИ 462.01",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 462.01-2009",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0252"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:c02ded16fe6d934acb11",
+      "designation": "СТО ЦКТИ 462.05",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 462.05-2009",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0253"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:11a2ed79167961de26d4",
+      "designation": "СТО ЦКТИ 504.01",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 504.01-2009",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0111",
+        "xref:0133"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:335e92ef7422cc5169ed",
+      "designation": "СТО ЦКТИ 504.02",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СТО ЦКТИ 504.02-2009",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0112",
+        "xref:0134"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:64aa8fb8fc90682835a0",
+      "designation": "ТР ТС 032/2013",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ТР ТС 032/2013",
+      "edition_match": "exact_identifier",
+      "occurrence_ids": [
+        "xref:0014",
+        "xref:0129",
+        "xref:0339",
+        "xref:0345"
+      ],
+      "action": "resolve_citation_before_applicability",
+      "applicability_to_source_requirements": "not_assessed"
+    },
+    {
+      "document_id": "ext:7205c5c1474052e249be",
+      "designation": "ТУ 108-970",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 108-970-90",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0006"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "successor_candidate": "СТО ЦКТИ 10.002-2007"
+    },
+    {
+      "document_id": "ext:798cc0bf399d7b3e59a4",
+      "designation": "ТУ 1301-039-00212179",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 1301-039-00212179-2010",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0122"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Титульный лист копии содержит срок до 01.01.2013; завод указывает производство по ТУ. Нужен документ продления/изменения от держателя ЦНИИТМАШ."
+    },
+    {
+      "document_id": "ext:9deb28be86446362c0f4",
+      "designation": "ТУ 1310-030-00212179",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 1310-030-00212179-2007",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0121"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Изготовитель указывает выпуск по ТУ; держатель должен подтвердить действующую редакцию."
+    },
+    {
+      "document_id": "ext:f80b54e9ad2916b4c06c",
+      "designation": "ТУ 14-1-1529",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0140"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Без года; найдены варианты -93 в старом СТО и -2003 в каталоге продукции. Не объединять автоматически."
+    },
+    {
+      "document_id": "ext:782b9b64b4b52a7a7444",
+      "designation": "ТУ 14-14-1059",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "source_only",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 14-14-1059-80",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0116"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Релевантный внешний документ не обнаружен; запросить точную редакцию ТУ у изготовителя/держателя."
+    },
+    {
+      "document_id": "ext:aa6c8a9c1ff0eb4cc26a",
+      "designation": "ТУ 14-3-190",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "candidate_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 14-3-190-2004",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0114",
+        "xref:0145",
+        "xref:0189",
+        "xref:0228"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Руководство изготовителя подтверждает использование ТУ; статус и изменения не подтверждены."
+    },
+    {
+      "document_id": "ext:cae6208c64e5ccefd2d8",
+      "designation": "ТУ 14-3Р-55",
+      "source_layer": "historical",
+      "entity_kind": "unresolved_designation",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0146",
+        "xref:0329"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Написания 3Р/ЗР и год требуют установления по оригиналу ТУ, сохранены отдельно. Не объединять ID."
+    },
+    {
+      "document_id": "ext:1ca475d67c2c90f5f725",
+      "designation": "ТУ 14-ЗР-55",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "ТУ 14-ЗР-55-2001",
+      "edition_match": "exact_cited_edition",
+      "occurrence_ids": [
+        "xref:0115",
+        "xref:0144",
+        "xref:0155",
+        "xref:0157",
+        "xref:0164",
+        "xref:0166",
+        "xref:0173",
+        "xref:0180",
+        "xref:0183",
+        "xref:0186",
+        "xref:0188",
+        "xref:0193",
+        "xref:0195",
+        "xref:0203",
+        "xref:0207",
+        "xref:0208",
+        "xref:0209",
+        "xref:0210",
+        "xref:0229",
+        "xref:0334"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Написания 3Р/ЗР и год требуют установления по оригиналу ТУ, сохранены отдельно. Не объединять ID."
+    },
+    {
+      "document_id": "ext:2be699705dea4be4a9b1",
+      "designation": "Технические условия погрузки и крепления грузов",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": null,
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0349"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "В СТО нет номера и года. ЦМ-943 от 27.05.2003 — кандидат по тематике, не доказано совпадение ссылки."
+    },
+    {
+      "document_id": "ext:9a0fb0f556eb1276a805",
+      "designation": "ФНП",
+      "source_layer": "historical",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ Ростехнадзора от 15.12.2020 № 536",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "xref:0015",
+        "xref:0124",
+        "xref:0130",
+        "xref:0307",
+        "xref:0336",
+        "xref:0337"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "СТО цитирует прежнее название без номера. №536 от 15.12.2020 — современный кандидат; по п.2 срок до 01.01.2027. Проект 04.12.2026 предлагает продление, принятие не подтверждено; повторить проверку после 01.01.2027.",
+      "watch_date": "2027-01-01"
+    },
+    {
+      "document_id": "am6:ext:gost-iso-17636-2-2017",
+      "designation": "ГОСТ ISO 17636-2-2017",
+      "source_layer": "amendment_6",
+      "entity_kind": "normative_document",
+      "review_state": "official_evidence",
+      "status_for_examined_edition": "active",
+      "examined_edition": "ГОСТ ISO 17636-2-2017",
+      "edition_match": "exact_identifier",
+      "occurrence_ids": [
+        "am6:ref:1",
+        "am6:ref:4"
+      ],
+      "action": "verify_applicability_to_exact_requirement",
+      "applicability_to_source_requirements": "not_assessed",
+      "watch_date": "2027-03-01",
+      "finding": "По записи 9.4 срок до 01.03.2027 указан в перечне Росстандарта; повторно проверить редакцию и статус. Не назначать замену автоматически."
+    },
+    {
+      "document_id": "am6:ext:rtn-468-2018",
+      "designation": "Методические рекомендации по компьютерной радиографии, приказ Ростехнадзора № 468",
+      "source_layer": "amendment_6",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "Приказ Ростехнадзора от 27.09.2018 № 468",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "am6:ref:2"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Дата 27.09.2018 подтверждается двумя правовыми базами, одна сообщает действующий статус. Официальный текст/реестр не найден; дата извещения сохранена отдельно."
+    },
+    {
+      "document_id": "am6:ext:sdank-01-2020",
+      "designation": "СДАНК-01-2020",
+      "source_layer": "amendment_6",
+      "entity_kind": "normative_document",
+      "review_state": "secondary_evidence",
+      "status_for_examined_edition": "not_verified",
+      "examined_edition": "СДАНК-01-2020",
+      "edition_match": "identity_requires_review",
+      "occurrence_ids": [
+        "am6:ref:5"
+      ],
+      "action": "resolve_edition_and_verify_holder_status",
+      "applicability_to_source_requirements": "not_assessed",
+      "finding": "Копия СДАНК-01-2020 содержит изменение от 09.02.2021 №102-БНС. Проверить действующую редакцию у держателя; не утверждать применимость."
+    }
+  ],
+  "policy": "Statuses are for examined editions, not applicability or legal advice; no automatic normative replacement or computation approval."
+}

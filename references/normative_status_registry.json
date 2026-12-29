@@ -3,7 +3,7 @@
   "checked_on": "2026-12-29",
   "base_commit": "50189162b5264c0c4f2e30f29a92ba768ed36522",
   "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
-  "scope": "stage9_6_status_evidence_review",
+  "scope": "stage9_7_technical_acceptance_with_normative_restrictions",
   "historical_references_unchanged": true,
   "primary": {
     "document_id": "doc:sto-ckti-10-002-2007",
@@ -73,7 +73,7 @@
       }
     ],
     "applicability_to_source_requirements": "not_assessed",
-    "note": "Производная редакция 1–6 опубликована; проход по всем внешним сущностям выполнен. Актуальность конкретных редакций и применимость ряда ссылок остаются не удостоверены. См. аудит 9.6.",
+    "note": "Производная редакция 1–6 собрана и технически проверена в указанном объёме. Применимость, официальный статус полной редакции и подписанного оригинала не удостоверены. Выпуск для нормативных/расчётных решений заблокирован.",
     "catalog_status": "listed_by_issuer",
     "edition_gap": {
       "source_changes": [
@@ -6184,5 +6184,22 @@
     ],
     "full_search_pass_complete": true,
     "all_current_validity_verified": false
+  },
+  "stage9_7": {
+    "acceptance_report": "reports/STAGE9_7_ACCEPTANCE.json",
+    "baseline_manifest": "reports/STAGE9_7_BASELINE.json",
+    "action_registry": "references/normative_release_actions.json",
+    "technical_data_acceptance": "passed_in_checked_scope",
+    "browser_acceptance_1_6": "pending_machine_report",
+    "normative_release": "blocked",
+    "published_stage9_6_commit": "17fd80fcf7604c709c38a65bb21ee7129a3a6cbd",
+    "reviewed_external_documents": 140,
+    "status_counts_for_examined_editions": {
+      "not_verified": 64,
+      "active": 50,
+      "replaced": 18,
+      "withdrawn_in_rf": 6,
+      "cancelled": 2
+    }
   }
 }
