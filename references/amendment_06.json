@@ -11,10 +11,10 @@
   },
   "effective_date": "2024-03-01",
   "reason": "Включение требований к проведению контроля методом цифровой радиографии",
-  "state": "transcribed_overlay_not_merged",
+  "state": "integrated_derived_edition_pending_final_acceptance",
   "source": {
-    "filename": "izmeneniya-05.2026.pdf",
-    "sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+    "filename": "Извещение БВАИ 039.2024 об Изменении № 6 СТО ЦКТИ 10.002-2007 Элементы трубные поверхностей..._Текст.pdf",
+    "sha256": "afefcc065b765b9a40c3a62fb48d331274b11394979d9fceb91f8044696d52d0",
     "pages": 2,
     "normative_page": 1,
     "kind": "user_supplied_electronic_reproduction",
@@ -33,7 +33,14 @@
           "text": "ГОСТ ISO 17636-2-2017. Неразрушающий контроль сварных соединений. Радиографический контроль. Часть 2. Способы рентгено- и гаммаграфического контроля с применением цифровых детекторов.",
           "page": 1
         }
-      ]
+      ],
+      "anchor": {
+        "base_document_path": "text/STO_CKTI_10_002_2007_text_scan_v8/document.md",
+        "after_base_line": 49,
+        "base_pdf_page": 5,
+        "base_line_sha256": "d68fcdc0806bc3d482a7d8b65c877062180f3d181cd689196f8dc009e4344adf",
+        "base_line_prefix": "EN 10028-1-2. Листовой с"
+      }
     },
     {
       "id": "am6:op:2",
@@ -60,7 +67,14 @@
           "text": "Возможность использования при выполнении контроля конкретных моделей комплексов компьютерной радиографии должна быть подтверждена заключением специализированной организации в области неразрушающего контроля, с указанием условий и пределов применимости.",
           "page": 1
         }
-      ]
+      ],
+      "anchor": {
+        "base_document_path": "text/STO_CKTI_10_002_2007_text_scan_v8/document.md",
+        "after_base_line": 1627,
+        "base_pdf_page": 67,
+        "base_line_sha256": "4ee086bfa47b635580026eff9ac389123c24d397b6daaf36c994dd44e7d71441",
+        "base_line_prefix": "18.4.2.1. Радиографическ"
+      }
     }
   ],
   "transcription_notes": [
@@ -90,7 +104,9 @@
       "target": "18.4.2.1",
       "meaning_as_stated": "показатель качества цифрового изображения",
       "definition_status": "external_standard_required",
-      "external_document_id": "am6:ext:gost-iso-17636-2-2017"
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017",
+      "char_start": 216,
+      "char_end_exclusive": 220
     },
     {
       "id": "am6:sym:SNR_N",
@@ -101,7 +117,9 @@
       "target": "18.4.2.1",
       "meaning_as_stated": "показатель качества цифрового изображения",
       "definition_status": "external_standard_required",
-      "external_document_id": "am6:ext:gost-iso-17636-2-2017"
+      "external_document_id": "am6:ext:gost-iso-17636-2-2017",
+      "char_start": 222,
+      "char_end_exclusive": 227
     }
   ],
   "external_documents": [
@@ -161,7 +179,10 @@
       "external_document_id": "am6:ext:gost-iso-17636-2-2017",
       "as_cited": "ГОСТ ISO 17636-2-2017",
       "reference_type": "bibliography",
-      "source_page": 1
+      "source_page": 1,
+      "char_start": 0,
+      "char_end_exclusive": 21,
+      "relationship_id": "am6:edge:1"
     },
     {
       "id": "am6:ref:2",
@@ -169,7 +190,10 @@
       "external_document_id": "am6:ext:rtn-468-2018",
       "as_cited": "приказом № 468 от 27.10.2018*",
       "reference_type": "method_permission",
-      "source_page": 1
+      "source_page": 1,
+      "char_start": 459,
+      "char_end_exclusive": 488,
+      "relationship_id": "am6:edge:2"
     },
     {
       "id": "am6:ref:3",
@@ -177,7 +201,10 @@
       "external_document_id": "ext:60eca62f8ad03db17433",
       "as_cited": "ГОСТ 7512-82",
       "reference_type": "sensitivity",
-      "source_page": 1
+      "source_page": 1,
+      "char_start": 157,
+      "char_end_exclusive": 169,
+      "relationship_id": "am6:edge:3"
     },
     {
       "id": "am6:ref:4",
@@ -185,7 +212,10 @@
       "external_document_id": "am6:ext:gost-iso-17636-2-2017",
       "as_cited": "ГОСТ ISO 17636-2-2017",
       "reference_type": "digital_image_quality",
-      "source_page": 1
+      "source_page": 1,
+      "char_start": 258,
+      "char_end_exclusive": 279,
+      "relationship_id": "am6:edge:4"
     },
     {
       "id": "am6:ref:5",
@@ -193,10 +223,69 @@
       "external_document_id": "am6:ext:sdank-01-2020",
       "as_cited": "СДАНК-01-2020",
       "reference_type": "laboratory_attestation",
-      "source_page": 1
+      "source_page": 1,
+      "char_start": 199,
+      "char_end_exclusive": 212,
+      "relationship_id": "am6:edge:5"
     }
   ],
   "historical_registries_unchanged": true,
   "applicability_to_source_requirements": "not_assessed",
-  "checked_on": "2026-12-29"
+  "checked_on": "2026-12-29",
+  "relationships": [
+    {
+      "id": "am6:edge:1",
+      "source_id": "am6:p:1",
+      "target_id": "am6:ext:gost-iso-17636-2-2017",
+      "occurrence_id": "am6:ref:1",
+      "type": "bibliography",
+      "source_pdf_page": 1
+    },
+    {
+      "id": "am6:edge:2",
+      "source_id": "am6:p:2",
+      "target_id": "am6:ext:rtn-468-2018",
+      "occurrence_id": "am6:ref:2",
+      "type": "method_permission",
+      "source_pdf_page": 1
+    },
+    {
+      "id": "am6:edge:3",
+      "source_id": "am6:p:3",
+      "target_id": "ext:60eca62f8ad03db17433",
+      "occurrence_id": "am6:ref:3",
+      "type": "sensitivity",
+      "source_pdf_page": 1
+    },
+    {
+      "id": "am6:edge:4",
+      "source_id": "am6:p:3",
+      "target_id": "am6:ext:gost-iso-17636-2-2017",
+      "occurrence_id": "am6:ref:4",
+      "type": "digital_image_quality",
+      "source_pdf_page": 1
+    },
+    {
+      "id": "am6:edge:5",
+      "source_id": "am6:p:4",
+      "target_id": "am6:ext:sdank-01-2020",
+      "occurrence_id": "am6:ref:5",
+      "type": "laboratory_attestation",
+      "source_pdf_page": 1
+    }
+  ],
+  "symbol_relationships": [
+    {
+      "id": "am6:symedge:SR_B",
+      "source_id": "am6:sym:SR_B",
+      "target_id": "am6:p:3",
+      "type": "occurs_in"
+    },
+    {
+      "id": "am6:symedge:SNR_N",
+      "source_id": "am6:sym:SNR_N",
+      "target_id": "am6:p:3",
+      "type": "occurs_in"
+    }
+  ]
 }

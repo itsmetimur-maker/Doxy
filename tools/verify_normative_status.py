@@ -25,8 +25,8 @@ for x in rows:
 check(dict(collections.Counter(x['review_state'] for x in rows))==s['counts'],'counts')
 g=s['primary']['edition_gap']
 check(sorted(set(g['issuer_listed_changes'])-set(g['source_changes']))==g['missing_changes'],'amendment gap')
-check(g['missing_changes']==[6] and g['change_text_loaded'],'unresolved amendment')
-check(s['release_gate']['state']=='blocked' and s['release_gate']['reason']=='amendment_6_not_integrated','release gate')
+check(g['missing_changes']==[6] and g['change_text_loaded'],'historical amendment gap preserved')
+check(s['release_gate']['state']=='blocked' and s['release_gate']['reason']=='pending_normative_review_and_final_acceptance','release gate')
 catalogs={c['filename']:c for c in s['issuer_catalogs']}
 check(len(catalogs)==3,'issuer catalogs')
 for x in [s['primary']]+rows:
@@ -52,7 +52,7 @@ am=read(g['amendment_overlay'])
 check(am['source']['sha256']==g['amendment_source_sha256'],'amendment source hash')
 check(am['effective_date']==g['change_effective_date'] and am['approval_order']==g['change_approval_order'],'amendment provenance')
 check(am['base_document_id']==r['source_document_id'] and am['number']==6,'amendment identity')
-check(am['state']=='transcribed_overlay_not_merged','overlay state')
+check(am['state']=='integrated_derived_edition_pending_final_acceptance','overlay state')
 check([(x['operation'],x['target'],len(x['paragraphs'])) for x in am['operations']]==[('append','2',1),('append','18.4.2.1',4)],'amendment operations')
 pars={p['id']:p for o in am['operations'] for p in o['paragraphs']}
 ids={x['id'] for x in am['external_documents']}
@@ -63,4 +63,4 @@ for x in am['reference_occurrences']:
 check({x['notation'] for x in am['symbols']}=={'SR_B','SNR_N'},'overlay symbols')
 for x in am['symbols']:
  check(x['notation'] in pars[x['paragraph_id']]['text'] and x['external_document_id'] in ids,'symbol context')
-print('PASS: amendment 6 overlay, 2 operations, 5 paragraphs, 5 references, 2 symbols; canonical edition remains blocked')
+print('PASS: amendment 6 overlay, 2 operations, 5 paragraphs, 5 references, 2 symbols; derived edition integrated; release remains blocked')

@@ -3,7 +3,7 @@
   "checked_on": "2026-12-29",
   "base_commit": "1fded868a0fff68f251d60d290729b68838464d1",
   "source_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
-  "scope": "stage9_3_gost_status_review_and_stage9_4_amendment_transcription",
+  "scope": "stage9_5_derived_edition_integration",
   "historical_references_unchanged": true,
   "primary": {
     "document_id": "doc:sto-ckti-10-002-2007",
@@ -73,7 +73,7 @@
       }
     ],
     "applicability_to_source_requirements": "not_assessed",
-    "note": "Изменение 6 получено и визуально сверено, отдельный слой не объединён с исходной редакцией 1–5. Применимость не удостоверена.",
+    "note": "Историческая редакция 1–5 сохранена; изменение №6 подключено к производной редакции 1–6. Официальность и применимость итогового набора не удостоверены.",
     "catalog_status": "listed_by_issuer",
     "edition_gap": {
       "source_changes": [
@@ -102,9 +102,18 @@
         "number": "77",
         "date": "2024-02-26"
       },
-      "impact_assessment": "transcribed_overlay_pending_integration",
+      "impact_assessment": "integrated_derived_edition_pending_final_acceptance",
       "amendment_overlay": "references/amendment_06.json",
-      "amendment_source_sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2"
+      "amendment_source_sha256": "afefcc065b765b9a40c3a62fb48d331274b11394979d9fceb91f8044696d52d0",
+      "assembled_changes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "derived_edition_manifest": "text/STO_CKTI_10_002_2007_text_scan_v8/edition_changes_1_6.json"
     }
   },
   "counts": {
@@ -4289,7 +4298,7 @@
   ],
   "release_gate": {
     "state": "blocked",
-    "reason": "amendment_6_not_integrated",
+    "reason": "pending_normative_review_and_final_acceptance",
     "applies_to": "current_edition_claim",
     "historical_read_only_allowed": true
   },
@@ -4386,5 +4395,27 @@
     "exact_date_occurrences": 21,
     "other_occurrences": 32,
     "method": "Exact edition identity, official registry card, and candidate successor card; no automatic replacement"
+  },
+  "stage9_5": {
+    "derived_edition_manifest": "text/STO_CKTI_10_002_2007_text_scan_v8/edition_changes_1_6.json",
+    "external_documents_added": 3,
+    "reference_occurrences_added": 5,
+    "reference_relationships_added": 5,
+    "symbol_records_added": 2,
+    "historical_counts_preserved": true,
+    "amendment_status_counts": {
+      "official_evidence": 1,
+      "secondary_evidence": 2
+    },
+    "historical_status_counts": {
+      "pending": 50,
+      "official_evidence": 84,
+      "secondary_evidence": 3
+    },
+    "combined_status_counts": {
+      "official_evidence": 85,
+      "secondary_evidence": 5,
+      "pending": 50
+    }
   }
 }
