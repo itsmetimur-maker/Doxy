@@ -1,0 +1,41 @@
+{
+  "schema": "ntd.derived_edition.v1",
+  "edition_id": "edition:sto-ckti-10-002-2007:derived-changes-1-6",
+  "base_edition_id": "edition:sto-ckti-10-002-2007:compiled-changes-1-5-uploaded-pdf",
+  "base_document_id": "doc:sto-ckti-10-002-2007",
+  "base_document_path": "text/STO_CKTI_10_002_2007_text_scan_v8/document.md",
+  "base_text_sha256": "f6407c1f4e6e4f5744092bf85d65633125b30096b84499b20d6f94c2c3939d98",
+  "base_pdf_sha256": "9f1569965a0046f7e5d8785c0dc99d9059afee8fa6128d7a5635faab949006d8",
+  "amendment_path": "references/amendment_06.json",
+  "amendment_pdf_sha256": "afefcc065b765b9a40c3a62fb48d331274b11394979d9fceb91f8044696d52d0",
+  "amendment_notice": "БВАИ 039.2024",
+  "amendment_effective_date": "2024-03-01",
+  "derived_text_path": "text/STO_CKTI_10_002_2007_text_scan_v8/document_changes_1_6.md",
+  "derived_text_sha256": "e326276154bedf3f2b45bf8ea76f47cad7907c35c56ec9a8d3adb1299ff9caae",
+  "paragraph_lines": {
+    "am6:p:1": 53,
+    "am6:p:2": 1635,
+    "am6:p:3": 1638,
+    "am6:p:4": 1641,
+    "am6:p:5": 1644
+  },
+  "assembled_changes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "historical_pdf_pages": 103,
+  "counts": {
+    "external_documents": 140,
+    "reference_occurrences": 363,
+    "reference_relationships": 374,
+    "symbol_records": 138,
+    "amendment_paragraphs": 5,
+    "internal_objects": 181
+  },
+  "source_page_policy": "historical base PDF pages preserved; amendment page 1 separately identified",
+  "release_status": "pending_final_acceptance_and_normative_review"
+}

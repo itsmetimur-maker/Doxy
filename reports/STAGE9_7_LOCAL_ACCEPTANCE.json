@@ -1,0 +1,72 @@
+{
+  "schema": "ntd.stage97.local_test.v1",
+  "baseline_commit": "17fd80fcf7604c709c38a65bb21ee7129a3a6cbd",
+  "summary": {
+    "PASS": 11,
+    "SKIP": 1
+  },
+  "tests": [
+    {
+      "id": "baseline",
+      "status": "PASS",
+      "detail": "231 working files, exact or approved LF/CRLF"
+    },
+    {
+      "id": "release_actions",
+      "status": "PASS",
+      "detail": "140 actions, 363 occurrences; blocked normative gate"
+    },
+    {
+      "id": "edition_1_6",
+      "status": "PASS",
+      "detail": "PASS: derived text reproduced; 2 insertion anchors; 5 paragraphs; 140 documents, 363 references, 374 relationships, 138 symbol records; historical edition retained."
+    },
+    {
+      "id": "normative_status",
+      "status": "PASS",
+      "detail": "PASS: primary and 137 external entities; {'candidate_evidence': 8, 'source_only': 9, 'secondary_evidence': 32, 'official_evidence': 88}; source links preserved\nPASS: amendment 6 overlay, 2 operations, 5 paragraphs, 5 references, 2 symbols; derived edition integrated; release remains blocked"
+    },
+    {
+      "id": "external_references",
+      "status": "PASS",
+      "detail": "PASS: 137 entities, 358 occurrences, 369 edges; 286 text and 72 table anchors; no dangling links."
+    },
+    {
+      "id": "stage96",
+      "status": "PASS",
+      "detail": "PASS: 55 reviews, 158 exact occurrence locators, 140 classified external entities; release remains blocked."
+    },
+    {
+      "id": "stage8_static",
+      "status": "PASS",
+      "detail": "PASS: 137 entities, 358 occurrences, 369 edges; 286 text and 72 table anchors; no dangling links.\nPASS E2E-01 {\"active_objects\": 178, \"excluded_tables\": 3, \"tables\": 59, \"figures\": 71, \"formulas_relations\": 48}\nPASS E2E-02 {\"markers\": 354, \"mode_counts\": {\"OBJECT_REF\": 198, \"OBJECT\": 156}, \"aliases\": 59, \"nested_links\": 4, \"note_links\": 3, \"without_block\": 133}\nPASS E2E-03 {\"pages\": 103, \"chunks\": 28, \"blocks\": 1113, \"chunk_markers\": 354}\nPASS E2E-04 {\"tables\": 59, \"cells\": 2589, \"segments\": 2937, \"merged_cells\": 159, \"raw_segment_disagreements\": [{\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 2, \"cell\": 0, \"text\": \"pₕ\", \"segment_text\": \"ph\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 3, \"cell\": 0, \"text\": \"Dₐ\", \"segment_text\": \"Da\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 5, \"cell\": 0, \"text\": \"Dₐmax\", \"segment_text\": \"Damax\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 6, \"cell\": 0, \"text\": \"Dₐmin\", \"segment_text\": \"Damin\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 7, \"cell\": 0, \"text\": \"Dₛ\", \"segment_text\": \"Ds\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 8, \"cell\": 0, \"text\": \"d, d₁, d₂\", \"segment_text\": \"d, d1, d2\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 9, \"cell\": 0, \"text\": \"dₐₛ, dₛ\", \"segment_text\": \"das, ds\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 10, \"cell\": 0, \"text\": \"l₁\", \"segment_text\": \"l1\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 11, \"cell\": 0, \"text\": \"l₃\", \"segment_text\": \"l3\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 12, \"cell\": 0, \"text\": \"l_R\", \"segment_text\": \"lR\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 13, \"cell\": 0, \"text\": \"L₁\", \"segment_text\": \"L1\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 14, \"cell\": 0, \"text\": \"L₂\", \"segment_text\": \"L2\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 15, \"cell\": 0, \"text\": \"L₃\", \"segment_text\": \"L3\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 24, \"cell\": 0, \"text\": \"s₁\", \"segment_text\": \"s1\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T3_1\", \"row\": 25, \"cell\": 0, \"text\": \"sₛ\", \"segment_text\": \"ss\", \"kind\": \"formatted_notation\"}, {\"id\": \"STO-CKTI-10.002-2007-T9_1\", \"row\": 0, \"cell\": 4, \"text\": \"Раздача, %\\n(не более)\", \"segment_text\": \"Раздача , %\\n(не более)\", \"kind\": \"whitespace_only\"}]}\nPASS E2E-05 {\"figure_pngs\": 71, \"symbol_pngs\": 6, \"hash_crc_dimensions\": \"verified\"}\nPASS E2E-06-data {\"formulas\": 13, \"relations\": 35, \"original_expressions_equal\": 48, \"latex_rendering\": \"NOT_TESTED\"}\nPASS E2E-07-data {\"dictionary\": 50, \"extension\": 86, \"occurrences\": 215, \"exact_locators\": 140}\nPASS E2E-11-data {\"entities\": 137, \"occurrences\": 358, \"edges\": 369}"
+    },
+    {
+      "id": "stage8_negative",
+      "status": "PASS",
+      "detail": "PASS repeatability\nPASS figures/F5_1.png : missing\nPASS figures/F5_1.png : hash mismatch\nPASS text/STO_CKTI_10_002_2007_text_scan_v8/objects_index.json : duplicate\nPASS text/STO_CKTI_10_002_2007_text_scan_v8/document.md : unknown ID\nPASS text/STO_CKTI_10_002_2007_text_scan_v8/document.md : type mismatch\nPASS references/reference_occurrences.json : Expecting property name\nPASS text/STO_CKTI_10_002_2007_text_scan_v8/document.md : context changed\nPASS tables/T03_01.json : row count"
+    },
+    {
+      "id": "navigator_node",
+      "status": "PASS",
+      "detail": "PASS: amendment search, exact anchors, merged graph, symbol links, five negative cases\nPASS: 103 pages, 181 objects, 140 external documents, 363 bidirectional locators, 374 edges, 138 symbol records.\nPASS: Stage 9.6 status projection\nPASS: preserved both amendment citation dates"
+    },
+    {
+      "id": "http_read_only",
+      "status": "PASS",
+      "detail": "10 resources byte-equal, redirect and 4 deny cases"
+    },
+    {
+      "id": "provided_pdfs",
+      "status": "SKIP",
+      "detail": "--source-dir not provided; preparation-time hashes recorded separately"
+    },
+    {
+      "id": "browser_1_6",
+      "status": "PASS",
+      "detail": "PASS: browser 1–6 banner, source labels, text search, external & symbol round trips, shared ГОСТ identity, date provenance, historical text/table regression"
+    }
+  ],
+  "normative_release": "blocked",
+  "browser_verified": true
+}
