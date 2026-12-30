@@ -1,0 +1,40 @@
+{
+  "schema": "doxy.ntd.monitor.sources.v1",
+  "sources": [
+    {
+      "id": "ckti-catalog-1",
+      "host": "ckti.ru",
+      "url": "https://ckti.ru/engine/download.php?area=static&id=12996",
+      "known_sha256": "0508b81f9ffb7c389b40a42b40193cced770aa4f15ef05841d03b8a44ca2bce2",
+      "format": "pdf",
+      "kind": "catalog",
+      "publisher": "ОАО НПО ЦКТИ"
+    },
+    {
+      "id": "ckti-catalog-2",
+      "host": "ckti.ru",
+      "url": "https://ckti.ru/engine/download.php?area=static&id=12066",
+      "known_sha256": "ab8fc9a22bda702114ef3d7e1e3cd8170492504e6bfb6aff75f5a0d4c97838f5",
+      "format": "pdf",
+      "kind": "catalog",
+      "publisher": "ОАО НПО ЦКТИ"
+    },
+    {
+      "id": "ckti-catalog-3",
+      "host": "ckti.ru",
+      "url": "https://ckti.ru/engine/download.php?area=static&id=12997",
+      "known_sha256": "ac3972eadbda04df99544fd10c9de22d78e7458562f300271ef3d03009c867e2",
+      "format": "pdf",
+      "kind": "catalog",
+      "publisher": "ОАО НПО ЦКТИ"
+    },
+    {
+      "id": "ckti-catalog-page",
+      "host": "ckti.ru",
+      "url": "https://ckti.ru/normadoc.html",
+      "format": "html",
+      "kind": "catalog_page",
+      "publisher": "ОАО НПО ЦКТИ"
+    }
+  ]
+}

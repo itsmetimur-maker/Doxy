@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "model": "YOUR_INSTALLED_LOCAL_OLLAMA_MODEL",
+  "max_cases": 4
+}
